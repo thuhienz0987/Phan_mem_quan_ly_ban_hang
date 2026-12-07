@@ -1,0 +1,23 @@
+Thay đổi 0.2 -> 0.3 (bản trước: truoc-0.3/)
+
+Nguồn: chủ quán trả lời DOC-04 câu 18-27 (giữ nguyên lời) và cách hiểu do phiên chính giao.
+
+DOC-04
+- Sửa theo trả lời: KHO-BR-008 (18: theo ngày, có tổng, bỏ ngưỡng); KHO-BR-001, 002, CA-BR-005 (19); KHO-BR-015 và mục 1 (20);
+  MENU-BR-006, DON-BR-008 (21, 22); DON-BR-007 viết lại (23); DON-BR-006, MENU-BR-004 (24); DON-BR-003, CA-BR-003 (25);
+  MENU-BR-005 (26); KH-BR-002, KH-BR-003 (27).
+- Sửa kéo theo (23): KHO-BR-006, KHO-BR-007, MENU-BR-001, DON-BR-002, TT-BR-003, CA-BR-004, bảng quyết định DON-BR-002.
+- Câu hỏi mới 28-34. Cột Duyệt (trống) ở mục 2 và 5.
+DOC-05
+- UC liên quan theo các điểm trên; thêm DON-UC-002/AF-5 (lỗi tạm thời, DON-BR-005).
+- Câu hỏi đóng: 4 (viết lại), 5, 14, 15, 16, 18, 19. Trả lời một phần: 1, 9, 17, 20, 21, 22. Mới: 24-26.
+- Cột Duyệt (trống) ở mục 1, 2, 5. Bảng AF/EF trong UC không thêm (không phải bảng danh mục).
+DOC-03
+- Chỉ thêm cột Duyệt = ok ở mục 2, 6, 7, 8, 9, 12 (61 dòng thay đổi gồm cả tiêu đề, dòng kẻ). Đã so từng dòng: không đổi nội dung.
+  Bảng module (mục 3.3, ô đầu "Mã MOD") chưa thêm cột.
+DOC-18
+- Mới: CR-001 (Approved, DOC-04 câu 17), CR-002..006 (Proposed). Chưa áp vào DOC-03.
+
+Truy vết (07-truy-vet-truoc-0.3.txt -> 07-truy-vet-0.3.txt): lỗi 40 -> 40, cảnh báo 14 -> 14.
+Số ID theo loại giữ nguyên (A 2, C 7, BO 4, BRD 24, BR 41, ACT 4, UC 29); thêm CR 6, BL 1.
+Không ghi tai-lieu/ma-tran-truy-vet.md.

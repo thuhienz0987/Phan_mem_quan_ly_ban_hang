@@ -1,0 +1,48 @@
+{
+  "_huong_dan": "Số liệu về việc (AI/Duyệt/liên kết) script tự đọc từ bảng trong dang-lam.md. Ở đây chỉ khai báo biến đếm thêm: ten, mo_ta, nguon (glob tính từ thư mục gốc; ** = nhiều cấp), dem (regex, đếm số lần khớp theo dòng).",
+  "bien": [
+    {
+      "ten": "so_ghi_chu",
+      "mo_ta": "Số ghi chú đã đăng ký trong các muc-luc.md",
+      "nguon": "ghi-chu/**/muc-luc.md",
+      "dem": "^- \\["
+    },
+    {
+      "ten": "so_dong_nhat_ky",
+      "mo_ta": "Số việc đã ghi vào nhật ký",
+      "nguon": "ghi-chu/chung/nhat-ky.md",
+      "dem": "^- \\d{4}-\\d{2}-\\d{2}"
+    },
+    {
+      "ten": "so_loai_tai_lieu_tham_khao",
+      "mo_ta": "Số loại tài liệu trong danh mục tham khảo minipower",
+      "nguon": "ghi-chu/chung/tham-khao-minipower.md",
+      "dem": "^\\| DOC-\\d+"
+    },
+    {
+      "ten": "so_thuat_ngu",
+      "mo_ta": "Số dòng thuật ngữ / viết tắt trong bảng thuật ngữ (bỏ dòng tiêu đề bảng)",
+      "nguon": "quy-tac/thuat-ngu-viet-tat.md",
+      "dem": "^\\| (?!(Viết tắt|Viết tắt / Thuật ngữ|Mã|Tên|Thuật ngữ|Phiên bản) \\||0\\.1 \\|)"
+    },
+    {
+      "ten": "so_muc_review_ba",
+      "mo_ta": "Số mục trong checklist review liên tài liệu BA (cổng QC)",
+      "nguon": "quy-tac/BA/checklist-review-ba.md",
+      "dem": "^\\| [A-F]\\d+ \\|"
+    },
+    {
+      "ten": "so_muc_review_ba_script",
+      "mo_ta": "Số mục review BA kiểm được bằng script (phạm vi cho việc C-07)",
+      "nguon": "quy-tac/BA/checklist-review-ba.md",
+      "dem": "^\\| [A-F]\\d+ \\|.*\\| script \\|$"
+    },
+    {
+      "ten": "so_nguyen_tac_tai_lieu",
+      "mo_ta": "Số file nguyên tắc tài liệu đã có trong quy-tac/",
+      "nguon": "quy-tac/**/DOC-*.md",
+      "dem": "^# Nguyên tắc DOC-"
+    }
+  ],
+  "truy_vet": { "thu_muc": "tai-lieu" }
+}

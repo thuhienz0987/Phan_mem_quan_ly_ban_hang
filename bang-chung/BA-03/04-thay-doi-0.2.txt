@@ -1,0 +1,74 @@
+BA-03 — DOC-04 0.1 -> 0.2 (2026-12-03). Bản chủ quán sửa: bang-chung/BA-03/DOC-04-nguoi-dung-sua.md (giống hệt DOC-04 trước khi làm 0.2).
+Không còn bản 0.1 gốc do Claude viết, nên "chủ quán đã sửa" được nhận ra qua: tên ở mục 2 khác tiêu đề khối chi tiết, chữ thêm vào khối KHO-BR-001, cột Trả lời mục 5.
+
+A. CHỦ QUÁN ĐÃ SỬA (giữ nguyên chữ của chủ quán)
+- KHO-BR-008 tên: quản trị "nắm bắt bảng danh sách riêng" thay vì duyệt chặn. + câu 4: dồn sang ngày sau, xem lại từng ngày.
+- KHO-BR-012 tên: đối soát thời điểm bất kỳ, biết từ ngày nào đến ngày nào, quản trị cấu hình. + câu 6: không mặc định ngày/tuần, cuối ngày tự nhắc.
+- DON-BR-003 tên: mã theo ngày tháng + số thứ tự, đặt lại mỗi ngày; được lưu trữ theo khoảng thời gian.
+- DON-BR-004 tên: thêm "hoặc ly tặng thì chọn loại tặng".
+- TT-BR-001 tên: "Nhập liệu phải ra tiền cần thối".
+- KH-BR-002 tên: 1 điểm mỗi ly hoặc mỗi đơn, quản trị cấu hình.
+- KHO-BR-001 THEN: thêm "chọn tăng hay giảm, bao nhiêu, bổ sung hay nhầm, trừ bớt".
+- Trả lời câu 1–17 (mục 5).
+
+B. MÂU THUẪN DO SỬA ĐỔI (đã xử lý ở 0.2)
+1. KHO-BR-008 tên mới (không chặn) >< mục 3.2 dòng 1 cũ ("chờ duyệt") >< CA-BR-003 ("duyệt việc vượt ngưỡng") >< DOC-05 KHO-UC-003 AF-1/EF-2 (PIN duyệt, không duyệt thì không ghi). -> 3.2 viết lại; CA-BR-003 sửa; DOC-05 cần sửa.
+2. KHO-BR-012 tên mới >< 3.2 dòng 4 cũ (danh sách ngày/tuần) >< DOC-05 KHO-UC-004 Trigger. -> sửa 3.2; DOC-05 cần sửa.
+3. DON-BR-003 tên mới >< khối chi tiết cũ (chỉ "mã không trùng"); mã theo ngày + nhiều máy mất mạng có thể trùng số thứ tự (ví dụ ngoại lệ cũ "hai máy vẫn ra hai mã khác nhau"). -> khối viết lại, câu hỏi 25.
+4. DON-BR-004 "chọn loại tặng" >< YC5 (tặng không tách đơn). -> DON-BR-004 [HUỶ], thay bằng DON-BR-006, DON-BR-007.
+5. KH-BR-002 tên mới (ly hoặc đơn) >< 3.2 dòng 13 và bảng quyết định (chỉ theo ly). -> sửa cả hai.
+6. Câu 2 (2 kiểu mức) >< KHO-BR-002 cũ (mức TBD). -> KHO-BR-015 mới.
+7. Câu 7 (giá lô, hết lô cũ sang lô mới) >< MENU-BR-004 cũ (giá gần nhất) >< DOC-05 MENU-UC-003, KHO-UC-001 bước 6 ("giá mua gần nhất"). -> MENU-BR-004 viết lại; DOC-05 cần sửa.
+8. Câu 8 (nhiều mã) >< MENU-BR-005 tên cũ "tối đa một mã". -> sửa tên, 3.2.
+9. Câu 9 (nhân viên cũng cho trả sau) >< CA-BR-003 cũ ("cho trả sau" chỉ quản trị). -> bỏ khỏi CA-BR-003.
+10. Câu 12 (mọi lệch đều ghi lý do) >< DOC-05 TT-UC-002 AF-1 ("lệch vượt mức thì quản trị nhập PIN", "Mức cho phép: TBD").
+11. Câu 11 (CK dư trả tiền mặt) -> tiền trả lại là chi tiền mặt, thêm vào công thức TT-BR-004.
+12. YC1 (tắt bắt buộc lý do) >< câu 12 (lệch quỹ luôn có lý do) và KHO-BR-001/002, DON-BR-003. -> CA-BR-005 có danh sách loại khoá (câu hỏi 19).
+13. YC5 + CA-BR-004 (ca đã chốt không ghi thêm) >< làm lại gắn bill gốc của ca đã chốt. -> DON-BR-007 UNLESS, câu hỏi 23.
+14. Có sẵn từ trước, không do chủ quán sửa: DOC-05 DON-UC-002 EF-3 cho pha món chưa có công thức >< MENU-BR-002 (không cho bán). Báo để xử lý ở DOC-05.
+
+C. CLAUDE THÊM / ĐỔI
+- Thêm BR: KHO-BR-015 (mức cho phép), MENU-BR-006 (tuỳ chọn gia giảm), DON-BR-006 (món tặng trong bill), DON-BR-007 (làm lại trong bill gốc), DON-BR-008 (hết/thiếu nguyên liệu), CA-BR-005 (danh sách lý do theo loại thao tác).
+- Huỷ: DON-BR-004 [HUỶ].
+- Viết lại: KHO-BR-002, KHO-BR-006 (công thức thực), KHO-BR-007 (ly làm lại/tặng không ghi ở đây), DON-BR-002, DON-BR-003, TT-BR-001..004, CA-BR-003, CA-BR-004, KH-BR-001 (câu 15), 3.2 dòng 1, 3, 4, 5, 7, 8, 9, 11, 12, 13, 14; 2 bảng quyết định; mục 1 (số thập phân, nguồn YC).
+- Bỏ "(đề xuất)" ở tên DON-BR-005, TT-BR-004 (chủ quán đã chốt câu 13, 12). KHO-BR-008 đổi loại Phân quyền -> Suy luận (không còn duyệt).
+- KHO-BR-006 đổi tên: "theo công thức thực của dòng món".
+- Câu hỏi mới 18–27. Câu 1–17 giữ nguyên lời chủ quán.
+- Bảng mức cho phép khởi điểm (đề xuất, chưa có số đo thật) ở dưới KHO-BR-015.
+
+D. KIỂM
+- 10 đoạn chữ chủ quán thêm: tìm thấy đủ trong DOC-04 0.2 (grep, mỗi đoạn 1 lần).
+- Truy vết: 07-truy-vet-0.2.txt. DOC-04: 37 lỗi B4 (36 BR mới chưa đăng ký + DON-BR-004 [HUỶ] vẫn bị script đếm), 0 cảnh báo. Từ mơ hồ chỉ còn trong lời chủ quán.
+
+E. VIỆC CẦN SỬA Ở DOC-05 (để việc khác làm; BA-03 không sửa DOC-05)
+Lưu ý: DOC-05 hiện chỉ dẫn chiếu 5 BR đã đăng ký. Ghi thêm BR mới vào cột "Quy tắc (BR)" trước khi CR xong sẽ thêm lỗi B2; làm sau CR hoặc chấp nhận lỗi tạm.
+MENU-UC-002: bước 3–4 cho lượng số thập phân và dòng trái cây theo số trái (KHO-BR-005, MENU-BR-002); thêm AF khai báo tuỳ chọn gia giảm (nhóm chọn một / chọn nhiều, thay đổi lượng, giá cộng thêm) (MENU-BR-006); bước 6 lưu phiên bản gồm tuỳ chọn (MENU-BR-003).
+MENU-UC-003: "giá mua gần nhất" -> giá lô đang dùng, hết lô cũ sang lô mới (MENU-BR-004).
+MENU-UC-004: loại giảm %, giảm tiền, tặng món; nhiều mã/đơn; không dùng cùng đổi thưởng (MENU-BR-005); tặng món ghi theo DON-BR-006.
+DON-UC-001: bước 2 thêm chọn tuỳ chọn (MENU-BR-006); bước 3 giá gồm giá cộng thêm, dòng tặng 0đ; bước 6 TT-BR-001; bước 8 mã theo ngày + số thứ tự (DON-BR-003); AF mới: món tặng (DON-BR-006); AF mới: hết/thiếu nguyên liệu, khách đồng ý thay/bỏ (DON-BR-008); AF mới: trả kết hợp tiền mặt + CK (TT-BR-001, TT-BR-003; đóng câu 7 DOC-05); AF-1 thêm CK dư trả tiền mặt, CK thiếu thu thêm (TT-BR-002); AF-3 nhiều mã; AF-4 trả sau: nhân viên hoặc quản trị, lý do theo CA-BR-005 (đóng câu 2 DOC-05); EF-4 huỷ đơn bắt buộc lý do (DON-BR-003).
+DON-UC-002: bước 4 hiện công thức thực (tuỳ chọn, thay/bỏ); bước 6 trừ theo công thức thực (KHO-BR-006); AF-2 làm lại -> thêm dòng làm lại 0đ vào bill gốc (DON-BR-007), không qua KHO-UC-003; AF mới: phát hiện hết nguyên liệu lúc pha (DON-BR-008); bước 7: đơn Hoàn tất mở lại khi thêm dòng tặng/làm lại (đề xuất); AF-3 lý do theo CA-BR-005; EF-3 mâu thuẫn MENU-BR-002 (chọn: bỏ EF-3 hoặc đổi MENU-BR-002).
+DON-UC-004: (tuỳ) cho khách chọn tuỳ chọn gia giảm khi gửi món QR.
+TT-UC-001: lý do khoản chi theo CA-BR-005.
+TT-UC-002: AF-1 bỏ "lệch vượt mức thì quản trị PIN" và "Mức cho phép: TBD" (TT-BR-004, câu 12); tiền mặt tính gồm tiền trả lại CK dư, hoàn tiền; AF-2 đơn trả sau phải thu trước khi chốt (DON-BR-002); EF mới: còn lỗi tạm thời chưa đóng thì không chốt (DON-BR-005).
+CA-UC-001: AF-1 lý do theo CA-BR-005.
+CA-UC-002: mặc định 1 người; chọn theo thao tác hoặc cả nhóm (CA-BR-002).
+CA-UC-003 hoặc UC mới (đề xuất CA-UC-005 "Cấu hình danh sách lý do"): thêm/sửa/ngừng lý do, bật/tắt bắt buộc, loại khoá (CA-BR-005).
+UC mới (đề xuất DON-UC-005 "Lưu trữ đơn cũ"): quản trị chọn khoảng thời gian (DON-BR-003, câu hỏi 25).
+KHO-UC-001: mỗi lần nhập là một lô có giá (KHO-BR-004, MENU-BR-004); bước 6 bỏ "giá mua gần nhất"; trái cây theo lô (KHO-BR-005).
+KHO-UC-002: hạn dùng theo giờ hoặc ngày do quản trị đặt (KHO-BR-010).
+KHO-UC-003: đổi tên (bỏ "làm lại, món 0 đồng"); bước 1 bỏ loại làm lại, món 0 đồng (chuyển sang DON-UC-001/002); bước 5, AF-1, EF-2 bỏ PIN duyệt -> đưa vào danh sách KHO-BR-008, không chặn; lý do theo CA-BR-005; Trigger bỏ "mời khách".
+KHO-UC-004: Trigger -> thời điểm bất kỳ, cuối ngày hệ thống nhắc (KHO-BR-012); bước 2 danh sách theo cấu hình; bước 3 cho số thập phân; bước 5 mức cho phép theo KHO-BR-015; Precondition "mặt hàng có mức lệch" -> lấy mức nhóm nếu chưa đặt riêng; bước 8 ghi khoảng thời gian đối soát (KHO-BR-011).
+KHO-UC-005: cảnh báo hạn mặc định 2 giờ, quản trị chỉnh (KHO-BR-013).
+UC mới hoặc AF của KHO-UC-004 (đề xuất): quản trị đặt mức cho phép theo nhóm/nguyên liệu (KHO-BR-015).
+UC mới hoặc AF (đề xuất KHO-UC-007 "Xem danh sách dùng ngoài công thức và món 0đ"): lọc theo ngày, đánh dấu đã xem, dồn ngày (KHO-BR-008).
+KH-UC-001: không có miễn trừ (KH-BR-001, câu 15).
+KH-UC-002: điểm theo ly hoặc đơn; mang đi mặc định không tính; dòng 0đ không tính; đổi thưởng ghi dòng tặng loại "đổi thưởng" (DON-BR-006); không dùng cùng mã khuyến mãi (MENU-BR-005); đóng một phần câu 9 DOC-05.
+KH-UC-003: cấu hình cách tính (ly/đơn), nhóm món, hình thức mang đi, số điểm, hạn điểm (KH-BR-002, KH-BR-003).
+Câu hỏi mở DOC-05: câu 1 (phần mức lệch quỹ: không có mức; phần ngưỡng hao hụt: KHO-BR-008 không chặn), câu 2, câu 4 (dòng 0đ có từ đợt 1, trừ kho từ đợt 2), câu 7 đã có trả lời từ DOC-04.
+
+F. CR CHO DOC-03 (chủ quán đã đồng ý mở CR, câu 17)
+1. Mục 7 đăng ký 36 BR: KHO-BR-003..015, MENU-BR-001..006, DON-BR-003, 005, 006, 007, 008, TT-BR-001..004, CA-BR-001..005, KH-BR-002..004. Không đăng ký DON-BR-004 (đã huỷ).
+2. Mục 6 thêm BRD (đề xuất): MENU-BRD-005 tuỳ chọn gia giảm theo nhu cầu khách, trừ kho đúng lượng thực (YC4); DON-BRD-005 vẫn bán khi hết/thiếu nguyên liệu nếu khách đồng ý thay hoặc bỏ (YC3); CA-BRD-004 quản trị cấu hình danh sách lý do và bắt buộc lý do theo loại thao tác (YC1; hoặc gộp vào CA-BRD-003).
+3. Mục 6 sửa BRD: KHO-BRD-005 "mỗi ngày" -> theo khoảng thời gian bất kỳ, cuối ngày nhắc (câu 6); KHO-BRD-004 "món 0 đồng" -> món tặng, làm lại ghi trong bill gốc, giá gốc giảm về 0đ (YC5).
+4. Mục 11 thuật ngữ (hoặc quy-tac/thuat-ngu-viet-tat.md): Món tặng, Dòng làm lại, Tuỳ chọn gia giảm, Công thức thực, Mức cho phép, Lô / lô đang dùng, Lưu trữ đơn.
+5. Mục 3.1 (tuỳ): tuỳ chọn gia giảm và món tặng trong bill thuộc đợt 1; đợt của khuyến mãi chưa chốt.

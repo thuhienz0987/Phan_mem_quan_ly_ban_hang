@@ -1,0 +1,401 @@
+=== MENU-BRD-001 — loại BRD, module MENU ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:65 · DOC-03 phiên bản 1.0 (baseline)
+  ID: MENU-BRD-001
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quản trị cần quản lý món, giá bán theo hình thức uống tại quán hoặc mang đi
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Đổi giá không làm đổi đơn cũ
+  Nguồn: ND
+  Trace: BO-001
+Dẫn chiếu đi (MENU-BRD-001 trỏ tới) (1):
+    - BO-001 — Mọi lần bán và thu tiền đều truy lại được
+Dẫn chiếu đến (trỏ tới MENU-BRD-001) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== MENU-BRD-002 — loại BRD, module MENU ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:66 · DOC-03 phiên bản 1.0 (baseline)
+  ID: MENU-BRD-002
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Nhân viên cần biết định lượng và cách làm từng món có pha chế
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Xem được công thức từ món trong đơn
+  Nguồn: ND
+  Trace: BO-003
+Dẫn chiếu đi (MENU-BRD-002 trỏ tới) (1):
+    - BO-003 — Người mới pha đúng công thức
+Dẫn chiếu đến (trỏ tới MENU-BRD-002) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== MENU-BRD-003 — loại BRD, module MENU ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:67 · DOC-03 phiên bản 1.0 (baseline)
+  ID: MENU-BRD-003
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quản trị cần biết giá vốn từng món theo giá mua nguyên liệu
+  Ưu tiên (MoSCoW): Should
+  Tiêu chí thành công: Mỗi món có giá vốn và lãi gộp
+  Nguồn: ND
+  Trace: BO-002
+Dẫn chiếu đi (MENU-BRD-003 trỏ tới) (1):
+    - BO-002 — Kiểm soát được thất thoát nguyên liệu và đồ dùng
+Dẫn chiếu đến (trỏ tới MENU-BRD-003) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== MENU-BRD-004 — loại BRD, module MENU ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:68 · DOC-03 phiên bản 1.0 (baseline)
+  ID: MENU-BRD-004
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quản trị cần áp dụng mã khuyến mãi
+  Ưu tiên (MoSCoW): Could
+  Tiêu chí thành công: Đơn ghi rõ mã và số tiền giảm
+  Nguồn: ND
+  Trace: BO-004
+Dẫn chiếu đi (MENU-BRD-004 trỏ tới) (1):
+    - BO-004 — Khách gọi món, trả tiền nhanh và quay lại
+Dẫn chiếu đến (trỏ tới MENU-BRD-004) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== DON-BRD-001 — loại BRD, module DON ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:69 · DOC-03 phiên bản 1.0 (baseline)
+  ID: DON-BRD-001
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Nhân viên cần ghi đơn có mã không trùng
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Tra một mã ra đúng một đơn
+  Nguồn: ND
+  Trace: BO-001
+Dẫn chiếu đi (DON-BRD-001 trỏ tới) (1):
+    - BO-001 — Mọi lần bán và thu tiền đều truy lại được
+Dẫn chiếu đến (trỏ tới DON-BRD-001) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== DON-BRD-002 — loại BRD, module DON ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:70 · DOC-03 phiên bản 1.0 (baseline)
+  ID: DON-BRD-002
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Nhân viên cần đánh dấu từng món đã pha xong
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Biết món nào còn chờ
+  Nguồn: ND
+  Trace: BO-004
+Dẫn chiếu đi (DON-BRD-002 trỏ tới) (1):
+    - BO-004 — Khách gọi món, trả tiền nhanh và quay lại
+Dẫn chiếu đến (trỏ tới DON-BRD-002) (1):
+    - DON-BR-002 — Mặc định thu tiền trước khi pha
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa):
+  tai-lieu/DOC-03-brd.md
+    dòng 141: DON-BRD-002 ← 12. Câu hỏi mở › #7
+
+=== DON-BRD-003 — loại BRD, module DON ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:71 · DOC-03 phiên bản 1.0 (baseline)
+  ID: DON-BRD-003
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quán cần biết bàn đang có khách hay trống, giờ vào, giờ ra
+  Ưu tiên (MoSCoW): Should
+  Tiêu chí thành công: Trạng thái bàn đúng khi kiểm tại chỗ
+  Nguồn: ND
+  Trace: BO-004
+Dẫn chiếu đi (DON-BRD-003 trỏ tới) (1):
+    - BO-004 — Khách gọi món, trả tiền nhanh và quay lại
+Dẫn chiếu đến (trỏ tới DON-BRD-003) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== DON-BRD-004 — loại BRD, module DON ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:72 · DOC-03 phiên bản 1.0 (baseline)
+  ID: DON-BRD-004
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Khách tại bàn cần tự gửi món
+  Ưu tiên (MoSCoW): Could
+  Tiêu chí thành công: Đơn tới quầy gắn đúng bàn, nhân viên xác nhận
+  Nguồn: ND
+  Trace: BO-004
+Dẫn chiếu đi (DON-BRD-004 trỏ tới) (1):
+    - BO-004 — Khách gọi món, trả tiền nhanh và quay lại
+Dẫn chiếu đến (trỏ tới DON-BRD-004) (1):
+    - DON-BR-001 — Đơn khách tự gửi chỉ được pha sau khi nhân viên xác nhận (đề xuất)
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa):
+  tai-lieu/DOC-03-brd.md
+    dòng 136: DON-BRD-004 ← 12. Câu hỏi mở › #2
+
+=== TT-BRD-001 — loại BRD, module TT ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:73 · DOC-03 phiên bản 1.0 (baseline)
+  ID: TT-BRD-001
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Thu ngân cần thu tiền mặt và biết tiền thối
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Đơn ghi tiền nhận, tiền thối, giờ
+  Nguồn: ND
+  Trace: BO-001
+Dẫn chiếu đi (TT-BRD-001 trỏ tới) (1):
+    - BO-001 — Mọi lần bán và thu tiền đều truy lại được
+Dẫn chiếu đến (trỏ tới TT-BRD-001) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== TT-BRD-002 — loại BRD, module TT ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:74 · DOC-03 phiên bản 1.0 (baseline)
+  ID: TT-BRD-002
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Thu ngân cần thu chuyển khoản đúng số tiền từ nhiều ngân hàng
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Đơn ghi số tiền, giờ, nội dung chuyển khoản
+  Nguồn: ND
+  Trace: BO-001
+Dẫn chiếu đi (TT-BRD-002 trỏ tới) (1):
+    - BO-001 — Mọi lần bán và thu tiền đều truy lại được
+Dẫn chiếu đến (trỏ tới TT-BRD-002) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== TT-BRD-003 — loại BRD, module TT ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:75 · DOC-03 phiên bản 1.0 (baseline)
+  ID: TT-BRD-003
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quản trị cần biết chuyển khoản đã về mà không phải kiểm tay
+  Ưu tiên (MoSCoW): Could
+  Tiêu chí thành công: Đơn tự đổi sang đã trả khi tiền về đúng
+  Nguồn: Khảo sát
+  Trace: BO-001
+Dẫn chiếu đi (TT-BRD-003 trỏ tới) (1):
+    - BO-001 — Mọi lần bán và thu tiền đều truy lại được
+Dẫn chiếu đến (trỏ tới TT-BRD-003) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== TT-BRD-004 — loại BRD, module TT ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:76 · DOC-03 phiên bản 1.0 (baseline)
+  ID: TT-BRD-004
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quản trị cần theo dõi nguồn tiền và chênh lệch quỹ cuối ca
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Mỗi ca có số đầu, thu, chi, đếm thực, lệch
+  Nguồn: ND
+  Trace: BO-001
+Dẫn chiếu đi (TT-BRD-004 trỏ tới) (1):
+    - BO-001 — Mọi lần bán và thu tiền đều truy lại được
+Dẫn chiếu đến (trỏ tới TT-BRD-004) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== CA-BRD-001 — loại BRD, module CA ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:77 · DOC-03 phiên bản 1.0 (baseline)
+  ID: CA-BRD-001
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Mỗi thao tác cần gắn với người làm và thời điểm
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Xem được lịch sử của bất kỳ đơn, dòng kho
+  Nguồn: ND
+  Trace: BO-001
+Dẫn chiếu đi (CA-BRD-001 trỏ tới) (1):
+    - BO-001 — Mọi lần bán và thu tiền đều truy lại được
+Dẫn chiếu đến (trỏ tới CA-BRD-001) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== CA-BRD-002 — loại BRD, module CA ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:78 · DOC-03 phiên bản 1.0 (baseline)
+  ID: CA-BRD-002
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Nhiều người dùng chung một máy cần chọn một hoặc nhiều người chịu trách nhiệm
+  Ưu tiên (MoSCoW): Should
+  Tiêu chí thành công: Ghi nhận được cả hai hoặc một người
+  Nguồn: ND
+  Trace: BO-002
+Dẫn chiếu đi (CA-BRD-002 trỏ tới) (1):
+    - BO-002 — Kiểm soát được thất thoát nguyên liệu và đồ dùng
+Dẫn chiếu đến (trỏ tới CA-BRD-002) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== CA-BRD-003 — loại BRD, module CA ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:79 · DOC-03 phiên bản 1.0 (baseline)
+  ID: CA-BRD-003
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quản trị cần toàn quyền xem và quản lý mọi dữ liệu
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Nhân viên không làm được việc của quản trị
+  Nguồn: ND
+  Trace: BO-001
+Dẫn chiếu đi (CA-BRD-003 trỏ tới) (1):
+    - BO-001 — Mọi lần bán và thu tiền đều truy lại được
+Dẫn chiếu đến (trỏ tới CA-BRD-003) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== KHO-BRD-001 — loại BRD, module KHO ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:80 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KHO-BRD-001
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quản trị cần ghi hàng nhập theo đơn vị mua (trái, kg, túi, lít, cái, ly, ống)
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Quy đổi đúng về đơn vị dùng
+  Nguồn: ND
+  Trace: BO-002
+Dẫn chiếu đi (KHO-BRD-001 trỏ tới) (1):
+    - BO-002 — Kiểm soát được thất thoát nguyên liệu và đồ dùng
+Dẫn chiếu đến (trỏ tới KHO-BRD-001) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== KHO-BRD-002 — loại BRD, module KHO ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:81 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KHO-BRD-002
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quán cần biết nguyên liệu đã dùng theo đơn bán
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Truy được mỗi lượng trừ về đơn
+  Nguồn: ND
+  Trace: BO-002
+Dẫn chiếu đi (KHO-BRD-002 trỏ tới) (1):
+    - BO-002 — Kiểm soát được thất thoát nguyên liệu và đồ dùng
+Dẫn chiếu đến (trỏ tới KHO-BRD-002) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== KHO-BRD-003 — loại BRD, module KHO ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:82 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KHO-BRD-003
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quán cần theo dõi trà, nước pha sẵn theo thể tích
+  Ưu tiên (MoSCoW): Should
+  Tiêu chí thành công: Biết còn bao nhiêu và hạn dùng
+  Nguồn: ND
+  Trace: BO-002
+Dẫn chiếu đi (KHO-BRD-003 trỏ tới) (1):
+    - BO-002 — Kiểm soát được thất thoát nguyên liệu và đồ dùng
+Dẫn chiếu đến (trỏ tới KHO-BRD-003) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== KHO-BRD-004 — loại BRD, module KHO ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:83 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KHO-BRD-004
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Nhân viên cần ghi hao hụt, đổ vỡ, làm lại, món 0 đồng kèm lý do
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Không có khoản trừ thiếu lý do
+  Nguồn: ND
+  Trace: BO-002
+Dẫn chiếu đi (KHO-BRD-004 trỏ tới) (1):
+    - BO-002 — Kiểm soát được thất thoát nguyên liệu và đồ dùng
+Dẫn chiếu đến (trỏ tới KHO-BRD-004) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== KHO-BRD-005 — loại BRD, module KHO ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:84 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KHO-BRD-005
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quản trị cần đối soát tồn thực với tồn tính mỗi ngày
+  Ưu tiên (MoSCoW): Must
+  Tiêu chí thành công: Chênh lệch có lý do và dòng điều chỉnh
+  Nguồn: ND
+  Trace: BO-002
+Dẫn chiếu đi (KHO-BRD-005 trỏ tới) (1):
+    - BO-002 — Kiểm soát được thất thoát nguyên liệu và đồ dùng
+Dẫn chiếu đến (trỏ tới KHO-BRD-005) (2):
+    - KHO-BR-001 — Dữ liệu kho chỉ ghi thêm, sửa bằng dòng điều chỉnh (đề xuất)
+    - KHO-BR-002 — Chênh lệch vượt mức cho phép phải có lý do (đề xuất)
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== KHO-BRD-006 — loại BRD, module KHO ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:85 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KHO-BRD-006
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quán cần được cảnh báo nguyên liệu sắp hết
+  Ưu tiên (MoSCoW): Should
+  Tiêu chí thành công: Cảnh báo trước khi hết theo mức tối thiểu
+  Nguồn: ND
+  Trace: BO-002
+Dẫn chiếu đi (KHO-BRD-006 trỏ tới) (1):
+    - BO-002 — Kiểm soát được thất thoát nguyên liệu và đồ dùng
+Dẫn chiếu đến (trỏ tới KHO-BRD-006) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== KHO-BRD-007 — loại BRD, module KHO ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:86 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KHO-BRD-007
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quán cần theo dõi đồ dùng lại như ly thuỷ tinh
+  Ưu tiên (MoSCoW): Could
+  Tiêu chí thành công: Biết số sạch, đang chờ rửa, đã vỡ, đã nhập thêm
+  Nguồn: ND
+  Trace: BO-002
+Dẫn chiếu đi (KHO-BRD-007 trỏ tới) (1):
+    - BO-002 — Kiểm soát được thất thoát nguyên liệu và đồ dùng
+Dẫn chiếu đến (trỏ tới KHO-BRD-007) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa):
+  tai-lieu/DOC-03-brd.md
+    dòng 139: KHO-BRD-007 ← 12. Câu hỏi mở › #5
+
+=== KH-BRD-001 — loại BRD, module KH ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:87 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KH-BRD-001
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quán cần tích điểm cho khách đồng ý cung cấp tên, số điện thoại
+  Ưu tiên (MoSCoW): Could
+  Tiêu chí thành công: Có ghi nhận đồng ý; xoá được khi khách yêu cầu
+  Nguồn: ND
+  Trace: BO-004
+Dẫn chiếu đi (KH-BRD-001 trỏ tới) (1):
+    - BO-004 — Khách gọi món, trả tiền nhanh và quay lại
+Dẫn chiếu đến (trỏ tới KH-BRD-001) (1):
+    - KH-BR-001 — Chỉ lưu dữ liệu khách khi khách đồng ý
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa):
+  tai-lieu/DOC-03-brd.md
+    dòng 140: KH-BRD-001 ← 12. Câu hỏi mở › #6
+
+=== KH-BRD-002 — loại BRD, module KH ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:88 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KH-BRD-002
+  Yêu cầu nghiệp vụ (nhu cầu, không phải giải pháp): Quản trị cần tự đặt số ly tích được để đổi thưởng
+  Ưu tiên (MoSCoW): Could
+  Tiêu chí thành công: Đổi số ly không cần sửa phần mềm
+  Nguồn: ND (câu 6)
+  Trace: BO-004
+Dẫn chiếu đi (KH-BRD-002 trỏ tới) (1):
+    - BO-004 — Khách gọi món, trả tiền nhanh và quay lại
+Dẫn chiếu đến (trỏ tới KH-BRD-002) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== KHO-BR-001 — loại BR, module KHO ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:94 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KHO-BR-001
+  Tên quy tắc: Dữ liệu kho chỉ ghi thêm, sửa bằng dòng điều chỉnh (đề xuất)
+  Nguồn (luật / SOP / SH): Khảo sát
+  Trace: KHO-BRD-005
+Dẫn chiếu đi (KHO-BR-001 trỏ tới) (1):
+    - KHO-BRD-005 — Quản trị cần đối soát tồn thực với tồn tính mỗi ngày
+Dẫn chiếu đến (trỏ tới KHO-BR-001) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== KHO-BR-002 — loại BR, module KHO ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:95 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KHO-BR-002
+  Tên quy tắc: Chênh lệch vượt mức cho phép phải có lý do (đề xuất)
+  Nguồn (luật / SOP / SH): Khảo sát
+  Trace: KHO-BRD-005
+Dẫn chiếu đi (KHO-BR-002 trỏ tới) (1):
+    - KHO-BRD-005 — Quản trị cần đối soát tồn thực với tồn tính mỗi ngày
+Dẫn chiếu đến (trỏ tới KHO-BR-002) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== DON-BR-001 — loại BR, module DON ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:96 · DOC-03 phiên bản 1.0 (baseline)
+  ID: DON-BR-001
+  Tên quy tắc: Đơn khách tự gửi chỉ được pha sau khi nhân viên xác nhận (đề xuất)
+  Nguồn (luật / SOP / SH): Khảo sát
+  Trace: DON-BRD-004
+Dẫn chiếu đi (DON-BR-001 trỏ tới) (1):
+    - DON-BRD-004 — Khách tại bàn cần tự gửi món
+Dẫn chiếu đến (trỏ tới DON-BR-001) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== KH-BR-001 — loại BR, module KH ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:97 · DOC-03 phiên bản 1.0 (baseline)
+  ID: KH-BR-001
+  Tên quy tắc: Chỉ lưu dữ liệu khách khi khách đồng ý
+  Nguồn (luật / SOP / SH): Luật 91/2025/QH15
+  Trace: KH-BRD-001
+Dẫn chiếu đi (KH-BR-001 trỏ tới) (1):
+    - KH-BRD-001 — Quán cần tích điểm cho khách đồng ý cung cấp tên, số điện thoại
+Dẫn chiếu đến (trỏ tới KH-BR-001) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== DON-BR-002 — loại BR, module DON ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:98 · DOC-03 phiên bản 1.0 (baseline)
+  ID: DON-BR-002
+  Tên quy tắc: Mặc định thu tiền trước khi pha
+  Nguồn (luật / SOP / SH): Chủ quán (câu 7)
+  Trace: DON-BRD-002
+Dẫn chiếu đi (DON-BR-002 trỏ tới) (1):
+    - DON-BRD-002 — Nhân viên cần đánh dấu từng món đã pha xong
+Dẫn chiếu đến (trỏ tới DON-BR-002) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có
+
+=== C-002 — loại C ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:105 · DOC-03 phiên bản 1.0 (baseline)
+  ID: C-002
+  Ràng buộc: Bán được khi mất internet
+  Loại (pháp lý / ngân sách / thời gian / công nghệ): công nghệ
+  Nguồn: plan-v5 sheet 07
+Dẫn chiếu đi (C-002 trỏ tới) (0): không có
+Dẫn chiếu đến (trỏ tới C-002) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa):
+  tai-lieu/DOC-03-brd.md
+    dòng 138: C-002 ← 12. Câu hỏi mở › #4
+
+=== C-003 — loại C ===
+Định nghĩa: tai-lieu/DOC-03-brd.md:106 · DOC-03 phiên bản 1.0 (baseline)
+  ID: C-003
+  Ràng buộc: Một người vừa pha vừa phục vụ; thao tác phải nhanh
+  Loại (pháp lý / ngân sách / thời gian / công nghệ): thời gian
+  Nguồn: plan-v5 RR-09
+Dẫn chiếu đi (C-003 trỏ tới) (0): không có
+Dẫn chiếu đến (trỏ tới C-003) (0): không có
+Nhắc tới ở chỗ khác (không phải dòng định nghĩa): không có

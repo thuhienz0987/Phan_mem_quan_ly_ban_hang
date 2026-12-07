@@ -1,0 +1,31 @@
+# Nhật ký
+- 2026-12-03 BA-01 khảo sát; BA-02 nháp DOC-03; dựng bộ nhớ theo khung
+- 2026-12-03 người dùng chốt: tự làm toàn bộ phần mềm, không thuê
+- 2026-12-03 người dùng duyệt chia 3 đợt
+- 2026-12-03 BA-02 ok, DOC-03 1.0
+- 2026-12-03 BA-03, BA-04 viết nháp DOC-04, DOC-05; DOC-04 còn 31 lỗi B4 chờ CR
+- 2026-12-03 người dùng sửa DOC-04 (trả lời 17 câu, đồng ý mở CR); thêm: cấu hình lý do, ngưỡng đối soát số lẻ, thay/bỏ nguyên liệu, tuỳ chọn gia giảm, tặng 0đ trong bill. DOC-04 0.2, DOC-05 0.2
+- 2026-12-03 thêm quy tắc duyệt theo từng mục (cột Duyệt) vào khung, dự án, quy tắc chung
+- 2026-12-04 áp trả lời câu 18-27 (đổ bù ghi riêng, không ra bill); DOC-04/05 0.3; tạo DOC-18
+- 2026-12-04 áp CR-001 (BA-08): DOC-03 1.1 (Draft) thêm 36 BR; CR-001 ok, Approved (chưa Implemented: chưa có hồi quy); CR-002..006 chờ ok
+- 2026-12-04 thêm cấp quyền cho nhân viên, nguyên liệu tự kiểm soát (đá); CR-007, CR-008
+- 2026-12-04 áp CR-002..006 (BA-08): CR-002..006 Approved (Chủ quán); DOC-03 1.2 (Draft) thêm MENU-BRD-005, DON-BRD-005, CA-BRD-004, sửa KHO-BRD-004/005 (Duyệt xoá); DOC-05 Trace + bảng phủ; DOC-04/05 Dựa trên 1.2; CR-007, CR-008 chờ ok
+
+- 2026-12-04: Chủ quán chốt quy tắc duyệt: đã `ok` không để trống lại; chỉ `hỏi lại` khi yêu cầu sau ảnh hưởng; `ok` mục lớn bao mục con (đã ghi CLAUDE.md dự án). Chủ quán báo đã xem xong DOC-04, DOC-05; ô còn trống chưa được tính là ok.
+- 2026-12-04: Áp CR-007, CR-008 vào DOC-03 1.3 (CA-BRD-005, MENU-BRD-006, KHO-BRD-008; sửa CA-BRD-003, KHO-BRD-002/005, MENU-BRD-003; mục 7 +6 BR). Dòng thuộc CR đã duyệt giữ/ghi ok.
+- 2026-12-04: Chủ quán duyệt ok MENU-BRD-005, DON-BRD-005, CA-BRD-004, KHO-BRD-004, KHO-BRD-005 ("Ok cả 5").
+- 2026-12-04: Chủ quán duyệt ok việc BA-02, BA-04, BA-09 ("Ok cả 3 việc").
+- 2026-12-04: Đóng BA-03, BA-08 (AI: xong), chờ chủ quán ok.
+- 2026-12-04: Chủ quán duyệt ok việc BA-03, BA-08 ("Ok cả 2").
+- 2026-12-04: BA-05 xong (DOC-19 0.1), chờ duyệt.
+- 2026-12-04: Chủ quán chốt: thu tiền là hộp nổi; giao diện co giãn mọi cỡ màn hình. DOC-19 lên 0.2, mở CR-009 (Proposed).
+- 2026-12-04: Chủ quán yêu cầu giao diện gọn, ô chọn tô nổi, tuỳ chọn riêng từng món do quản trị cấu hình, hộp nổi thay đổi tab, cách pha hai khung, ảnh món dưới 1 MB. DOC-19 0.3, CR-010 (Proposed).
+- 2026-12-04: Chủ quán yêu cầu lý do chọn bằng ô, trường hợp khác thì nhập, nút linh động. DOC-19 0.4.
+- 2026-12-04: Chủ quán đổi đăng nhập: quản trị tạo tài khoản, tài khoản viết hoa 4-20 ký tự, mật khẩu từ 6 ký tự, thay PIN. CR-011 Proposed; 6 mục đánh hỏi lại. DOC-19 0.5.
+- 2026-12-04: Chủ quán duyệt CR-009, 010, 011 ("Duyệt cả 3"); đã áp: DOC-03 1.4, DOC-04/05 0.5, DOC-19 0.6.
+- 2026-12-04: Chủ quán trả lời và ok DOC-19 câu 2–8; câu 1 chưa ok. Lập CR-012 (Proposed) cho câu 5–8.
+- 2026-12-04: Chủ quán duyệt CR-012 (khoá 15 phút, ngưỡng 10 triệu theo từng khoản); đã áp DOC-03 1.5, DOC-04/05 0.6, DOC-19 0.7.
+- 2026-12-04: Chủ quán chốt DOC-19 0.7 ("Chốt DOC-19"); BA-05 ok, mở BA-06.
+- 2026-12-05: BA-06 viết xong DOC-06 0.1 (193 FR, 16 NFR), chờ duyệt; 13 câu hỏi, câu 1–5 do tài liệu trước mâu thuẫn / thiếu.
+- 2026-12-05: Chủ quán trả lời 13 câu DOC-06; DOC-06 0.2; CR-013..023 Proposed (chưa sửa DOC-03/04/05/19). Câu 1, 12, 14-17 còn mở.
+- 2026-12-05: CR-013 sửa (mở bán lại cần cấp quyền), thêm CR-024 (nhiều nhóm một bàn, ghép bàn); DOC-06 0.3 (FR 056-059), câu 18 mở. Chờ duyệt.

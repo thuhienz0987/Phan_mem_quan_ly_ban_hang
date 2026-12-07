@@ -1,0 +1,24 @@
+BA-04 — DOC-05 0.1 -> 0.2 (Draft), 2026-12-03, cho khớp DOC-04 0.2. Bản trước khi chỉnh: DOC-05-truoc-khi-chinh.md.
+
+THEO MỤC E ("việc cần sửa ở DOC-05") của bang-chung/BA-03/04-thay-doi-0.2.txt (người giao việc gọi là mục (c))
+- Sửa: MENU-UC-002, 003, 004; DON-UC-001 (thêm AF-6, 7, 8, EF-5), 002 (thêm AF-4), 004; TT-UC-001, 002; CA-UC-001, 002;
+  KHO-UC-001..005; KH-UC-001, 002, 003.
+- UC mới: CA-UC-005, DON-UC-005, KHO-UC-007, KHO-UC-008. Cập nhật danh sách UC và bảng phủ.
+- Câu hỏi mở: đóng 2, 4, 7; trả lời một phần 1, 9, 10; thêm 12-23.
+
+SỬA KÉO THEO (không nêu trong mục E)
+- Bỏ TT-UC-002/EF-3 cũ (chốt "chờ quản trị xác nhận lệch") và CA-UC-004/AF-2 vì không còn PIN xác nhận lệch.
+  Số EF-3 dùng lại cho "còn lỗi tạm thời chưa đóng".
+- Bỏ KHO-UC-003/EF-2.
+- TT-UC-002 bước 7 theo CA-BR-004 (sai sót ghi vào ca đang mở).
+- DON-UC-001/EF-2, EF-3 theo trả kết hợp và CK dư/thiếu; thêm EF-5 theo MENU-BR-002.
+- MENU-UC-002: công thức theo từng hình thức bán (MENU-BR-002).
+- Trace DON-UC-001, DON-UC-002 thêm KHO-BRD-004. Quy ước chung mục 4 về người chịu trách nhiệm (CA-BR-002).
+
+CHƯA CÓ UC
+- Ghi (mở) "lỗi tạm thời" (DON-BR-005): mục E không yêu cầu; DOC-05 mới có bước đóng trước khi chốt ca.
+
+TỰ KIỂM
+- Cột "Quy tắc (BR)" chỉ có BR đã đăng ký; BR mới nhắc trong lời văn "xem DOC-04 <mã>" (script không báo lỗi). Không dẫn DON-BR-004.
+- 29 khối UC; không trùng số bước/AF/EF; không lệch cột bảng.
+- Truy vết: 07-truy-vet-0.2.txt. Checklist 05-checklist.md là của bản 0.1, chưa chạy lại đủ 12 mục.

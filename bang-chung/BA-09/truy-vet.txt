@@ -1,0 +1,201 @@
+{
+ "so_id_theo_loai": {
+  "A": 2,
+  "C": 7,
+  "BO": 4,
+  "BRD": 24,
+  "BR": 47,
+  "ACT": 4,
+  "UC": 32,
+  "CR": 8,
+  "BL": 1
+ },
+ "cr": {
+  "theo_trang_thai": {
+   "Proposed": 7,
+   "Approved": 1,
+   "Rejected": 0,
+   "Deferred": 0,
+   "Implemented": 0
+  },
+  "theo_loai": {
+   "Thêm": 6,
+   "Sửa": 2,
+   "Bỏ": 0,
+   "Biên tập": 0,
+   "Lớn": 0
+  }
+ },
+ "loi": [
+  {
+   "ma": "A3",
+   "id": null,
+   "file": null,
+   "thong_bao": "chế độ mvp thiếu DOC-06"
+  },
+  {
+   "ma": "A3",
+   "id": null,
+   "file": null,
+   "thong_bao": "chế độ mvp thiếu DOC-07"
+  },
+  {
+   "ma": "A3",
+   "id": null,
+   "file": null,
+   "thong_bao": "chế độ mvp thiếu DOC-16"
+  },
+  {
+   "ma": "B4",
+   "id": "KHO-BR-016",
+   "file": "tai-lieu/DOC-04-business-rules.md",
+   "thong_bao": "BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)"
+  },
+  {
+   "ma": "B4",
+   "id": "KHO-BR-017",
+   "file": "tai-lieu/DOC-04-business-rules.md",
+   "thong_bao": "BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)"
+  },
+  {
+   "ma": "B4",
+   "id": "KHO-BR-018",
+   "file": "tai-lieu/DOC-04-business-rules.md",
+   "thong_bao": "BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)"
+  },
+  {
+   "ma": "B4",
+   "id": "MENU-BR-007",
+   "file": "tai-lieu/DOC-04-business-rules.md",
+   "thong_bao": "BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)"
+  },
+  {
+   "ma": "B4",
+   "id": "DON-BR-004",
+   "file": "tai-lieu/DOC-04-business-rules.md",
+   "thong_bao": "BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)"
+  },
+  {
+   "ma": "B4",
+   "id": "CA-BR-006",
+   "file": "tai-lieu/DOC-04-business-rules.md",
+   "thong_bao": "BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)"
+  },
+  {
+   "ma": "B4",
+   "id": "CA-BR-007",
+   "file": "tai-lieu/DOC-04-business-rules.md",
+   "thong_bao": "BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)"
+  }
+ ],
+ "canh_bao": [
+  {
+   "ma": "B1",
+   "id": "CA-BR-003",
+   "file": "tai-lieu/DOC-04-business-rules.md",
+   "thong_bao": "nội dung khác nhau giữa các tài liệu: DOC-03 \"Việc chỉ quản trị được làm\" ≠ DOC-04 \"Việc của quản trị; nhân viên chỉ làm được khi được cấp quyền\""
+  },
+  {
+   "ma": "C4",
+   "id": "CA-UC-001",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "CA-UC-003",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "CA-UC-004",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "CA-UC-005",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "CA-UC-006",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "DON-UC-001",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "DON-UC-002",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "KHO-UC-001",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "KHO-UC-003",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "KHO-UC-004",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "KHO-UC-008",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "KHO-UC-009",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "MENU-UC-001",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "MENU-UC-002",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "MENU-UC-005",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "TT-UC-001",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  },
+  {
+   "ma": "C4",
+   "id": "TT-UC-002",
+   "file": "tai-lieu/DOC-05-use-cases.md",
+   "thong_bao": "UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)"
+  }
+ ]
+}

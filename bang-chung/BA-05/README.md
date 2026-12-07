@@ -1,0 +1,48 @@
+# Bằng chứng BA-05 (DOC-19 prototype)
+
+| Bước | Kết quả |
+|---|---|
+| 1 Nguyên tắc | quy-tac/BA/DOC-19-prototype.md (ở khung chuẩn), chế độ mvp |
+| 2 Đầu vào | DOC-05 0.4 (luồng chính, AF / EF của UC Must), DOC-04 0.4; đọc bằng script trích, không dùng `truy-vet.js xem` |
+| 3 Câu hỏi | DOC-19 mục 7: 5 câu; câu 2, 3, 4 có thể đổi danh sách màn hình |
+| 4 Bản nháp | tai-lieu/DOC-19-prototype.md 0.1, tai-lieu/prototype/index.html; sinh bằng sinh-doc19.py (18 SCR mới) |
+| 5, 6 Checklist | 05-checklist.md |
+| 7 Truy vết | 07-truy-vet.txt, 07-thong-ke.txt. 4 lỗi có từ trước (A3 DOC-06/07/16; B4 DON-BR-004 đã huỷ) |
+| 8 Thuật ngữ | Không có từ mới |
+| 9 Nợ tài liệu | Mục 6 |
+| Xem thử | Trình duyệt rộng 1024 px: mở màn bán hàng, thu tiền, tính tiền thối đúng; không màn nào tràn ngang; không lỗi console. Chưa thử cỡ điện thoại, chưa bấm hết mọi nút |
+
+Phiên chính (Sonnet) tự làm, không giao subagent Opus.
+
+## Bản 0.2 (2026-12-04)
+- Hộp nổi thu tiền, co giãn mọi cỡ; bản 0.1 lưu ở DOC-19-0.1.md, prototype-0.1.html.
+- Thử rộng 320, 768, 1024, 1920 px: không màn nào tràn ngang; hộp nổi ở 320 px nằm trong khung (8..312). Ảnh chụp khi giả lập cỡ bị cắt nên 320 px kiểm bằng số đo, chưa nhìn bằng mắt; chưa thử máy thật.
+
+## Bản 0.3 (2026-12-04)
+- Theo chat: ô chọn tô nổi, hộp chọn riêng từng món (DON-SCR-004), cấu hình tuỳ chọn theo món, hộp nổi, hàng chờ và cách pha hai khung, ảnh món. v03.py, sua-0.3.py; bản 0.2 lưu DOC-19-0.2.md, prototype-0.2.html.
+- Thử: thêm 2 món với lựa chọn khác nhau ra 60.000đ, mở lại dòng giữ đúng lựa chọn; ảnh 16,06 MB lưu thành 0,80 MB; file hỏng báo lỗi; 19 màn không tràn ngang ở 320, 768, 1024 px; không lỗi console.
+- Chưa thử: 1920 px, máy thật, thêm / bỏ nhóm tuỳ chọn bằng tay. Ảnh chỉ giữ trong trình duyệt, tải lại là mất.
+
+## Bản 0.4 (2026-12-04)
+- Ô chọn lý do + ô Khác, nút mở khi đủ; danh sách theo CA-SCR-005 (theo CA-BR-005, không thêm quy tắc). v04.py; bản 0.3 lưu DOC-19-0.3.md, prototype-0.3.html.
+- Thử: làm lại (Khác chưa nhập thì nút mờ), lệch quỹ, tặng (thiếu lý do không thêm được), thêm lý do mới hiện ở màn ghi chi, trả sau; 19 màn không tràn ở 320 px; không lỗi console. Chưa bấm thử huỷ đơn, tiền đầu ca, đối soát, thiếu nguyên liệu.
+
+## Bản 0.5 (2026-12-04)
+- Đăng nhập tài khoản + mật khẩu thay PIN (CR-011, Proposed). v05.py; bản 0.4 lưu DOC-19-0.4.md, prototype-0.4.html; DOC-04, 05, 18 trước sửa ở truoc-cr011/.
+- Đánh hỏi lại: CA-BR-002, CA-BR-007 (DOC-04); CA-UC-001, 002, 003, TT-UC-001 (DOC-05).
+- Thử: nút mở ca và tạo tài khoản chỉ mở khi đủ độ dài; tên tự viết hoa; 19 màn không tràn ở 320 px; không lỗi console. Sửa lỗi ô tích bị phóng to (có từ 0.3).
+
+## Áp CR-009, 010, 011 (2026-12-04)
+- Chủ quán "Duyệt cả 3". DOC-03 1.4 (C-008, MENU-BRD-007, MENU-BR-008, CA-BR-008); DOC-04, DOC-05 0.5; 6 mục hỏi lại trở về ok; DOC-19 0.6. ap-cr.py; bản trước: truoc-ap-cr009-011/.
+- truy-vet: 4 lỗi có từ trước. Không chạy lại checklist đọc cho DOC-03/04/05.
+
+## Rà trả lời của chủ quán (2026-12-04)
+- Câu 2–8 ok; câu 1, ý chính 1–4, 19 dòng màn hình, cổng chốt còn trống. Bản đã trả lời: DOC-19-chu-quan-tra-loi.md. CR-012 Proposed (them-cr012.py). Prototype chưa vẽ theo câu 5–8.
+
+## Bản 0.7, CR-012 (2026-12-04)
+- ap-cr012.py, v06.py, sua-0.7.py; bản trước: truoc-cr012/, prototype-0.6.html. Mục 7–8 DOC-19 giữ nguyên (đã so).
+- Thử: tên "đỗ lan 1" thành DOLAN1; nút con mắt; chi 10.000.000 không đòi duyệt, 10.000.001 đòi duyệt; 5 ảnh chỉ nhận 4; 20 màn không tràn ở 320 px. Lỗi JS do ô duyệt trùng class "ask" đã sửa, bản v=8 không có lỗi mới.
+- Chưa thử: máy thật; khoá 15 phút và mở khoá chỉ là thông báo mẫu. truy-vet: 4 lỗi có từ trước. Không chạy lại checklist đọc.
+
+## Chốt (2026-12-04)
+- "Chốt DOC-19": ghi mục 8, ý chính 1–4 và câu 1 ok. Bản chốt: DOC-19-0.7-da-chot.md, prototype-0.7-da-chot.html (chot.py).

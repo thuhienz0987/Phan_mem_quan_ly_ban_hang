@@ -1,0 +1,31 @@
+TRUY VẾT (tai-lieu/): 5 tài liệu, chế độ: mvp
+  ID theo loại: A=2, C=8, BO=4, BRD=31, BR=51, ACT=4, UC=32, SCR=20, CR=12, BL=1
+  CR theo trạng thái: Proposed=0, Approved=12, Rejected=0, Deferred=0, Implemented=0
+  LỖI: 4
+    ✗ [A3]: chế độ mvp thiếu DOC-06
+    ✗ [A3]: chế độ mvp thiếu DOC-07
+    ✗ [A3]: chế độ mvp thiếu DOC-16
+    ✗ [B4] DON-BR-004 (tai-lieu/DOC-04-business-rules.md): BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)
+  CẢNH BÁO: 20
+    ⚠ [C4] CA-UC-001 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] CA-UC-003 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] CA-UC-004 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] CA-UC-005 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] CA-UC-006 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] DON-UC-001 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] DON-UC-002 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] KHO-UC-001 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] KHO-UC-003 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] KHO-UC-004 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] KHO-UC-008 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] KHO-UC-009 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] MENU-UC-001 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] MENU-UC-002 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] MENU-UC-005 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] TT-UC-001 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [C4] TT-UC-002 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có FR nào trỏ tới (mới kiểm mức UC, chưa kiểm từng bước) (bản nháp)
+    ⚠ [F1] (tai-lieu/DOC-04-business-rules.md): "Dựa trên DOC-03 phiên bản 1.4" nhưng phiên bản hiện tại là 1.5 (dòng 16; bản nháp)
+    ⚠ [F1] (tai-lieu/DOC-05-use-cases.md): "Dựa trên DOC-03 phiên bản 1.4" nhưng phiên bản hiện tại là 1.5 (dòng 13; bản nháp)
+    ⚠ [F1] (tai-lieu/DOC-05-use-cases.md): "Dựa trên DOC-04 phiên bản 0.5" nhưng phiên bản hiện tại là 0.6 (dòng 13; bản nháp)
+  Chưa kiểm bằng script (cần đọc): C8, D1, D2, D3, D5, D6, E3, E6, F2, F3, F4
+Đã ghi tai-lieu/ma-tran-truy-vet.md

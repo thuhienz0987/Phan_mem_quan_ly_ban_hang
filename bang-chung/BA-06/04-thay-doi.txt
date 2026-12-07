@@ -1,0 +1,36 @@
+BA-06 — thay đổi (dự án không dùng git, đếm bằng grep)
+
+tai-lieu/DOC-06-srs.md: file mới, phiên bản 0.1 Draft, mvp, 813 dòng.
+  FR mới: 193
+    MENU  24 (Must 17, Should 4, Could 3)
+    DON   50 (Must 38, Should 7, Could 5)
+    TT    24 (Must 20, Should 1, Could 3)
+    CA    35 (Must 31, Should 4, Could 0)
+    KHO   51 (Must 34, Should 14, Could 3)
+    KH     9 (Must 0, Should 0, Could 9)
+    Cộng 193 (Must 140, Should 30, Could 23)
+  NFR mới: 16 (P01-P02, A01-A04, S01-S03, U01-U03, M01-M02, SC01, C01)
+  Bảng phủ UC -> FR: 17 UC Must, mọi bước hệ thống / AF / EF.
+  Chi tiết FR Must (mục 3.3): 140 dòng, gom theo 17 nhóm UC.
+  Câu hỏi mở mới: 13.
+  Sửa sau lần chạy truy-vet đầu: bỏ "CR-013" (B2: ID chưa định nghĩa), nhóm NFR "Dễ dùng" đổi "Khả dụng" (E1),
+  bỏ "nhanh" (dòng 11) và "một số" (dòng 57).
+
+quy-tac/thuat-ngu-viet-tat.md: thêm 8 dòng ở cuối mục 10
+  QR, px, MB, Sao lưu / Khôi phục, Đồng bộ dữ liệu, Topping, Nhóm tuỳ chọn gia giảm, Công thức thực.
+
+Do script sinh (khi chạy bước 7): tai-lieu/ma-tran-truy-vet.md, thong-ke/ket-qua.json, khối tự động trong dang-lam.md.
+
+=== Bản 0.2 (2026-12-05), theo trả lời 13 câu DOC-06 mục 7 ===
+Bản 0.1 lưu ở DOC-06-0.1.md; DOC-18 trước khi sửa lưu ở DOC-18-0.2-truoc.md.
+tai-lieu/DOC-06-srs.md 0.1 -> 0.2
+  FR thêm 8: DON-FR-051..055 (in phiếu, mẫu phiếu), TT-FR-025 (báo cáo ngày), KHO-FR-052..053 (gợi ý mua)
+  FR huỷ 1: DON-FR-043 (nhắc bàn ngồi lâu) -> dòng [HUỶ], ID giữ, không đánh số lại
+  FR sửa: MENU-FR-012, 015, 018, 021; DON-FR-023, 039 (Should -> Must); TT-FR-021; CA-FR-028, 031;
+          KHO-FR-026, 032, 039, 045; KH-FR-005, 007, 008
+  Đếm sau sửa: 200 FR còn hiệu lực (Must 146, Should 31, Could 23); MENU 24, DON 54, TT 25, CA 35, KHO 53, KH 9
+  NFR sửa: bỏ "(đề xuất)" ở P01, P02, A02, A03, U02; viết lại SC01; S03 ghi phạm vi chờ câu 14
+  Chi tiết Must thêm: DON-FR-039, DON-FR-051..054, TT-FR-025 (146 dòng); sửa MENU-FR-012/015/018, DON-FR-023, TT-FR-021, KHO-FR-032/039
+  Thêm mục 3.4 (FR phụ thuộc CR chưa duyệt); mục 4.2 thêm máy in
+  Mục 7: ghi Trả lời câu 1-13; Duyệt `ok` câu 2-11, 13; câu 1, 12 để trống (còn mơ hồ); thêm câu 14-17
+tai-lieu/DOC-18-change-request.md 0.2 -> 0.3: thêm CR-013..CR-023 (Proposed) ở nhật ký và mục 3

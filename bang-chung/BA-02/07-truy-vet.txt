@@ -1,0 +1,24 @@
+TRUY VẾT (tai-lieu/): 1 tài liệu, chế độ: mvp
+  ID theo loại: A=2, C=7, BO=4, BRD=24, BR=5
+  CR theo trạng thái: Proposed=0, Approved=0, Rejected=0, Deferred=0, Implemented=0
+  LỖI: 17
+    ✗ [A3]: chế độ mvp thiếu DOC-05
+    ✗ [A3]: chế độ mvp thiếu DOC-06
+    ✗ [A3]: chế độ mvp thiếu DOC-07
+    ✗ [A3]: chế độ mvp thiếu DOC-16
+    ✗ [C3] CA-BRD-001 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] CA-BRD-003 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] DON-BRD-001 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] DON-BRD-002 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] KHO-BRD-001 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] KHO-BRD-002 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] KHO-BRD-004 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] KHO-BRD-005 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] MENU-BRD-001 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] MENU-BRD-002 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] TT-BRD-001 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] TT-BRD-002 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+    ✗ [C3] TT-BRD-004 (tai-lieu/DOC-03-brd.md): BRD mức Must chưa được UC hoặc FR phủ và không có lý do ở bảng phủ của DOC-05 (baseline)
+  CẢNH BÁO: 0
+  Chưa kiểm bằng script (cần đọc): C8, D1, D2, D3, D5, D6, E3, E6, F2, F3, F4
+Đã ghi tai-lieu/ma-tran-truy-vet.md

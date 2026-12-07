@@ -1,0 +1,250 @@
+ẢNH HƯỞNG của: CA-UC-001, CA-UC-003
+Tổng: 31 ID bị ảnh hưởng
+  Tầng 1: CA-SCR-001, CA-SCR-002, DON-UC-001
+  Tầng 2: CA-SCR-003, DON-SCR-001, DON-SCR-002, DON-SCR-004, DON-UC-002, DON-UC-004, KH-UC-002, KHO-UC-003, MENU-UC-004, TT-SCR-002, TT-UC-002, TT-UC-003
+  Tầng 3: DON-SCR-003, KHO-SCR-002, KHO-SCR-005, KHO-UC-002, KHO-UC-004, MENU-SCR-003, MENU-UC-002, TT-SCR-001
+  Tầng 4: KHO-SCR-003, KHO-UC-006, MENU-SCR-002
+  Tầng 5: KHO-UC-001, MENU-SCR-001
+  Tầng 6: KHO-SCR-001, MENU-UC-003, TT-UC-001
+Theo loại:
+  UC (15): DON-UC-001, DON-UC-002, DON-UC-004, KH-UC-002, KHO-UC-001, KHO-UC-002, KHO-UC-003, KHO-UC-004, KHO-UC-006, MENU-UC-002, MENU-UC-003, MENU-UC-004, TT-UC-001, TT-UC-002, TT-UC-003
+  SCR (16): CA-SCR-001, CA-SCR-002, CA-SCR-003, DON-SCR-001, DON-SCR-002, DON-SCR-003, DON-SCR-004, KHO-SCR-001, KHO-SCR-002, KHO-SCR-003, KHO-SCR-005, MENU-SCR-001, MENU-SCR-002, MENU-SCR-003, TT-SCR-001, TT-SCR-002
+Theo tài liệu:
+  tai-lieu/DOC-05-use-cases.md: DON-UC-001, DON-UC-002, DON-UC-004, KH-UC-002, KHO-UC-001, KHO-UC-002, KHO-UC-003, KHO-UC-004, KHO-UC-006, MENU-UC-002, MENU-UC-003, MENU-UC-004, TT-UC-001, TT-UC-002, TT-UC-003
+  tai-lieu/DOC-19-prototype.md: CA-SCR-001, CA-SCR-002, CA-SCR-003, DON-SCR-001, DON-SCR-002, DON-SCR-003, DON-SCR-004, KHO-SCR-001, KHO-SCR-002, KHO-SCR-003, KHO-SCR-005, MENU-SCR-001, MENU-SCR-002, MENU-SCR-003, TT-SCR-001, TT-SCR-002
+Tài liệu nhắc tới (không định nghĩa):
+  tai-lieu/DOC-05-use-cases.md
+    dòng 78: DON-UC-001 ← MENU-BRD-001
+    dòng 79: MENU-UC-002, DON-UC-002 ← MENU-BRD-002
+    dòng 80: MENU-UC-003 ← MENU-BRD-003
+    dòng 81: MENU-UC-004, DON-UC-001 ← MENU-BRD-004
+    dòng 82: MENU-UC-002, DON-UC-001 ← MENU-BRD-005
+    dòng 84: DON-UC-001 ← DON-BRD-001
+    dòng 85: DON-UC-002 ← DON-BRD-002
+    dòng 87: DON-UC-004 ← DON-BRD-004
+    dòng 88: DON-UC-001, DON-UC-002 ← DON-BRD-005
+    dòng 89: DON-UC-001 ← TT-BRD-001
+    dòng 90: DON-UC-001, TT-UC-002 ← TT-BRD-002
+    dòng 91: TT-UC-003 ← TT-BRD-003
+    dòng 92: CA-UC-001, TT-UC-001, TT-UC-002 ← TT-BRD-004
+    dòng 93: DON-UC-001, CA-UC-001, CA-UC-003 ← CA-BRD-001
+    dòng 94: CA-UC-001 ← CA-BRD-002
+    dòng 95: CA-UC-003 ← CA-BRD-003
+    dòng 98: KHO-UC-001 ← KHO-BRD-001
+    dòng 99: DON-UC-002 ← KHO-BRD-002
+    dòng 100: KHO-UC-002 ← KHO-BRD-003
+    dòng 101: KHO-UC-003, DON-UC-001, DON-UC-002 ← KHO-BRD-004
+    dòng 102: KHO-UC-004 ← KHO-BRD-005
+    dòng 104: KHO-UC-006 ← KHO-BRD-007
+    dòng 105: KHO-UC-004 ← KHO-BRD-008
+    dòng 106: KH-UC-002 ← KH-BRD-001
+    dòng 107: KH-UC-002 ← KH-BRD-002
+    dòng 181: DON-UC-002 ← Tác nhân phụ
+    dòng 233: KHO-UC-001 ← Tóm tắt
+    dòng 246: DON-UC-001 ← Tóm tắt
+    dòng 305: TT-UC-003 ← Tác nhân phụ
+    dòng 308: CA-UC-001 ← Điều kiện trước (Precondition)
+    dòng 329: DON-UC-002 ← DON-UC-001 — Bán và thu tiền đơn tại qu… › #9
+    dòng 337: TT-UC-003 ← AF-1
+    dòng 339: MENU-UC-004 ← AF-3
+    dòng 341: KH-UC-002 ← AF-5
+    dòng 352: CA-UC-001 ← EF-1
+    dòng 356: MENU-UC-002 ← EF-5
+    dòng 371: DON-UC-001, DON-UC-004 ← Điều kiện trước (Precondition)
+    dòng 399: KHO-UC-003 ← AF-2
+    dòng 401: DON-UC-001 ← AF-4
+    dòng 402: TT-UC-002 ← AF-5
+    dòng 411: DON-UC-004 ← EF-2
+    dòng 412: DON-UC-001, MENU-UC-002 ← EF-3
+    dòng 436: DON-UC-001 ← Tóm tắt
+    dòng 491: KHO-UC-001 ← AF-2
+    dòng 544: DON-UC-001 ← AF-2
+    dòng 566: DON-UC-001 ← Tóm tắt
+    dòng 619: TT-UC-002 ← EF-3
+    dòng 858: MENU-UC-003 ← KHO-UC-001 — Nhập hàng (đầy đủ) › #6
+    dòng 867: TT-UC-001 ← AF-2
+    dòng 868: KHO-UC-006 ← AF-3
+    dòng 888: KHO-UC-003 ← Tóm tắt
+    dòng 917: DON-UC-001, DON-UC-002 ← KHO-UC-003 — Ghi hao hụt và dùng ngoài … › #1
+    dòng 931: KHO-UC-006 ← AF-2
+    dòng 983: KHO-UC-003 ← AF-3
+    dòng 1016: KHO-UC-001, KHO-UC-004 ← Tóm tắt
+    dòng 1155: DON-UC-001 ← Tóm tắt
+    dòng 1193: CA-UC-001, CA-UC-003, TT-UC-001 ← 5. Câu hỏi mở › #1
+    dòng 1194: DON-UC-001 ← 5. Câu hỏi mở › #2
+    dòng 1195: DON-UC-002 ← 5. Câu hỏi mở › #3
+    dòng 1196: DON-UC-001, DON-UC-002, KHO-UC-003 ← 5. Câu hỏi mở › #4
+    dòng 1197: MENU-UC-004 ← 5. Câu hỏi mở › #5
+    dòng 1199: DON-UC-001 ← 5. Câu hỏi mở › #7
+    dòng 1200: TT-UC-002 ← 5. Câu hỏi mở › #8
+    dòng 1201: KH-UC-002 ← 5. Câu hỏi mở › #9
+    dòng 1202: TT-UC-002 ← 5. Câu hỏi mở › #10
+    dòng 1203: DON-UC-004 ← 5. Câu hỏi mở › #11
+    dòng 1204: DON-UC-002, DON-UC-001 ← 5. Câu hỏi mở › #12
+    dòng 1205: DON-UC-002 ← 5. Câu hỏi mở › #13
+    dòng 1206: KHO-UC-003 ← 5. Câu hỏi mở › #14
+    dòng 1207: DON-UC-001, DON-UC-002 ← 5. Câu hỏi mở › #15
+    dòng 1208: KHO-UC-004 ← 5. Câu hỏi mở › #16
+    dòng 1209: MENU-UC-002, DON-UC-001 ← 5. Câu hỏi mở › #17
+    dòng 1210: DON-UC-001, DON-UC-002 ← 5. Câu hỏi mở › #18
+    dòng 1211: DON-UC-002 ← 5. Câu hỏi mở › #19
+    dòng 1212: DON-UC-001, TT-UC-002 ← 5. Câu hỏi mở › #20
+    dòng 1213: DON-UC-001 ← 5. Câu hỏi mở › #21
+    dòng 1214: MENU-UC-004, DON-UC-001 ← 5. Câu hỏi mở › #22
+    dòng 1215: DON-UC-001 ← 5. Câu hỏi mở › #23
+    dòng 1216: DON-UC-001, DON-UC-002 ← 5. Câu hỏi mở › #24
+    dòng 1217: KHO-UC-004 ← 5. Câu hỏi mở › #25
+    dòng 1218: DON-UC-002 ← 5. Câu hỏi mở › #26
+    dòng 1219: CA-UC-003 ← 5. Câu hỏi mở › #27
+    dòng 1220: TT-UC-001 ← 5. Câu hỏi mở › #28
+    dòng 1221: DON-UC-001 ← 5. Câu hỏi mở › #29
+    dòng 1222: TT-UC-002 ← 5. Câu hỏi mở › #30
+    dòng 1225: MENU-UC-003 ← 5. Câu hỏi mở › #33
+  tai-lieu/DOC-18-change-request.md
+    dòng 101: MENU-UC-002, DON-UC-001 ← MENU-UC-002, DON-UC-001
+    dòng 144: DON-UC-001, DON-UC-002 ← DON-UC-001, DON-UC-002
+    dòng 230: KHO-UC-004 ← KHO-BR-001, KHO-BR-002, KHO-BR-011, KHO-BR-012, KHO-BR-015,…
+    dòng 272: DON-UC-001, DON-UC-002, KHO-UC-003 ← CA-BR-005, DON-BR-006, DON-BR-007, KHO-BR-007, KHO-BR-008, …
+    dòng 360: KHO-UC-004 ← KHO-BR-002, KHO-BR-006, KHO-BR-007, KHO-BR-011, KHO-BR-015,…
+  tai-lieu/DOC-19-prototype.md
+    dòng 56: CA-UC-001, CA-SCR-001 ← CA-UC-001
+    dòng 57: CA-UC-001, CA-SCR-001 ← CA-UC-001
+    dòng 58: CA-UC-001, CA-SCR-001 ← CA-UC-001
+    dòng 59: CA-UC-003, CA-SCR-002 ← CA-UC-003
+    dòng 60: CA-UC-003, CA-SCR-002 ← CA-UC-003
+    dòng 66: CA-SCR-003 ← CA-UC-006
+    dòng 67: CA-SCR-003 ← CA-UC-006
+    dòng 68: CA-SCR-003 ← CA-UC-006
+    dòng 69: DON-UC-001, DON-SCR-001 ← DON-UC-001
+    dòng 70: DON-UC-001, DON-SCR-001 ← DON-UC-001
+    dòng 71: DON-UC-001, DON-SCR-002 ← DON-UC-001
+    dòng 72: DON-UC-001, DON-SCR-002 ← DON-UC-001
+    dòng 73: DON-UC-001, DON-SCR-002 ← DON-UC-001
+    dòng 74: DON-UC-002, DON-SCR-003 ← DON-UC-002
+    dòng 75: DON-UC-002, DON-SCR-003 ← DON-UC-002
+    dòng 76: KHO-UC-001, KHO-SCR-001 ← KHO-UC-001
+    dòng 77: KHO-UC-001, KHO-SCR-001 ← KHO-UC-001
+    dòng 78: KHO-UC-001, KHO-SCR-001 ← KHO-UC-001
+    dòng 79: KHO-UC-003, KHO-SCR-002 ← KHO-UC-003
+    dòng 80: KHO-UC-003, KHO-SCR-002 ← KHO-UC-003
+    dòng 81: KHO-UC-003, KHO-SCR-002 ← KHO-UC-003
+    dòng 82: KHO-UC-004, KHO-SCR-003 ← KHO-UC-004
+    dòng 83: KHO-UC-004, KHO-SCR-003 ← KHO-UC-004
+    dòng 84: KHO-UC-004, KHO-SCR-003 ← KHO-UC-004
+    dòng 85: KHO-UC-004, KHO-SCR-003 ← KHO-UC-004
+    dòng 89: KHO-SCR-005 ← KHO-UC-009
+    dòng 90: KHO-SCR-005 ← KHO-UC-009
+    dòng 91: MENU-SCR-001 ← MENU-UC-001
+    dòng 92: MENU-SCR-001 ← MENU-UC-001
+    dòng 93: MENU-SCR-001 ← MENU-UC-001
+    dòng 94: MENU-UC-002, MENU-SCR-002 ← MENU-UC-002
+    dòng 95: MENU-UC-002, MENU-SCR-002 ← MENU-UC-002
+    dòng 96: MENU-UC-002, MENU-SCR-002 ← MENU-UC-002
+    dòng 97: MENU-SCR-003 ← MENU-UC-005
+    dòng 98: MENU-SCR-003 ← MENU-UC-005
+    dòng 99: TT-UC-001, TT-SCR-001 ← TT-UC-001
+    dòng 100: TT-UC-001, TT-SCR-001 ← TT-UC-001
+    dòng 101: TT-UC-001, TT-SCR-001 ← TT-UC-001
+    dòng 102: TT-UC-002, TT-SCR-002 ← TT-UC-002
+    dòng 103: TT-UC-002, TT-SCR-002 ← TT-UC-002
+    dòng 104: TT-UC-002, TT-SCR-002 ← TT-UC-002
+    dòng 112: CA-SCR-001 ← CA-SCR-001 — Mở ca
+    dòng 116: DON-SCR-001 ← DON-SCR-001 — Bán hàng
+    dòng 120: DON-SCR-002 ← DON-SCR-002 — Thu tiền (hộp nổi)
+    dòng 124: DON-SCR-003 ← DON-SCR-003 — Hàng chờ pha
+    dòng 128: DON-SCR-004 ← DON-SCR-004 — Chọn cho món
+    dòng 132: CA-SCR-002 ← CA-SCR-002 — Tài khoản
+    dòng 136: CA-SCR-003 ← CA-SCR-003 — Quyền của nhân viên
+    dòng 148: KHO-SCR-001 ← KHO-SCR-001 — Nhập hàng
+    dòng 152: KHO-SCR-002 ← KHO-SCR-002 — Hao hụt, dùng thêm
+    dòng 156: KHO-SCR-003 ← KHO-SCR-003 — Đối soát
+    dòng 164: KHO-SCR-005 ← KHO-SCR-005 — Báo cuối ngày
+    dòng 168: MENU-SCR-001 ← MENU-SCR-001 — Món và giá
+    dòng 172: MENU-SCR-002 ← MENU-SCR-002 — Công thức món
+    dòng 176: MENU-SCR-003 ← MENU-SCR-003 — Báo hết
+    dòng 180: TT-SCR-001 ← TT-SCR-001 — Ghi khoản chi
+    dòng 184: TT-SCR-002 ← TT-SCR-002 — Chốt ca
+    dòng 188: CA-SCR-001 ← 4. Luồng điều hướng
+    dòng 192: CA-SCR-001, DON-SCR-001 ← 4. Luồng điều hướng
+    dòng 193: DON-SCR-001, DON-SCR-004 ← 4. Luồng điều hướng
+    dòng 194: DON-SCR-001, DON-SCR-002 ← 4. Luồng điều hướng
+    dòng 195: DON-SCR-001, DON-SCR-003 ← 4. Luồng điều hướng
+    dòng 196: DON-SCR-001, MENU-SCR-003 ← 4. Luồng điều hướng
+    dòng 197: DON-SCR-001, TT-SCR-001 ← 4. Luồng điều hướng
+    dòng 198: DON-SCR-001, KHO-SCR-002 ← 4. Luồng điều hướng
+    dòng 199: DON-SCR-001, KHO-SCR-005 ← 4. Luồng điều hướng
+    dòng 200: DON-SCR-001, TT-SCR-002 ← 4. Luồng điều hướng
+    dòng 201: DON-SCR-002, DON-SCR-003 ← 4. Luồng điều hướng
+    dòng 202: DON-SCR-002, DON-SCR-001 ← 4. Luồng điều hướng
+    dòng 203: DON-SCR-004, DON-SCR-001 ← 4. Luồng điều hướng
+    dòng 204: CA-SCR-002, CA-SCR-003 ← 4. Luồng điều hướng
+    dòng 205: CA-SCR-003, CA-SCR-002 ← 4. Luồng điều hướng
+    dòng 206: MENU-SCR-001, MENU-SCR-002 ← 4. Luồng điều hướng
+    dòng 207: MENU-SCR-002, MENU-SCR-001 ← 4. Luồng điều hướng
+    dòng 208: TT-SCR-002, CA-SCR-001 ← 4. Luồng điều hướng
+    dòng 209: CA-SCR-001, DON-SCR-003 ← 4. Luồng điều hướng
+    dòng 210: CA-SCR-001, MENU-SCR-003 ← 4. Luồng điều hướng
+    dòng 211: CA-SCR-001, TT-SCR-001 ← 4. Luồng điều hướng
+    dòng 212: CA-SCR-001, TT-SCR-002 ← 4. Luồng điều hướng
+    dòng 213: CA-SCR-001, KHO-SCR-001 ← 4. Luồng điều hướng
+    dòng 214: CA-SCR-001, KHO-SCR-002 ← 4. Luồng điều hướng
+    dòng 215: CA-SCR-001, KHO-SCR-003 ← 4. Luồng điều hướng
+    dòng 216: CA-SCR-001, KHO-SCR-005 ← 4. Luồng điều hướng
+    dòng 217: CA-SCR-001, MENU-SCR-001 ← 4. Luồng điều hướng
+    dòng 218: CA-SCR-001 ← 4. Luồng điều hướng
+    dòng 219: CA-SCR-001, CA-SCR-002 ← 4. Luồng điều hướng
+    dòng 220: CA-SCR-001 ← 4. Luồng điều hướng
+    dòng 221: CA-SCR-001 ← 4. Luồng điều hướng
+    dòng 242: DON-SCR-001 ← Mở ca
+    dòng 248: CA-UC-001 ← PIN sai
+    dòng 249: CA-UC-001 ← Tài khoản đã khoá
+    dòng 250: CA-UC-001 ← Còn ca chưa chốt
+    dòng 271: DON-SCR-004 ← Bấm món / bấm dòng đơn
+    dòng 272: DON-SCR-002 ← Thu tiền
+    dòng 273: DON-SCR-003 ← Chờ pha
+    dòng 274: MENU-SCR-003 ← Báo hết
+    dòng 275: TT-SCR-001 ← Ghi chi
+    dòng 276: KHO-SCR-002 ← Hao hụt
+    dòng 277: KHO-SCR-005 ← Báo cuối ngày
+    dòng 278: TT-SCR-002 ← Chốt ca
+    dòng 279: DON-SCR-001 ← Huỷ đơn
+    dòng 289: DON-UC-001 ← Mất internet
+    dòng 307: DON-SCR-003 ← Xác nhận đã thu
+    dòng 308: DON-SCR-001 ← Quay lại
+    dòng 334: DON-SCR-003 ← Xong
+    dòng 335: DON-SCR-003 ← Làm lại
+    dòng 336: DON-SCR-003 ← Huỷ món
+    dòng 337: DON-SCR-003 ← Ghi lỗi tạm thời
+    dòng 344: DON-UC-002 ← Đánh dấu xong
+    dòng 363: DON-SCR-001 ← Thêm vào đơn / Cập nhật
+    dòng 364: DON-SCR-001 ← Xoá dòng
+    dòng 386: CA-SCR-002 ← Lưu tài khoản
+    dòng 387: CA-SCR-002 ← Khoá
+    dòng 388: CA-SCR-003 ← Phân quyền
+    dòng 394: CA-UC-003 ← PIN sai quy tắc
+    dòng 395: CA-UC-003 ← Khoá quản trị cuối
+    dòng 409: CA-SCR-002 ← Lưu quyền
+    dòng 477: KHO-SCR-001 ← Xác nhận phiếu
+    dòng 483: KHO-UC-001 ← Số sai
+    dòng 503: KHO-SCR-002 ← Ghi
+    dòng 526: KHO-SCR-003 ← Xác nhận đối soát
+    dòng 532: KHO-UC-004 ← Còn món chờ pha
+    dòng 572: KHO-SCR-005 ← Gửi báo cáo
+    dòng 597: MENU-SCR-001 ← Lưu món
+    dòng 598: MENU-SCR-002 ← Công thức
+    dòng 599: MENU-SCR-001 ← Tạm ngừng
+    dòng 623: MENU-SCR-001 ← Lưu phiên bản mới
+    dòng 624: MENU-SCR-001 ← Quay lại
+    dòng 630: MENU-UC-002 ← Dòng sai
+    dòng 645: MENU-SCR-003 ← Báo hết
+    dòng 646: MENU-SCR-003 ← Mở bán lại
+    dòng 669: TT-SCR-001 ← Lưu khoản chi
+    dòng 675: TT-UC-001 ← Số tiền sai
+    dòng 676: TT-UC-001 ← Vượt ngưỡng
+    dòng 694: CA-SCR-001 ← Chốt ca
+    dòng 700: TT-UC-002 ← Còn đơn chưa thu
+    dòng 713: DON-SCR-002 ← 7. Câu hỏi mở › #2
+    dòng 714: DON-SCR-001, DON-SCR-003 ← 7. Câu hỏi mở › #3
+    dòng 716: CA-SCR-001, CA-SCR-002, TT-SCR-001 ← 7. Câu hỏi mở › #5
+    dòng 717: MENU-SCR-001 ← 7. Câu hỏi mở › #6
+CR liên quan: CR-002, CR-003, CR-005, CR-006, CR-008

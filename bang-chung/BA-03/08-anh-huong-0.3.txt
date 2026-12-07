@@ -1,0 +1,292 @@
+ẢNH HƯỞNG của: KHO-BRD-004, KHO-BRD-005, MENU-BR-006, DON-BR-008, CA-BR-005
+Tổng: 42 ID bị ảnh hưởng
+  Tầng 1: CA-BR-003, CA-UC-001, CA-UC-005, DON-BR-002, DON-BR-003, DON-BR-006, DON-BR-007, DON-UC-001, DON-UC-002, DON-UC-004, KHO-BR-001, KHO-BR-002, KHO-BR-006, KHO-BR-007, KHO-BR-008, KHO-BR-010, KHO-BR-011, KHO-BR-012, KHO-BR-015, KHO-UC-003, KHO-UC-004, KHO-UC-007, KHO-UC-008, MENU-BR-001, MENU-BR-002, MENU-UC-002, TT-BR-004, TT-UC-001, TT-UC-002
+  Tầng 2: CA-BR-004, DON-UC-005, KH-BR-004, KH-UC-002, KHO-UC-001, KHO-UC-002, KHO-UC-006, MENU-UC-004, TT-BR-002, TT-BR-003, TT-UC-003
+  Tầng 3: MENU-UC-003, TT-BR-001
+Theo loại:
+  BR (22): CA-BR-003, CA-BR-004, DON-BR-002, DON-BR-003, DON-BR-006, DON-BR-007, KH-BR-004, KHO-BR-001, KHO-BR-002, KHO-BR-006, KHO-BR-007, KHO-BR-008, KHO-BR-010, KHO-BR-011, KHO-BR-012, KHO-BR-015, MENU-BR-001, MENU-BR-002, TT-BR-001, TT-BR-002, TT-BR-003, TT-BR-004
+  UC (20): CA-UC-001, CA-UC-005, DON-UC-001, DON-UC-002, DON-UC-004, DON-UC-005, KH-UC-002, KHO-UC-001, KHO-UC-002, KHO-UC-003, KHO-UC-004, KHO-UC-006, KHO-UC-007, KHO-UC-008, MENU-UC-002, MENU-UC-003, MENU-UC-004, TT-UC-001, TT-UC-002, TT-UC-003
+Theo tài liệu:
+  tai-lieu/DOC-04-business-rules.md: CA-BR-003, CA-BR-004, DON-BR-002, DON-BR-003, DON-BR-006, DON-BR-007, KH-BR-004, KHO-BR-001, KHO-BR-002, KHO-BR-006, KHO-BR-007, KHO-BR-008, KHO-BR-010, KHO-BR-011, KHO-BR-012, KHO-BR-015, MENU-BR-001, MENU-BR-002, TT-BR-001, TT-BR-002, TT-BR-003, TT-BR-004
+  tai-lieu/DOC-05-use-cases.md: CA-UC-001, CA-UC-005, DON-UC-001, DON-UC-002, DON-UC-004, DON-UC-005, KH-UC-002, KHO-UC-001, KHO-UC-002, KHO-UC-003, KHO-UC-004, KHO-UC-006, KHO-UC-007, KHO-UC-008, MENU-UC-002, MENU-UC-003, MENU-UC-004, TT-UC-001, TT-UC-002, TT-UC-003
+  tai-lieu/DOC-03-brd.md: DON-BR-002, KHO-BR-001, KHO-BR-002
+Tài liệu nhắc tới (không định nghĩa):
+  tai-lieu/DOC-04-business-rules.md
+    dòng 15: KHO-BR-001, KHO-BR-002, DON-BR-002 ← 1. Mục đích & phạm vi
+    dòng 52: DON-BR-006, DON-BR-007, KHO-BRD-004 ← DON-BR-004
+    dòng 89: CA-BR-003, CA-BR-005 ← Ưu tiên khi xung đột
+    dòng 90: KHO-BRD-005 ← Trace
+    dòng 96: KHO-BR-015 ← Phát biểu
+    dòng 97: KHO-BR-011, KHO-BR-015 ← Nếu (IF)
+    dòng 98: CA-BR-005 ← Thì (THEN)
+    dòng 104: CA-BR-005 ← Ưu tiên khi xung đột
+    dòng 105: KHO-BRD-005 ← Trace
+    dòng 158: MENU-BR-006, DON-BR-008 ← Phát biểu
+    dòng 160: DON-BR-006, DON-BR-007 ← Thì (THEN)
+    dòng 161: KHO-BR-007 ← Trừ khi (UNLESS)
+    dòng 166: KHO-BR-007 ← Ưu tiên khi xung đột
+    dòng 175: CA-BR-005 ← Thì (THEN)
+    dòng 176: DON-BR-006, DON-BR-007, KHO-BR-006 ← Trừ khi (UNLESS)
+    dòng 178: DON-BR-007 ← Ví dụ ngoại lệ
+    dòng 181: CA-BR-005, KHO-BR-008 ← Ưu tiên khi xung đột
+    dòng 182: KHO-BRD-004 ← Trace
+    dòng 184: CA-BR-005 ← KHO-BR-007 — Mọi lượng dùng ngoài công thức phải có lý do
+    dòng 192: KHO-BR-012 ← Thì (THEN)
+    dòng 198: KHO-BR-002 ← Ưu tiên khi xung đột
+    dòng 199: KHO-BRD-005 ← Trace
+    dòng 205: KHO-BR-002 ← Phát biểu
+    dòng 207: KHO-BR-012 ← Thì (THEN)
+    dòng 214: KHO-BRD-005 ← Trace
+    dòng 239: MENU-BR-006 ← Thì (THEN)
+    dòng 245: DON-BR-006 ← Ưu tiên khi xung đột
+    dòng 260: DON-BR-008 ← Ưu tiên khi xung đột
+    dòng 269: MENU-BR-001, KHO-BR-006 ← Thì (THEN)
+    dòng 275: CA-BR-003 ← Ưu tiên khi xung đột
+    dòng 282: TT-BR-003 ← Phát biểu
+    dòng 285: TT-BR-003, CA-BR-005, DON-BR-007 ← Trừ khi (UNLESS)
+    dòng 299: CA-BR-005 ← Thì (THEN)
+    dòng 305: CA-BR-003, KH-BR-004 ← Ưu tiên khi xung đột
+    dòng 310: DON-BR-006, DON-BR-007 ← Quy tắc ly 0đ là đơn riêng — [HUỶ]
+    dòng 316: MENU-BR-001 ← Phát biểu
+    dòng 318: CA-BR-005, KHO-BR-006, KHO-BR-008 ← Thì (THEN)
+    dòng 319: DON-BR-007 ← Trừ khi (UNLESS)
+    dòng 321: TT-BR-003 ← Ví dụ ngoại lệ
+    dòng 325: KHO-BRD-004 ← Trace
+    dòng 335: CA-BR-005, KHO-BR-006, KHO-BR-007, KHO-BR-008 ← Thì (THEN)
+    dòng 341: KHO-BR-007, CA-BR-004 ← Ưu tiên khi xung đột
+    dòng 342: KHO-BRD-004 ← Trace
+    dòng 350: CA-BR-005, KHO-BR-006 ← Thì (THEN)
+    dòng 351: DON-BR-003 ← Trừ khi (UNLESS)
+    dòng 356: KHO-BR-007 ← Ưu tiên khi xung đột
+    dòng 366: TT-BR-003 ← Trừ khi (UNLESS)
+    dòng 381: TT-BR-004 ← Trừ khi (UNLESS)
+    dòng 396: DON-BR-006 ← Trừ khi (UNLESS)
+    dòng 416: CA-BR-005 ← Ưu tiên khi xung đột
+    dòng 438: KHO-BR-015, CA-BR-005, KHO-BR-008 ← Phát biểu
+    dòng 441: DON-BR-002 ← Trừ khi (UNLESS)
+    dòng 446: KHO-BR-001, DON-BR-003 ← Ưu tiên khi xung đột
+    dòng 456: DON-BR-007 ← Trừ khi (UNLESS)
+    dòng 459: TT-BR-004 ← Nguồn
+    dòng 476: KHO-BR-007, DON-BR-002, DON-BR-006, DON-BR-007, DON-BR-008, CA-BR-003 ← Ưu tiên khi xung đột
+    dòng 477: KHO-BRD-004 ← Trace
+    dòng 506: DON-BR-003 ← Ưu tiên khi xung đột
+    dòng 515: KHO-BR-008, KHO-BR-007, DON-BR-006, DON-BR-007 ← 3.2 Quy tắc mức Should / Could ▸ full › #1
+    dòng 516: KHO-BR-010 ← 3.2 Quy tắc mức Should / Could ▸ full › #2
+    dòng 517: KHO-BR-010 ← 3.2 Quy tắc mức Should / Could ▸ full › #3
+    dòng 518: KHO-BR-012 ← 3.2 Quy tắc mức Should / Could ▸ full › #4
+    dòng 520: KHO-BR-007, MENU-BR-002 ← 3.2 Quy tắc mức Should / Could ▸ full › #6
+    dòng 523: DON-BR-006 ← 3.2 Quy tắc mức Should / Could ▸ full › #9
+    dòng 525: CA-BR-005 ← 3.2 Quy tắc mức Should / Could ▸ full › #11
+    dòng 528: DON-BR-006 ← 3.2 Quy tắc mức Should / Could ▸ full › #14
+    dòng 543: DON-BR-002 ← 4. Bảng quyết định ▸ full
+    dòng 550: TT-BR-003 ← **Kết quả**
+    dòng 559: KHO-BR-002 ← 5. Câu hỏi mở › #2
+    dòng 560: MENU-BR-002 ← 5. Câu hỏi mở › #3
+    dòng 561: KHO-BR-008 ← 5. Câu hỏi mở › #4
+    dòng 562: KHO-BR-010 ← 5. Câu hỏi mở › #5
+    dòng 563: KHO-BR-012 ← 5. Câu hỏi mở › #6
+    dòng 566: DON-BR-002, CA-BR-003 ← 5. Câu hỏi mở › #9
+    dòng 567: TT-BR-001, TT-BR-003 ← 5. Câu hỏi mở › #10
+    dòng 568: TT-BR-002 ← 5. Câu hỏi mở › #11
+    dòng 569: TT-BR-004 ← 5. Câu hỏi mở › #12
+    dòng 572: KH-BR-004 ← 5. Câu hỏi mở › #15
+    dòng 575: KHO-BR-008 ← 5. Câu hỏi mở › #18
+    dòng 576: CA-BR-005, KHO-BR-001, KHO-BR-002, DON-BR-003 ← 5. Câu hỏi mở › #19
+    dòng 577: KHO-BR-015, KHO-BR-011 ← 5. Câu hỏi mở › #20
+    dòng 578: MENU-BR-006 ← 5. Câu hỏi mở › #21
+    dòng 579: DON-BR-008 ← 5. Câu hỏi mở › #22
+    dòng 580: DON-BR-007, CA-BR-004 ← 5. Câu hỏi mở › #23
+    dòng 581: DON-BR-006 ← 5. Câu hỏi mở › #24
+    dòng 582: DON-BR-003, CA-BR-003 ← 5. Câu hỏi mở › #25
+    dòng 583: DON-BR-006 ← 5. Câu hỏi mở › #26
+    dòng 585: MENU-BR-006 ← 5. Câu hỏi mở › #28
+    dòng 586: DON-BR-008 ← 5. Câu hỏi mở › #29
+    dòng 587: KHO-BR-015 ← 5. Câu hỏi mở › #30
+    dòng 588: DON-BR-006, DON-BR-007 ← 5. Câu hỏi mở › #31
+    dòng 591: DON-BR-007, CA-BR-005 ← 5. Câu hỏi mở › #34
+  tai-lieu/DOC-05-use-cases.md
+    dòng 61: DON-UC-001 ← MENU-BRD-001
+    dòng 62: MENU-UC-002, DON-UC-002 ← MENU-BRD-002
+    dòng 63: MENU-UC-003 ← MENU-BRD-003
+    dòng 64: MENU-UC-004, DON-UC-001 ← MENU-BRD-004
+    dòng 65: DON-UC-001, DON-UC-005 ← DON-BRD-001
+    dòng 66: DON-UC-002 ← DON-BRD-002
+    dòng 68: DON-UC-004 ← DON-BRD-004
+    dòng 69: DON-UC-001 ← TT-BRD-001
+    dòng 70: DON-UC-001, TT-UC-002 ← TT-BRD-002
+    dòng 71: TT-UC-003 ← TT-BRD-003
+    dòng 72: CA-UC-001, TT-UC-001, TT-UC-002 ← TT-BRD-004
+    dòng 73: DON-UC-001, DON-UC-005, CA-UC-001 ← CA-BRD-001
+    dòng 74: CA-UC-001 ← CA-BRD-002
+    dòng 75: CA-UC-005, KHO-UC-007 ← CA-BRD-003
+    dòng 76: KHO-UC-001 ← KHO-BRD-001
+    dòng 77: DON-UC-002 ← KHO-BRD-002
+    dòng 78: KHO-UC-002 ← KHO-BRD-003
+    dòng 79: KHO-BRD-004, KHO-UC-003, DON-UC-001, DON-UC-002, CA-UC-005, KHO-UC-007 ← KHO-BRD-004
+    dòng 80: KHO-BRD-005, KHO-UC-004, KHO-UC-008 ← KHO-BRD-005
+    dòng 82: KHO-UC-006 ← KHO-BRD-007
+    dòng 83: KH-UC-002 ← KH-BRD-001
+    dòng 84: KH-UC-002 ← KH-BRD-002
+    dòng 93: CA-UC-005, CA-BR-005 ← 4. Đặc tả use case
+    dòng 136: DON-UC-002 ← Tác nhân phụ
+    dòng 151: MENU-BR-002 ← MENU-UC-002 — Khai báo công thức món (đ… › #3
+    dòng 152: MENU-BR-002 ← MENU-UC-002 — Khai báo công thức món (đ… › #4
+    dòng 162: MENU-BR-006 ← AF-3
+    dòng 174: KHO-UC-001 ← Tóm tắt
+    dòng 182: DON-UC-001, DON-BR-006 ← Tóm tắt
+    dòng 190: TT-UC-003 ← Tác nhân phụ
+    dòng 193: CA-UC-001 ← Điều kiện trước (Precondition)
+    dòng 198: KHO-BRD-004 ← Trace
+    dòng 204: MENU-BR-006 ← DON-UC-001 — Bán và thu tiền đơn tại qu… › #2
+    dòng 205: MENU-BR-001, MENU-BR-006, TT-BR-003 ← DON-UC-001 — Bán và thu tiền đơn tại qu… › #3
+    dòng 208: TT-BR-001 ← DON-UC-001 — Bán và thu tiền đơn tại qu… › #6
+    dòng 210: DON-BR-003, DON-BR-002 ← DON-UC-001 — Bán và thu tiền đơn tại qu… › #8
+    dòng 211: DON-UC-002, DON-BR-002 ← DON-UC-001 — Bán và thu tiền đơn tại qu… › #9
+    dòng 216: TT-BR-002, TT-UC-003 ← AF-1
+    dòng 217: DON-BR-003 ← AF-2
+    dòng 218: MENU-UC-004 ← AF-3
+    dòng 219: DON-BR-002, CA-BR-005 ← AF-4
+    dòng 220: KH-UC-002 ← AF-5
+    dòng 221: DON-BR-006 ← AF-6
+    dòng 222: DON-BR-008 ← AF-7
+    dòng 223: TT-BR-001, TT-BR-003 ← AF-8
+    dòng 228: CA-UC-001 ← EF-1
+    dòng 231: DON-BR-003 ← EF-4
+    dòng 232: MENU-BR-002, MENU-UC-002 ← EF-5
+    dòng 241: DON-UC-001, DON-UC-004 ← Điều kiện trước (Precondition)
+    dòng 246: KHO-BRD-004 ← Trace
+    dòng 253: DON-BR-002 ← DON-UC-002 — Pha món và đánh dấu xong (… › #3
+    dòng 254: KHO-BR-006 ← DON-UC-002 — Pha món và đánh dấu xong (… › #4
+    dòng 256: KHO-BR-006, KHO-BR-001 ← DON-UC-002 — Pha món và đánh dấu xong (… › #6
+    dòng 263: DON-BR-007, KHO-UC-003 ← AF-2
+    dòng 265: DON-UC-001, DON-BR-008 ← AF-4
+    dòng 266: TT-UC-002 ← AF-5
+    dòng 272: DON-UC-004 ← EF-2
+    dòng 273: DON-UC-001, MENU-UC-002, MENU-BR-002 ← EF-3
+    dòng 287: MENU-BR-006, DON-UC-001, DON-BR-002 ← Tóm tắt
+    dòng 295: DON-BR-003 ← Tóm tắt
+    dòng 317: CA-BR-005 ← TT-UC-001 — Ghi khoản chi từ quỹ ca (đầ… › #2
+    dòng 326: KHO-UC-001 ← AF-2
+    dòng 354: TT-BR-004 ← TT-UC-002 — Chốt ca và đối soát quỹ (đầ… › #3
+    dòng 358: CA-BR-004 ← TT-UC-002 — Chốt ca và đối soát quỹ (đầ… › #7
+    dòng 364: TT-BR-004, CA-BR-005 ← AF-1
+    dòng 365: DON-BR-002, DON-UC-001 ← AF-2
+    dòng 379: DON-UC-001 ← Tóm tắt
+    dòng 410: CA-BR-005 ← AF-1
+    dòng 418: TT-UC-002 ← EF-3
+    dòng 509: KHO-BRD-004 ← Trace
+    dòng 514: CA-BR-005 ← CA-UC-005 — Cấu hình danh sách lý do (đ… › #1
+    dòng 555: MENU-UC-003, KHO-BR-001 ← KHO-UC-001 — Nhập hàng (đầy đủ) › #6
+    dòng 561: TT-UC-001 ← AF-2
+    dòng 562: KHO-UC-006 ← AF-3
+    dòng 568: KHO-BR-001 ← EF-2
+    dòng 574: KHO-BR-010, KHO-UC-003, KHO-BR-001 ← Tóm tắt
+    dòng 582: KHO-UC-007 ← Tác nhân phụ
+    dòng 590: KHO-BRD-004 ← Trace
+    dòng 595: DON-UC-001, DON-UC-002 ← KHO-UC-003 — Ghi hao hụt và dùng ngoài … › #1
+    dòng 597: KHO-BR-007, CA-BR-005 ← KHO-UC-003 — Ghi hao hụt và dùng ngoài … › #3
+    dòng 599: KHO-BR-001 ← KHO-UC-003 — Ghi hao hụt và dùng ngoài … › #5
+    dòng 600: KHO-BR-008 ← KHO-UC-003 — Ghi hao hụt và dùng ngoài … › #6
+    dòng 605: KHO-UC-007 ← AF-1
+    dòng 606: KHO-UC-006 ← AF-2
+    dòng 619: KHO-BR-012 ← Kích hoạt (Trigger)
+    dòng 620: KHO-BR-015 ← Điều kiện trước (Precondition)
+    dòng 625: KHO-BRD-005 ← Trace
+    dòng 631: KHO-BR-012 ← KHO-UC-004 — Đối soát tồn kho (đầy đủ) › #2
+    dòng 634: KHO-BR-015, KHO-BR-002 ← KHO-UC-004 — Đối soát tồn kho (đầy đủ) › #5
+    dòng 635: KHO-BR-002 ← KHO-UC-004 — Đối soát tồn kho (đầy đủ) › #6
+    dòng 637: KHO-BR-011, KHO-BR-001 ← KHO-UC-004 — Đối soát tồn kho (đầy đủ) › #8
+    dòng 644: KHO-UC-003 ← AF-3
+    dòng 664: KHO-UC-001, KHO-UC-004 ← Tóm tắt
+    dòng 672: KHO-BR-008 ← Tóm tắt
+    dòng 674: KHO-BRD-004 ← Trace
+    dòng 688: KHO-BRD-005 ← Trace
+    dòng 694: KHO-BR-015 ← KHO-UC-008 — Đặt mức cho phép đối soát … › #2
+    dòng 698: KHO-BR-015 ← KHO-UC-008 — Đặt mức cho phép đối soát … › #6
+    dòng 723: DON-UC-001, DON-BR-006 ← Tóm tắt
+    dòng 746: CA-UC-001, TT-UC-001 ← 5. Câu hỏi mở › #1
+    dòng 747: DON-UC-001 ← 5. Câu hỏi mở › #2
+    dòng 748: DON-UC-002 ← 5. Câu hỏi mở › #3
+    dòng 749: DON-UC-001, DON-UC-002, KHO-UC-003, DON-BR-006, DON-BR-007 ← 5. Câu hỏi mở › #4
+    dòng 750: MENU-UC-004 ← 5. Câu hỏi mở › #5
+    dòng 752: DON-UC-001 ← 5. Câu hỏi mở › #7
+    dòng 753: TT-UC-002 ← 5. Câu hỏi mở › #8
+    dòng 754: KH-UC-002 ← 5. Câu hỏi mở › #9
+    dòng 755: TT-UC-002 ← 5. Câu hỏi mở › #10
+    dòng 756: DON-UC-004 ← 5. Câu hỏi mở › #11
+    dòng 757: MENU-BR-002, DON-UC-002, DON-UC-001 ← 5. Câu hỏi mở › #12
+    dòng 758: DON-UC-002 ← 5. Câu hỏi mở › #13
+    dòng 759: KHO-UC-003, KHO-UC-007 ← 5. Câu hỏi mở › #14
+    dòng 760: CA-UC-005, DON-UC-001, DON-UC-002 ← 5. Câu hỏi mở › #15
+    dòng 761: KHO-UC-004, KHO-UC-008 ← 5. Câu hỏi mở › #16
+    dòng 762: MENU-UC-002, DON-UC-001 ← 5. Câu hỏi mở › #17
+    dòng 763: DON-UC-001, DON-UC-002 ← 5. Câu hỏi mở › #18
+    dòng 764: DON-UC-002 ← 5. Câu hỏi mở › #19
+    dòng 765: DON-UC-001, TT-UC-002 ← 5. Câu hỏi mở › #20
+    dòng 766: DON-UC-001, DON-UC-005 ← 5. Câu hỏi mở › #21
+    dòng 767: MENU-UC-004, DON-UC-001 ← 5. Câu hỏi mở › #22
+    dòng 768: TT-BR-002, DON-UC-001 ← 5. Câu hỏi mở › #23
+    dòng 769: DON-UC-001, DON-UC-002 ← 5. Câu hỏi mở › #24
+    dòng 770: KHO-UC-004, KHO-UC-008 ← 5. Câu hỏi mở › #25
+    dòng 771: DON-UC-002, CA-UC-005 ← 5. Câu hỏi mở › #26
+  tai-lieu/DOC-18-change-request.md
+    dòng 48: KHO-BR-006, KHO-BR-007, KHO-BR-008, KHO-BR-010, KHO-BR-011, KHO-BR-012, KHO-BR-015, MENU-BR-001, MENU-BR-002, MENU-BR-006, DON-BR-003, DON-BR-006, DON-BR-007, DON-BR-008, TT-BR-001, TT-BR-002, TT-BR-003, TT-BR-004, CA-BR-003, CA-BR-004, CA-BR-005, KH-BR-004 ← KHO-BR-003, KHO-BR-004, KHO-BR-005, KHO-BR-006, KHO-BR-007,…
+    dòng 76: MENU-BR-006 ← Lý do
+    dòng 83: MENU-BR-006 ← MENU-BR-006
+    dòng 84: MENU-UC-002, DON-UC-001 ← MENU-UC-002, DON-UC-001
+    dòng 120: DON-BR-008 ← DON-BR-008
+    dòng 121: DON-UC-001, DON-UC-002 ← DON-UC-001, DON-UC-002
+    dòng 157: CA-BR-005 ← CA-BR-005
+    dòng 158: CA-UC-005 ← CA-UC-005
+    dòng 182: KHO-BRD-005 ← CR-005 — Sửa KHO-BRD-005: đối soát theo khoảng thời gian bấ…
+    dòng 186: KHO-BRD-005 ← Đổi gì
+    dòng 194: KHO-BRD-005 ← KHO-BRD-005
+    dòng 195: KHO-BR-001, KHO-BR-002, KHO-BR-011, KHO-BR-012, KHO-BR-015, KHO-UC-004, KHO-UC-008 ← KHO-BR-001, KHO-BR-002, KHO-BR-011, KHO-BR-012, KHO-BR-015,…
+    dòng 218: KHO-BRD-004 ← CR-006 — Sửa KHO-BRD-004: món tặng trên bill, ly làm lại gh…
+    dòng 222: KHO-BRD-004 ← Đổi gì
+    dòng 230: KHO-BRD-004 ← KHO-BRD-004
+    dòng 231: CA-BR-005, DON-BR-006, DON-BR-007, KHO-BR-007, KHO-BR-008, KHO-BR-010, CA-UC-005, DON-UC-001, DON-UC-002, KHO-UC-003, KHO-UC-007 ← CA-BR-005, DON-BR-006, DON-BR-007, KHO-BR-007, KHO-BR-008, …
+CR liên quan: CR-001, CR-002, CR-003, CR-004, CR-005, CR-006
+=== riêng KHO-BRD-004
+ẢNH HƯỞNG của: KHO-BRD-004
+Tổng: 44 ID bị ảnh hưởng
+  Tầng 1: CA-BR-005, CA-UC-005, DON-BR-006, DON-BR-007, DON-UC-001, DON-UC-002, KHO-BR-007, KHO-BR-008, KHO-BR-010, KHO-UC-003, KHO-UC-007
+  Tầng 2: CA-BR-003, CA-BR-004, CA-UC-001, DON-BR-002, DON-BR-003, DON-BR-008, DON-UC-004, KH-UC-002, KHO-BR-001, KHO-BR-002, KHO-BR-006, KHO-UC-002, KHO-UC-004, MENU-BR-001, MENU-UC-002, MENU-UC-004, TT-BR-003, TT-BR-004, TT-UC-001, TT-UC-002, TT-UC-003
+  Tầng 3: DON-UC-005, KH-BR-004, KHO-BR-011, KHO-BR-015, KHO-UC-001, KHO-UC-006, MENU-BR-002, MENU-BR-006, TT-BR-001, TT-BR-002
+  Tầng 4: KHO-UC-008, MENU-UC-003
+Theo loại:
+=== riêng KHO-BRD-005
+ẢNH HƯỞNG của: KHO-BRD-005
+Tổng: 42 ID bị ảnh hưởng
+  Tầng 1: KHO-BR-001, KHO-BR-002, KHO-BR-011, KHO-BR-012, KHO-BR-015, KHO-UC-004, KHO-UC-008
+  Tầng 2: CA-BR-003, DON-UC-002, KHO-UC-001, KHO-UC-002, KHO-UC-003, KHO-UC-006
+  Tầng 3: CA-BR-005, DON-BR-003, DON-UC-001, MENU-BR-006, MENU-UC-002, MENU-UC-003, TT-UC-001
+  Tầng 4: CA-UC-001, CA-UC-005, DON-BR-002, DON-BR-006, DON-BR-007, DON-BR-008, DON-UC-004, DON-UC-005, KH-BR-004, KH-UC-002, KHO-BR-006, KHO-BR-007, MENU-BR-001, MENU-UC-004, TT-BR-004, TT-UC-002, TT-UC-003
+  Tầng 5: CA-BR-004, MENU-BR-002, TT-BR-002, TT-BR-003
+  Tầng 6: TT-BR-001
+Theo loại:
+=== riêng MENU-BR-006
+ẢNH HƯỞNG của: MENU-BR-006
+Tổng: 40 ID bị ảnh hưởng
+  Tầng 1: DON-UC-001, DON-UC-004, KHO-BR-006, MENU-BR-001, MENU-UC-002
+  Tầng 2: DON-BR-006, DON-BR-007, DON-BR-008, DON-UC-002, KH-UC-002, KHO-BR-007, KHO-UC-003, MENU-UC-004, TT-UC-002, TT-UC-003
+  Tầng 3: CA-BR-004, CA-BR-005, CA-UC-001, DON-BR-002, KHO-UC-002, KHO-UC-004, MENU-BR-002, TT-BR-003
+  Tầng 4: CA-BR-003, CA-UC-005, DON-BR-003, KHO-BR-001, KHO-BR-002, KHO-UC-006, TT-BR-001, TT-BR-004, TT-UC-001
+  Tầng 5: DON-UC-005, KH-BR-004, KHO-BR-011, KHO-BR-015, KHO-UC-001, TT-BR-002
+  Tầng 6: KHO-UC-008, MENU-UC-003
+Theo loại:
+=== riêng DON-BR-008
+ẢNH HƯỞNG của: DON-BR-008
+Tổng: 40 ID bị ảnh hưởng
+  Tầng 1: CA-BR-005, DON-UC-001, DON-UC-002, KHO-BR-006, MENU-BR-002
+  Tầng 2: CA-BR-003, CA-UC-001, CA-UC-005, DON-BR-002, DON-BR-003, DON-BR-006, DON-BR-007, DON-UC-004, KH-UC-002, KHO-BR-001, KHO-BR-002, KHO-BR-007, KHO-UC-003, MENU-BR-006, MENU-UC-002, MENU-UC-004, TT-BR-004, TT-UC-001, TT-UC-002, TT-UC-003
+  Tầng 3: CA-BR-004, DON-UC-005, KH-BR-004, KHO-BR-011, KHO-BR-015, KHO-UC-001, KHO-UC-002, KHO-UC-004, MENU-BR-001, TT-BR-002, TT-BR-003
+  Tầng 4: KHO-UC-006, KHO-UC-008, MENU-UC-003, TT-BR-001
+Theo loại:
+=== riêng CA-BR-005
+ẢNH HƯỞNG của: CA-BR-005
+Tổng: 40 ID bị ảnh hưởng
+  Tầng 1: CA-BR-003, CA-UC-001, CA-UC-005, DON-BR-002, DON-BR-003, DON-BR-006, DON-BR-007, DON-BR-008, DON-UC-001, KHO-BR-001, KHO-BR-002, KHO-BR-007, KHO-UC-003, TT-BR-004, TT-UC-001, TT-UC-002
+  Tầng 2: CA-BR-004, DON-UC-002, DON-UC-004, DON-UC-005, KH-BR-004, KH-UC-002, KHO-BR-006, KHO-BR-011, KHO-BR-015, KHO-UC-001, KHO-UC-002, KHO-UC-004, MENU-BR-001, MENU-BR-002, MENU-BR-006, MENU-UC-004, TT-BR-002, TT-BR-003, TT-UC-003
+  Tầng 3: KHO-UC-006, KHO-UC-008, MENU-UC-002, MENU-UC-003, TT-BR-001
+Theo loại:
