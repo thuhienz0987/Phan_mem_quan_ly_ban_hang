@@ -75,3 +75,5 @@ const t=document.querySelector('#TT-SCR-001>button.p');if(over&&!(v('au').length
 document.querySelector('#CA-SCR-006>button.p').disabled=!(v('op').length>=6&&v('cp').length>=6&&v('cp')===v('cp2'))};
 $$('input[type=password]').forEach(i=>{const w=document.createElement('span');w.className='eye';i.before(w);const b=document.createElement('button');b.type='button';b.textContent='👁';b.setAttribute('aria-label','Xem hoặc ẩn mật khẩu');b.onclick=e=>{e.preventDefault();i.type=i.type==='password'?'text':'password'};w.append(i,b)});
 guard();'''
+
+exec(open('bang-chung/BA-05/v07.py', encoding='utf-8').read())

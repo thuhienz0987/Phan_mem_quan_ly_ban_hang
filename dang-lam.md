@@ -19,6 +19,6 @@
 **Chờ người dùng duyệt:** BA-06
 **Bị chặn:** BA-07 (chờ BA-06); DEV-01 (chờ BA-06); DEV-02 (chờ DEV-01, TEST-01); DEV-03 (chờ DEV-02); DEV-04 (chờ DEV-03); TEST-01 (chờ BA-07)
 **Làm được ngay:** không có
-**Truy vết:** 3 lỗi, 155 cảnh báo — xem tai-lieu/ma-tran-truy-vet.md
+**Truy vết:** 3 lỗi, 146 cảnh báo — xem tai-lieu/ma-tran-truy-vet.md
 **Cảnh báo:** không có
 <!-- thong-ke:ket-thuc -->

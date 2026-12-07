@@ -303,12 +303,12 @@ Mã việc trong bảng việc (ví dụ `BA-01`, `C-01`) chỉ có 2 chữ số
 | Phụ thuộc / Thư viện | Dependency / Library | Code của bên khác mà dự án dùng lại; thêm mới phải hỏi người dùng |
 | Commit / Push | — | Lưu một mốc thay đổi vào git / đẩy mốc đó lên kho chung |
 | VietQR | — | Chuẩn mã QR chuyển khoản chung của các ngân hàng Việt Nam; mã có thể ghi sẵn số tiền và nội dung |
-| PIN | Personal Identification Number | Mã số ngắn để nhân viên xác nhận mình là ai trên máy chung |
+| PIN | Personal Identification Number | Mã số ngắn để nhân viên xác nhận mình là ai trên máy chung. Dự án quán HIÊN không dùng PIN: đăng nhập bằng tài khoản và mật khẩu (CR-011) |
 | Đơn vị gốc | Base unit | Đơn vị nhỏ nhất dùng để cân, đo, đếm một nguyên liệu trong kho (ví dụ g, ml, cái) |
 | Hệ số quy đổi | Conversion factor | Số dùng để đổi từ đơn vị mua về sang đơn vị gốc (ví dụ 1 kg = 1.000 g) |
 | Lô | Batch | Một đợt nhập hàng hoặc một mẻ làm sẵn, có số lượng và ngày riêng |
 | Tồn tính / Tồn đếm | Calculated stock / Counted stock | Tồn tính là số phần mềm tính ra từ các dòng nhập, xuất; tồn đếm là số thực tế người ta đếm được trên kệ |
-| Mức cho phép | Tolerance | Mức chênh lệch giữa tồn đếm và tồn tính được coi là chấp nhận được; vượt mức thì cần quản trị xác nhận bằng PIN |
+| Mức cho phép | Tolerance | Mức chênh lệch giữa tồn đếm và tồn tính được coi là chấp nhận được; vượt mức thì phải ghi lý do (DOC-04 KHO-BR-002) |
 | Ly 0đ | — | Ly làm miễn phí (ví dụ khách làm đổ, làm lại): vẫn trừ kho theo công thức, nhưng không tính tiền và không cộng điểm |
 | Lỗi tạm thời | — | Trạng thái ghi nhận một ly hoặc đơn bị sai sót trong ca (ví dụ quên ghi đơn); phải được đóng bằng cách xử lý trước khi chốt ca |
 | Trả sau | Pay later | Khách gọi món rồi thanh toán sau; đơn ghi là chưa trả cho đến khi thu tiền |

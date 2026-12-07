@@ -1,11 +1,11 @@
 TRUY VẾT (tai-lieu/): 6 tài liệu, chế độ: mvp
-  ID theo loại: A=2, C=8, BO=4, BRD=31, BR=51, ACT=4, UC=32, SCR=20, FR=200, NFR=16, CR=23, BL=1
-  CR theo trạng thái: Proposed=11, Approved=12, Rejected=0, Deferred=0, Implemented=0
+  ID theo loại: A=2, C=8, BO=4, BRD=33, BR=53, ACT=4, UC=35, SCR=20, FR=204, NFR=16, CR=24, BL=1
+  CR theo trạng thái: Proposed=1, Approved=23, Rejected=0, Deferred=0, Implemented=0
   LỖI: 3
     ✗ [A3]: chế độ mvp thiếu DOC-07
     ✗ [A3]: chế độ mvp thiếu DOC-16
     ✗ [B4] DON-BR-004 (tai-lieu/DOC-04-business-rules.md): BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)
-  CẢNH BÁO: 155
+  CẢNH BÁO: 151
     ⚠ [C6] CA-FR-001 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
     ⚠ [C6] CA-FR-002 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
     ⚠ [C6] CA-FR-003 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
@@ -76,15 +76,10 @@ TRUY VẾT (tai-lieu/): 6 tài liệu, chế độ: mvp
     ⚠ [C6] DON-FR-037 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
     ⚠ [C6] DON-FR-038 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
     ⚠ [C6] DON-FR-039 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-    ⚠ [C5] DON-FR-051 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
     ⚠ [C6] DON-FR-051 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-    ⚠ [C5] DON-FR-052 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
     ⚠ [C6] DON-FR-052 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-    ⚠ [C5] DON-FR-053 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
     ⚠ [C6] DON-FR-053 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-    ⚠ [C5] DON-FR-054 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
     ⚠ [C6] DON-FR-054 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-    ⚠ [C5] DON-FR-055 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
     ⚠ [C6] KHO-FR-001 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
     ⚠ [C6] KHO-FR-002 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
     ⚠ [C6] KHO-FR-003 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
@@ -156,10 +151,11 @@ TRUY VẾT (tai-lieu/): 6 tài liệu, chế độ: mvp
     ⚠ [C6] TT-FR-019 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
     ⚠ [C6] TT-FR-020 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
     ⚠ [C6] TT-FR-021 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-    ⚠ [C5] TT-FR-025 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
     ⚠ [C6] TT-FR-025 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-    ⚠ [F1] (tai-lieu/DOC-04-business-rules.md): "Dựa trên DOC-03 phiên bản 1.4" nhưng phiên bản hiện tại là 1.5 (dòng 16; bản nháp)
-    ⚠ [F1] (tai-lieu/DOC-05-use-cases.md): "Dựa trên DOC-03 phiên bản 1.4" nhưng phiên bản hiện tại là 1.5 (dòng 13; bản nháp)
-    ⚠ [F1] (tai-lieu/DOC-05-use-cases.md): "Dựa trên DOC-04 phiên bản 0.5" nhưng phiên bản hiện tại là 0.6 (dòng 13; bản nháp)
+    ⚠ [C10] DON-UC-006 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có SCR nào trỏ tới (mới kiểm mức UC)
+    ⚠ [C10] TT-UC-004 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có SCR nào trỏ tới (mới kiểm mức UC)
+    ⚠ [C10] TT-UC-005 (tai-lieu/DOC-05-use-cases.md): UC mức Must chưa có SCR nào trỏ tới (mới kiểm mức UC)
+    ⚠ [F1] (tai-lieu/DOC-19-prototype.md): "Dựa trên DOC-05 phiên bản 0.6" nhưng phiên bản hiện tại là 0.7 (dòng 20; bản nháp)
+    ⚠ [F1] (tai-lieu/DOC-19-prototype.md): "Dựa trên DOC-04 phiên bản 0.6" nhưng phiên bản hiện tại là 0.7 (dòng 20; bản nháp)
   Chưa kiểm bằng script (cần đọc): C8, D1, D2, D3, D5, D6, E3, E6, F2, F3, F4
 Đã ghi tai-lieu/ma-tran-truy-vet.md

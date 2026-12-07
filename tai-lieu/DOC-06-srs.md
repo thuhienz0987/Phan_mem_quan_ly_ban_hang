@@ -2,12 +2,13 @@
 
 | Phiên bản | Ngày | Trạng thái | Việc | Chế độ |
 |---|---|---|---|---|
-| 0.3 | 2026-12-05 | Draft | BA-06 | mvp |
+| 0.4 | 2026-12-07 | Draft | BA-06 | mvp |
 
 > Nguyên tắc: `quy-tac/BA/DOC-06-srs.md`. Mục có `▸ full` chỉ bắt buộc ở chế độ standard.
 > Từ viết tắt và thuật ngữ: `quy-tac/thuat-ngu-viet-tat.md`.
 > Bỏ mục full thì giữ tiêu đề và ghi `> Nợ tài liệu: <lý do>`.
 > Bản 0.2 (2026-12-05): cập nhật theo trả lời 13 câu ở mục 7 của chủ quán. Phần phải đổi ở DOC-03/04/05/19 lập thành CR-013 … CR-023 (DOC-18, Proposed); FR phụ thuộc CR ghi "chờ CR-0NN" và liệt kê ở mục 3.4.
+> Bản 0.4 (2026-12-07): chủ quán duyệt CR-013 … CR-023 và câu 1, 12 mục 7 (chat 2026-12-07: "Duyệt tất cả"). FR đổi nguồn từ CR sang UC, BRD, BR mới (DON-UC-006, TT-UC-004, TT-UC-005, DON-BRD-006, TT-BRD-005, DON-BR-009, TT-BR-006); CA-BR-007 thành 6 việc; khổ phiếu 80 mm. Còn CR-024 chờ duyệt (mục 3.4).
 
 **Cách đọc cho chủ quán.** Mỗi dòng `FR` (yêu cầu chức năng) là một việc phần mềm phải làm, bắt đầu bằng "Hệ thống phải …".
 Cột "Nguồn" chỉ ra bước nào trong kịch bản sử dụng (DOC-05) sinh ra yêu cầu đó. Cột "Đợt" theo DOC-03 mục 3.1
@@ -28,15 +29,15 @@ chủ quán chưa chốt, có câu hỏi ở mục 7. Chủ quán duyệt bằng
 | 8 | Chi tiết đầu vào, xử lý, đầu ra, lỗi của mọi FR mức Must | Mục 3.3 | |
 | 9 | Yêu cầu phi chức năng tối thiểu (tốc độ, mất mạng, sao lưu, bảo mật, cỡ màn hình) | Mục 5 | |
 | 10 | Câu hỏi mở cần chủ quán trả lời | Mục 7 | |
-| 11 | FR thay đổi theo trả lời mục 7, phụ thuộc CR-013 … CR-024 chưa duyệt | Mục 3.4 | |
+| 11 | FR phụ thuộc CR chưa duyệt: chỉ còn CR-024 (nhiều nhóm một bàn, ghép bàn); CR-013 … CR-023 đã duyệt và áp | Mục 3.4 | |
 
 ## 1. Giới thiệu & phạm vi
 
 - Module: MENU (menu và công thức), DON (đơn hàng và bàn), TT (thanh toán), CA (ca và tài khoản), KHO (kho và đối soát),
 KH (khách hàng). Một DOC-06 chung, chia theo module (bố cục phẳng).
-- Dựa trên: DOC-03 phiên bản 1.5, DOC-04 phiên bản 0.6, DOC-05 phiên bản 0.6, DOC-19 phiên bản 0.7 (đã chốt, 20 màn hình,
-`tai-lieu/prototype/index.html`); CR-001 … CR-012 ở DOC-18 (Approved, đã áp).
-- Trong phạm vi tài liệu này: mọi use case ở DOC-05 mục 2 (32 UC). UC mức Must (17 UC, đợt 1 và đợt 2) có FR cho từng bước
+- Dựa trên: DOC-03 phiên bản 1.6, DOC-04 phiên bản 0.7, DOC-05 phiên bản 0.7, DOC-19 phiên bản 0.8 (đã chốt, 20 màn hình,
+`tai-lieu/prototype/index.html`); CR-001 … CR-023 ở DOC-18 (Approved, đã áp ở DOC-03/04/05; màn hình theo CR-013 … CR-023 chưa vẽ ở DOC-19); CR-024 Proposed.
+- Trong phạm vi tài liệu này: mọi use case ở DOC-05 mục 2 (35 UC). UC mức Must (20 UC, đợt 1 và đợt 2) có FR cho từng bước
 của hệ thống và có chi tiết ở mục 3.3. UC mức Should / Could chỉ có danh sách FR ở mục 3.1; chi tiết viết khi tới đợt
 (giống DOC-19 câu 4).
 - Ngoài phạm vi: như DOC-03 mục 3.2 (hoá đơn điện tử, kế toán thuế, bán online, giao hàng, tính lương, chấm công).
@@ -61,7 +62,7 @@ lại được), BO-002 (kiểm soát thất thoát), BO-003 (người mới pha
 
 ### 2.2 Nhóm người dùng (trỏ ACT ở DOC-05)
 
-- ACT-001 Quản trị (chủ quán): toàn quyền; 4 việc chỉ quản trị làm (DOC-04 CA-BR-007).
+- ACT-001 Quản trị (chủ quán): toàn quyền; 6 việc chỉ quản trị làm (DOC-04 CA-BR-007).
 - ACT-002 Nhân viên (cả chủ quán khi đứng ca): bán, thu, pha, ghi hao hụt, chốt ca; làm việc của quản trị khi được cấp quyền.
 - ACT-003 Khách tại bàn: tự gửi món qua QR (đợt 3); đồng ý tích điểm (đợt 3).
 - ACT-004 Dịch vụ báo biến động số dư (đợt 3, chưa chọn nhà cung cấp).
@@ -109,13 +110,13 @@ Kiểm bằng: Kiểm thử (Test) · Trình diễn (Demonstration) · Xem xét 
 | MENU-FR-009 | Hệ thống phải từ chối lưu công thức khi có nguyên liệu không có trong danh mục, có lượng hoặc số trái không lớn hơn 0, thiếu dòng nguyên liệu cho một hình thức bán có giá, hoặc thiếu bước làm                                                       | Must             | MENU-UC-002#4, MENU-UC-002#EF-1 | MENU-BR-002, KHO-BR-005 | MENU-SCR-002   | Kiểm thử   | 1   | MENU-UC-002, MENU-BRD-002             | ok    |
 | MENU-FR-010 | Hệ thống phải lưu công thức cùng tuỳ chọn gia giảm thành một phiên bản mới có hiệu lực từ giờ lưu; đơn đã bán giữ phiên bản cũ                                                                                                                        | Must             | MENU-UC-002#6                   | MENU-BR-003             | MENU-SCR-002   | Kiểm thử   | 1   | MENU-UC-002, MENU-BRD-002             | ok    |
 | MENU-FR-011 | Hệ thống phải hiện danh sách món đang bán chưa có công thức hợp lệ sau mỗi lần lưu công thức                                                                                                                                                          | Must             | MENU-UC-002#7                   | MENU-BR-002             | MENU-SCR-002   | Kiểm thử   | 1   | MENU-UC-002, MENU-BRD-002             | ok    |
-| MENU-FR-012 | Hệ thống phải cho người có quyền khai báo nguyên liệu mới với tên, đơn vị gốc (g, ml hoặc cái), nhóm nguyên liệu và dấu topping (có hoặc không; DOC-06 câu 11, chờ CR-022); không cho đổi đơn vị gốc của nguyên liệu đã có dòng kho                   | Must             | MENU-UC-002#AF-1                | KHO-BR-003, DON-BR-008  | MENU-SCR-002   | Kiểm thử   | 1   | MENU-UC-002, MENU-BRD-002, CR-022     | ok    |
+| MENU-FR-012 | Hệ thống phải cho người có quyền khai báo nguyên liệu mới với tên, đơn vị gốc (g, ml hoặc cái), nhóm nguyên liệu và dấu topping (có hoặc không; DOC-06 câu 11, CR-022); không cho đổi đơn vị gốc của nguyên liệu đã có dòng kho                   | Must             | MENU-UC-002#AF-1                | KHO-BR-003, DON-BR-008  | MENU-SCR-002   | Kiểm thử   | 1   | MENU-UC-002, MENU-BRD-002, CR-022     | ok    |
 | MENU-FR-013 | Hệ thống phải cho đánh dấu món "không cần công thức" gắn với một mặt hàng kho (1 cái mỗi món) và không tính món đó là thiếu công thức                                                                                                                 | Must             | MENU-UC-002#AF-2                | MENU-BR-002             | MENU-SCR-002   | Kiểm thử   | 1   | MENU-UC-002, MENU-BRD-002             | ok    |
 | MENU-FR-014 | Hệ thống phải cho khai báo nhóm tuỳ chọn gia giảm theo món (kiểu chọn một hoặc chọn nhiều, có lựa chọn mặc định); mỗi lựa chọn có tên, thay đổi lượng nguyên liệu (cộng hoặc trừ, đơn vị gốc, 1 chữ số thập phân) và giá cộng thêm là số nguyên từ 0đ | Must             | MENU-UC-002#AF-3                | MENU-BR-006             | MENU-SCR-002   | Kiểm thử   | 1   | MENU-UC-002, MENU-BRD-005             | ok    |
-| MENU-FR-015 | Hệ thống phải ghi trạng thái "hết" cho món hoặc nguyên liệu khi bất kỳ người đang đăng nhập báo hết, không kiểm quyền, kèm người, giờ (DOC-06 câu 1, chờ CR-013)                                                                                      | Must             | MENU-UC-005#3                   | MENU-BR-007             | MENU-SCR-003   | Kiểm thử   | 1   | MENU-UC-005, MENU-BRD-006, CR-013     | ok    |
+| MENU-FR-015 | Hệ thống phải ghi trạng thái "hết" cho món hoặc nguyên liệu khi bất kỳ người đang đăng nhập báo hết, không kiểm quyền, kèm người, giờ (DOC-06 câu 1, CR-013)                                                                                      | Must             | MENU-UC-005#3                   | MENU-BR-007             | MENU-SCR-003   | Kiểm thử   | 1   | MENU-UC-005, MENU-BRD-006, CR-013     | ok    |
 | MENU-FR-016 | Hệ thống phải chặn thêm món đang báo hết vào đơn mới; món đã có trong đơn trước lúc báo hết giữ nguyên                                                                                                                                                | Must             | MENU-UC-005#4, DON-UC-001#EF-6  | MENU-BR-007             | DON-SCR-001    | Kiểm thử   | 1   | MENU-UC-005, DON-UC-001, MENU-BRD-006 | ok    |
 | MENU-FR-017 | Hệ thống phải hiện cảnh báo thiếu nguyên liệu khi chọn món có nguyên liệu đang báo hết, vẫn cho thêm món vào đơn                                                                                                                                      | Must             | MENU-UC-005#4, DON-UC-001#AF-7  | MENU-BR-007, DON-BR-008 | DON-SCR-001    | Kiểm thử   | 1   | MENU-UC-005, DON-UC-001, DON-BRD-005  | ok    |
-| MENU-FR-018 | Hệ thống phải chỉ cho quản trị hoặc nhân viên được cấp quyền mở bán lại bỏ trạng thái "hết" của món hoặc nguyên liệu, ghi người, giờ (chờ CR-013) | Must             | MENU-UC-005#AF-1                | MENU-BR-007             | MENU-SCR-003   | Kiểm thử   | 1   | MENU-UC-005, MENU-BRD-006, CR-013     | hỏi lại (CR-013: mở bán lại cần cấp quyền) |
+| MENU-FR-018 | Hệ thống phải chỉ cho quản trị hoặc nhân viên được cấp quyền mở bán lại bỏ trạng thái "hết" của món hoặc nguyên liệu, ghi người, giờ (CR-013) | Must             | MENU-UC-005#AF-1                | MENU-BR-007             | MENU-SCR-003   | Kiểm thử   | 1   | MENU-UC-005, MENU-BRD-006, CR-013     | ok |
 | MENU-FR-019 | Hệ thống phải tính giá vốn từng món theo hình thức bán bằng lượng trong công thức đang dùng nhân đơn giá gốc của lô đang dùng (lô nhập sớm nhất còn tồn) của từng nguyên liệu                                                                         | Should           | MENU-UC-003                     | MENU-BR-004             | —              | Kiểm thử   | 2   | MENU-UC-003, MENU-BRD-003             | ok    |
 | MENU-FR-020 | Hệ thống phải hiện cho mỗi món và hình thức: giá bán, giá vốn, lãi gộp; ghi "thiếu giá" khi có nguyên liệu chưa có giá nhập; ghi "chưa gồm nguyên liệu tự kiểm soát" khi công thức có nguyên liệu loại đó                                             | Should           | MENU-UC-003                     | MENU-BR-004, KHO-BR-016 | —              | Kiểm thử   | 2   | MENU-UC-003, MENU-BRD-003             | ok    |
 | MENU-FR-021 | Hệ thống phải hiện riêng tiền nguyên liệu tự kiểm soát đã dùng theo kỳ, tính theo giá lô, không chia vào giá vốn từng món (DOC-05 câu 33, DOC-06 câu 13)                                                                                              | Should           | MENU-UC-003                     | MENU-BR-004, KHO-BR-018 | —              | Kiểm thử   | 2   | MENU-UC-003, MENU-BRD-003             | ok    |
@@ -165,7 +166,7 @@ Kiểm bằng: Kiểm thử (Test) · Trình diễn (Demonstration) · Xem xét 
 | DON-FR-036 | Hệ thống phải ghi lỗi tạm thời gồm trường hợp (đã thu quên làm, hoặc đã làm quên ghi đơn), đơn liên quan nếu có, lý do theo danh sách, người, giờ, trạng thái Chưa đóng                                                                                                   | Must             | DON-UC-002#AF-5                                | DON-BR-005                          | DON-SCR-003              | Kiểm thử   | 1   | DON-UC-002, DON-BRD-002             | ok    |
 | DON-FR-037 | Hệ thống phải cho đóng lỗi tạm thời kèm cách xử lý (làm bù, hoàn tiền, ghi bổ sung đơn, ghi nhầm), người, giờ                                                                                                                                                             | Must             | DON-UC-002#AF-5, TT-UC-002#EF-3                | DON-BR-005                          | DON-SCR-003, TT-SCR-002  | Kiểm thử   | 1   | DON-UC-002, TT-UC-002, TT-BRD-004   | ok    |
 | DON-FR-038 | Hệ thống phải báo cho quản trị khi hàng chờ pha có món có pha chế mà không có công thức                                                                                                                                                                                   | Must             | DON-UC-002#EF-3                                | MENU-BR-002                         | DON-SCR-003              | Kiểm thử   | 1   | DON-UC-002, MENU-BRD-002            | ok    |
-| DON-FR-039 | Hệ thống phải cho nhân viên ghi công thức tạm cho riêng dòng món thiếu công thức đã lỡ vào đơn, bằng cách chọn nguyên liệu và lượng; công thức tạm không thành công thức của món và đưa vào danh sách riêng cho quản trị (DOC-05 câu 12, DOC-06 câu 4, chờ CR-016)        | Must             | DON-UC-002#EF-3                                | MENU-BR-002, KHO-BR-008             | DON-SCR-003              | Kiểm thử   | 1   | DON-UC-002, MENU-BRD-002, CR-016    | ok    |
+| DON-FR-039 | Hệ thống phải cho nhân viên ghi công thức tạm cho riêng dòng món thiếu công thức đã lỡ vào đơn, bằng cách chọn nguyên liệu và lượng; công thức tạm không thành công thức của món và đưa vào danh sách riêng cho quản trị (DOC-05 câu 12, DOC-06 câu 4, CR-016)        | Must             | DON-UC-002#EF-3                                | MENU-BR-002, KHO-BR-008             | DON-SCR-003              | Kiểm thử   | 1   | DON-UC-002, MENU-BRD-002, CR-016    | ok    |
 | DON-FR-040 | Hệ thống phải chuyển bàn sang Có khách và ghi giờ vào khi một đơn tại quán được ghi cho bàn đang trống                                                                                                                                                                    | Should           | DON-UC-003                                     | —                                   | —                        | Kiểm thử   | 1   | DON-UC-003, DON-BRD-003             | ok    |
 | DON-FR-041 | Hệ thống phải cho đánh dấu bàn trống và ghi giờ ra                                                                                                                                                                                                                        | Should           | DON-UC-003                                     | —                                   | —                        | Kiểm thử   | 1   | DON-UC-003, DON-BRD-003             | hỏi lại (CR-024: ghép bàn, nhiều nhóm một bàn) |
 | DON-FR-042 | Hệ thống phải hiện trạng thái và thời gian ngồi của 12 bàn chỉ trong phần mềm của quán, không hiện cho khách                                                                                                                                                              | Should           | DON-UC-003                                     | —                                   | —                        | Trình diễn | 1   | DON-UC-003, DON-BRD-003             | hỏi lại (CR-024: ghép bàn, nhiều nhóm một bàn) |
@@ -177,11 +178,11 @@ Kiểm bằng: Kiểm thử (Test) · Trình diễn (Demonstration) · Xem xét 
 | DON-FR-048 | Hệ thống phải hiện "gọi tại quầy" trên trang QR khi đơn không gửi được tới máy quầy qua internet                                                                                                                                                                          | Could            | DON-UC-004                                     | —                                   | —                        | Kiểm thử   | 3   | DON-UC-004, DON-BRD-004             | ok    |
 | DON-FR-049 | Hệ thống phải cho người có quyền chuyển các đơn trong một khoảng thời gian vào lưu trữ, giữ nguyên mã và nội dung, ghi người, giờ, khoảng thời gian; không lưu trữ đơn thuộc ca chưa chốt                                                                                 | Should           | DON-UC-005                                     | DON-BR-003                          | —                        | Kiểm thử   | 1   | DON-UC-005, DON-BRD-001             | ok    |
 | DON-FR-050 | Hệ thống phải cho tra cứu, đưa vào báo cáo và lấy lại đơn đã lưu trữ                                                                                                                                                                                                      | Should           | DON-UC-005                                     | DON-BR-003                          | —                        | Kiểm thử   | 1   | DON-UC-005, DON-BRD-001             | ok    |
-| DON-FR-051 | Hệ thống phải tạo phiếu hoá đơn theo mẫu hoá đơn đang dùng cho đơn đã trả và in khi nhân viên bấm In, kể cả khi mất internet (DOC-06 câu 7, chờ CR-019)                                                                                                                   | Must             | CR-019                                         | DON-BR-003                          | DON-SCR-002              | Kiểm thử   | 1   | CR-019                              | ok    |
-| DON-FR-052 | Hệ thống phải tạo phiếu pha theo mẫu phiếu pha đang dùng cho món ở hàng chờ pha (mã đơn, số bàn hoặc "mang đi", món, lựa chọn gia giảm, ghi chú) và in khi nhân viên bấm In (DOC-06 câu 7, chờ CR-019)                                                                    | Must             | CR-019                                         | MENU-BR-006                         | DON-SCR-003              | Kiểm thử   | 1   | CR-019                              | ok    |
-| DON-FR-053 | Hệ thống phải có sẵn khi mới cài một mẫu hoá đơn và một mẫu phiếu pha với nội dung mặc định (nội dung đề xuất: câu 15 mục 7; chờ CR-019)                                                                                                                                  | Must             | CR-019                                         | —                                   | —                        | Xem xét    | 1   | CR-019                              | ok    |
-| DON-FR-054 | Hệ thống phải cho quản trị sửa nội dung mặc định trên từng mẫu phiếu (các dòng chữ cố định như tên quán, địa chỉ, số điện thoại, lời cảm ơn) và xem trước phiếu; lưu với người, giờ, giá trị trước và sau; mẫu mới áp cho phiếu in sau giờ lưu (DOC-06 câu 7, chờ CR-019) | Must             | CR-019                                         | CA-BR-001                           | —                        | Kiểm thử   | 1   | CR-019                              | ok    |
-| DON-FR-055 | Hệ thống phải cho in lại phiếu hoá đơn của đơn đã trả, phiếu in lại có chữ "In lại" (đề xuất, câu 15 mục 7; chờ CR-019)                                                                                                                                                   | Should           | CR-019                                         | —                                   | DON-SCR-002              | Kiểm thử   | 1   | CR-019                              | ok    |
+| DON-FR-051 | Hệ thống phải tạo phiếu hoá đơn theo mẫu hoá đơn đang dùng cho đơn đã trả và in khi nhân viên bấm In, kể cả khi mất internet (DOC-06 câu 7, CR-019) | Must | DON-UC-001#AF-9 | DON-BR-009 | DON-SCR-002 | Kiểm thử | 1 | DON-UC-001, DON-BRD-006, CR-019 | ok |
+| DON-FR-052 | Hệ thống phải tạo phiếu pha theo mẫu phiếu pha đang dùng cho món ở hàng chờ pha (mã đơn, số bàn hoặc "mang đi", món, lựa chọn gia giảm, ghi chú) và in khi nhân viên bấm In (DOC-06 câu 7, CR-019) | Must | DON-UC-002#AF-6 | MENU-BR-006, DON-BR-009 | DON-SCR-003 | Kiểm thử | 1 | DON-UC-002, DON-BRD-006, CR-019 | ok |
+| DON-FR-053 | Hệ thống phải có sẵn khi mới cài một mẫu hoá đơn và một mẫu phiếu pha với nội dung mặc định (nội dung: câu 15 mục 7; CR-019) | Must | DON-UC-006#2 | DON-BR-009 | — | Xem xét | 1 | DON-UC-006, DON-BRD-006, CR-019 | ok |
+| DON-FR-054 | Hệ thống phải cho quản trị sửa nội dung mặc định trên từng mẫu phiếu (các dòng chữ cố định như tên quán, địa chỉ, số điện thoại, lời cảm ơn) và xem trước phiếu; lưu với người, giờ, giá trị trước và sau; mẫu mới áp cho phiếu in sau giờ lưu (DOC-06 câu 7, CR-019) | Must | DON-UC-006#4, DON-UC-006#6, DON-UC-006#AF-1, DON-UC-006#EF-2 | DON-BR-009, CA-BR-001, CA-BR-007 | — | Kiểm thử | 1 | DON-UC-006, DON-BRD-006, CR-019 | ok |
+| DON-FR-055 | Hệ thống phải cho in lại phiếu hoá đơn của đơn đã trả, phiếu in lại có chữ "In lại" (câu 15 mục 7; CR-019) | Should | DON-UC-001#AF-9 | DON-BR-009 | DON-SCR-002 | Kiểm thử | 1 | DON-UC-001, DON-BRD-006, CR-019 | ok |
 | DON-FR-056 | Hệ thống phải cho ghi đơn vào bàn đang có khách, nhân viên chọn: gọi thêm của một nhóm đang ngồi, hoặc nhóm mới ngồi chung (chờ CR-024) | Should | CR-024 | — | — | Kiểm thử | 1 | DON-UC-003, DON-BRD-003, CR-024 |  |
 | DON-FR-057 | Hệ thống phải giữ riêng đơn và giờ vào, giờ ra của từng nhóm trên cùng một bàn (chờ CR-024) | Should | CR-024 | — | — | Kiểm thử | 1 | DON-UC-003, DON-BRD-003, CR-024 |  |
 | DON-FR-058 | Hệ thống phải cho gắn một nhóm với nhiều bàn (ghép bàn), mọi bàn đó chuyển sang Có khách, đơn và phiếu pha ghi đủ các số bàn (chờ CR-024) | Should | CR-024 | — | — | Kiểm thử | 1 | DON-UC-003, DON-BRD-003, CR-024 |  |
@@ -211,11 +212,11 @@ Kiểm bằng: Kiểm thử (Test) · Trình diễn (Demonstration) · Xem xét 
 | TT-FR-018 | Hệ thống phải lập báo cáo ca gồm số đơn, doanh thu theo món, theo hình thức, theo cách trả, tổng giá gốc món tặng, khoản chi, lệch quỹ, khoản chuyển khoản cần kiểm                                                                                                                                                                                      | Must             | TT-UC-002#8                    | TT-BR-004, DON-BR-006 | TT-SCR-002              | Kiểm thử   | 1   | TT-UC-002, TT-BRD-004          | ok    |
 | TT-FR-019 | Hệ thống phải chỉ cho chốt ca khi người đăng nhập thuộc người chịu trách nhiệm ca hoặc có quyền chốt ca của người khác                                                                                                                                                                                                                                   | Must             | TT-UC-002#EF-1                 | CA-BR-003             | TT-SCR-002              | Kiểm thử   | 1   | TT-UC-002, CA-BRD-005          | ok    |
 | TT-FR-020 | Hệ thống phải giữ ca ở trạng thái Đang mở và không lưu số đếm khi việc chốt ca bị ngắt trước lúc xác nhận                                                                                                                                                                                                                                                | Must             | TT-UC-002#EF-2                 | —                     | TT-SCR-002              | Kiểm thử   | 1   | TT-UC-002, TT-BRD-004          | ok    |
-| TT-FR-021 | Hệ thống phải cho quản trị khai báo tối đa 3 tài khoản ngân hàng nhận chuyển khoản (ngân hàng, số tài khoản, tên chủ tài khoản) để tạo mã VietQR và để chọn khi xác nhận tiền về (DOC-06 câu 6, chờ CR-018)                                                                                                                                              | Must             | DON-UC-001#AF-1, TT-BRD-002    | TT-BR-002, CA-BR-007  | —                       | Kiểm thử   | 1   | DON-UC-001, TT-BRD-002, CR-018 | ok    |
+| TT-FR-021 | Hệ thống phải cho quản trị khai báo (thêm, sửa; bỏ tài khoản: đề xuất của DOC-05) tối đa 3 tài khoản ngân hàng nhận chuyển khoản (ngân hàng, số tài khoản, tên chủ tài khoản) để tạo mã VietQR và để chọn khi xác nhận tiền về (DOC-06 câu 6, CR-018) | Must | TT-UC-005#2, TT-UC-005#4, TT-UC-005#6, TT-UC-005#AF-1, TT-UC-005#EF-2, DON-UC-001#AF-1 | TT-BR-002, CA-BR-007 | — | Kiểm thử | 1 | TT-UC-005, DON-UC-001, TT-BRD-002, CR-018 | ok |
 | TT-FR-022 | Hệ thống phải chuyển đơn Chờ thanh toán sang Đã thu – Chờ pha khi dịch vụ báo số dư gửi một khoản có mã đơn trong nội dung và đúng số tiền                                                                                                                                                                                                               | Could            | TT-UC-003                      | TT-BR-002             | —                       | Kiểm thử   | 3   | TT-UC-003, TT-BRD-003          | ok    |
 | TT-FR-023 | Hệ thống phải đưa khoản báo về không khớp mã đơn hoặc lệch số tiền vào danh sách cần nhân viên kiểm, không tự đổi trạng thái đơn                                                                                                                                                                                                                         | Could            | TT-UC-003                      | TT-BR-002             | —                       | Kiểm thử   | 3   | TT-UC-003, TT-BRD-003          | ok    |
 | TT-FR-024 | Hệ thống phải cho nhân viên xác nhận tay chuyển khoản khi mất internet hoặc dịch vụ báo số dư không trả lời                                                                                                                                                                                                                                              | Could            | TT-UC-003                      | TT-BR-002             | DON-SCR-002             | Kiểm thử   | 3   | TT-UC-003, TT-BRD-003          | ok    |
-| TT-FR-025 | Hệ thống phải lập báo cáo ngày cho ngày được chọn bằng cách gộp các báo cáo ca đã chốt của ngày đó (ca tính vào ngày mở ca, đề xuất câu 16 mục 7): số đơn, doanh thu theo món, theo hình thức, theo cách trả, tổng giá gốc món tặng, khoản chi, lệch quỹ, khoản chuyển khoản cần kiểm; ngày không có ca thì ghi "không có ca" (DOC-06 câu 5, chờ CR-017) | Must             | CR-017                         | TT-BR-004, DON-BR-006 | TT-SCR-002              | Kiểm thử   | 1   | CR-017                         | ok    |
+| TT-FR-025 | Hệ thống phải lập báo cáo ngày cho ngày được chọn bằng cách gộp các báo cáo ca đã chốt của ngày đó (ca tính vào ngày mở ca, TT-BR-006): số đơn, doanh thu theo món, theo hình thức, theo cách trả, tổng giá gốc món tặng, khoản chi, lệch quỹ, khoản chuyển khoản cần kiểm; ngày không có ca thì ghi "không có ca" (DOC-06 câu 5, CR-017) | Must | TT-UC-004#2, TT-UC-004#3, TT-UC-004#AF-1, TT-UC-004#AF-2 | TT-BR-006, TT-BR-004, DON-BR-006 | TT-SCR-002 | Kiểm thử | 1 | TT-UC-004, TT-BRD-005, CR-017 | ok |
 
 #### Module CA — Ca và tài khoản
 
@@ -248,13 +249,13 @@ Kiểm bằng: Kiểm thử (Test) · Trình diễn (Demonstration) · Xem xét 
 | CA-FR-025 | Hệ thống phải hiện danh sách lý do và cài đặt bắt buộc của loại thao tác được chọn trong 13 loại ở DOC-04 CA-BR-005; mặc định khi mới cài là bật bắt buộc cho mọi loại                                                                      | Must             | CA-UC-005#2                                                                                           | CA-BR-005                        | CA-SCR-005                                         | Kiểm thử   | 1   | CA-UC-005, CA-BRD-004             | ok    |
 | CA-FR-026 | Hệ thống phải cho thêm, sửa tên, ngừng dùng lý do và bật hoặc tắt bắt buộc lý do của từng loại thao tác                                                                                                                                     | Must             | CA-UC-005#3, CA-UC-005#AF-1                                                                           | CA-BR-005                        | CA-SCR-005                                         | Kiểm thử   | 1   | CA-UC-005, CA-BRD-004             | ok    |
 | CA-FR-027 | Hệ thống phải từ chối tên lý do trống hoặc trùng tên lý do khác trong cùng loại                                                                                                                                                             | Must             | CA-UC-005#4, CA-UC-005#EF-2                                                                           | CA-BR-005                        | CA-SCR-005                                         | Kiểm thử   | 1   | CA-UC-005, CA-BRD-004             | ok    |
-| CA-FR-028 | Hệ thống phải từ chối tắt bắt buộc lý do của các loại luôn bắt buộc: lệch quỹ, huỷ đơn hoặc món, dòng điều chỉnh kho, chênh lệch đối soát vượt mức, và làm lại (DOC-06 câu 3, chờ CR-015)                                                   | Must             | CA-UC-005#4, CA-UC-005#EF-1                                                                           | CA-BR-005, TT-BR-004, KHO-BR-002 | CA-SCR-005                                         | Kiểm thử   | 1   | CA-UC-005, CA-BRD-004, CR-015     | ok    |
+| CA-FR-028 | Hệ thống phải từ chối tắt bắt buộc lý do của các loại luôn bắt buộc: lệch quỹ, huỷ đơn hoặc món, dòng điều chỉnh kho, chênh lệch đối soát vượt mức, và làm lại (DOC-06 câu 3, CR-015)                                                   | Must             | CA-UC-005#4, CA-UC-005#EF-1                                                                           | CA-BR-005, TT-BR-004, KHO-BR-002 | CA-SCR-005                                         | Kiểm thử   | 1   | CA-UC-005, CA-BRD-004, CR-015     | ok    |
 | CA-FR-029 | Hệ thống phải lưu thay đổi danh sách lý do với người, giờ, giá trị trước và sau; thay đổi chỉ áp cho thao tác sau thời điểm lưu, dòng đã ghi giữ tên lý do cũ                                                                               | Must             | CA-UC-005#6                                                                                           | CA-BR-005                        | CA-SCR-005                                         | Kiểm thử   | 1   | CA-UC-005, CA-BRD-004             | ok    |
 | CA-FR-030 | Hệ thống phải bắt chọn lý do từ danh sách đang dùng ở mọi thao tác thuộc loại đang bật bắt buộc; chọn "Khác" thì bắt nhập ghi chú                                                                                                           | Must             | CA-BRD-004, KHO-UC-003#4, KHO-UC-003#EF-1                                                             | CA-BR-005                        | DON-SCR-001, DON-SCR-002, DON-SCR-003, KHO-SCR-002 | Kiểm thử   | 1   | KHO-UC-003, CA-UC-005, CA-BRD-004 | ok    |
-| CA-FR-031 | Hệ thống phải hiện cho nhân viên được chọn từng quyền cấp được (17 việc ở DOC-04 CA-BR-003; khi áp CR-013 việc 4 đổi thành "mở bán lại", báo hết thì ai cũng làm được) và trạng thái đang cấp hay không; không có các việc ở CA-BR-007 | Must             | CA-UC-006#2                                                                                           | CA-BR-003, CA-BR-007             | CA-SCR-003                                         | Kiểm thử   | 1   | CA-UC-006, CA-BRD-005             | hỏi lại (CR-013: mở bán lại cần cấp quyền) |
+| CA-FR-031 | Hệ thống phải hiện cho nhân viên được chọn từng quyền cấp được (17 việc ở DOC-04 CA-BR-003; khi áp CR-013 việc 4 đổi thành "mở bán lại", báo hết thì ai cũng làm được) và trạng thái đang cấp hay không; không có các việc ở CA-BR-007 | Must             | CA-UC-006#2                                                                                           | CA-BR-003, CA-BR-007             | CA-SCR-003                                         | Kiểm thử   | 1   | CA-UC-006, CA-BRD-005             | ok |
 | CA-FR-032 | Hệ thống phải lưu từng lần cấp hoặc thu hồi quyền (nhân viên, quyền, cấp hay thu hồi, người làm, giờ); quyền có hoặc mất hiệu lực từ thao tác sau thời điểm lưu và không tự hết hạn                                                         | Must             | CA-UC-006#5, CA-UC-006#AF-1                                                                           | CA-BR-006                        | CA-SCR-003                                         | Kiểm thử   | 1   | CA-UC-006, CA-BRD-005             | ok    |
-| CA-FR-033 | Hệ thống phải kiểm quyền theo người đang đăng nhập trước mỗi thao tác thuộc 17 việc của quản trị, từ chối người không có vai trò Quản trị và không có quyền tương ứng, ghi nhật ký lần thử                                                  | Must             | MENU-UC-001#EF-2, MENU-UC-002#EF-2, MENU-UC-005#EF-1, CA-UC-004#EF-2, CA-UC-005#EF-3, KHO-UC-008#EF-2 | CA-BR-003, CA-BR-006             | MENU-SCR-001                                       | Kiểm thử   | 1   | CA-UC-006, CA-BRD-003, CA-BRD-005 | ok    |
-| CA-FR-034 | Hệ thống phải chỉ cho vai trò Quản trị làm 4 việc ở DOC-04 CA-BR-007 (cấp, thu hồi quyền; tạo, khoá tài khoản, đặt lại mật khẩu, đổi vai trò; xoá dữ liệu khách; đánh dấu "đã xem"), người khác bị từ chối và ghi nhật ký                   | Must             | CA-UC-006#EF-1, CA-UC-003#EF-1                                                                        | CA-BR-007                        | CA-SCR-002, CA-SCR-003                             | Kiểm thử   | 1   | CA-UC-006, CA-UC-003, CA-BRD-003  | ok    |
+| CA-FR-033 | Hệ thống phải kiểm quyền theo người đang đăng nhập trước mỗi thao tác thuộc 17 việc của quản trị, từ chối người không có vai trò Quản trị và không có quyền tương ứng, ghi nhật ký lần thử | Must | MENU-UC-001#EF-2, MENU-UC-002#EF-2, MENU-UC-005#EF-1, CA-UC-004#EF-2, CA-UC-005#EF-3, KHO-UC-008#EF-2, TT-UC-004#EF-1 | CA-BR-003, CA-BR-006 | MENU-SCR-001 | Kiểm thử | 1 | CA-UC-006, CA-BRD-003, CA-BRD-005 | ok |
+| CA-FR-034 | Hệ thống phải chỉ cho vai trò Quản trị làm 6 việc ở DOC-04 CA-BR-007 (cấp, thu hồi quyền; tạo, khoá tài khoản, đặt lại mật khẩu, đổi vai trò; xoá dữ liệu khách; đánh dấu "đã xem"; khai tài khoản nhận chuyển khoản; sửa mẫu phiếu in), người khác bị từ chối và ghi nhật ký | Must | CA-UC-006#EF-1, CA-UC-003#EF-1, TT-UC-005#EF-1, DON-UC-006#EF-1 | CA-BR-007 | CA-SCR-002, CA-SCR-003 | Kiểm thử | 1 | CA-UC-006, CA-UC-003, CA-BRD-003, TT-UC-005, DON-UC-006 | ok |
 | CA-FR-035 | Hệ thống phải chỉ hiện trên menu các màn hình mà người đang đăng nhập có quyền dùng                                                                                                                                                         | Should           | CA-UC-006, CA-BRD-005                                                                                 | CA-BR-003                        | —                                                  | Trình diễn | 1   | CA-UC-006, CA-BRD-005             | ok    |
 
 #### Module KHO — Kho và đối soát
@@ -286,7 +287,7 @@ Kiểm bằng: Kiểm thử (Test) · Trình diễn (Demonstration) · Xem xét 
 | KHO-FR-023 | Hệ thống phải ghi dòng điều chỉnh bằng đúng chênh lệch cho mỗi mặt hàng có chênh lệch khác 0 khi đối soát được xác nhận, không sửa dòng cũ | Must | KHO-UC-004#8 | KHO-BR-011, KHO-BR-001 | KHO-SCR-003 | Kiểm thử | 2 | KHO-UC-004, KHO-BRD-005 | |
 | KHO-FR-024 | Hệ thống phải lưu biên bản đối soát gồm khoảng thời gian (từ lần đối soát trước của mặt hàng tới giờ đếm), từng mặt hàng với tồn tính, tồn đếm, chênh lệch, kiểu và giá trị mức đã dùng, lý do, người, giờ; không mặt hàng nào lệch thì lưu biên bản không lệch | Must | KHO-UC-004#8, KHO-UC-004#AF-2 | KHO-BR-011, KHO-BR-012 | KHO-SCR-003 | Kiểm thử | 2 | KHO-UC-004, KHO-BRD-005 | |
 | KHO-FR-025 | Hệ thống phải mở việc ghi huỷ mẻ bán thành phẩm hết hạn khi người đếm gặp mẻ hết hạn, rồi cho đếm tiếp phần còn lại | Should | KHO-UC-004#AF-3 | KHO-BR-010 | KHO-SCR-003 | Kiểm thử | 2 | KHO-UC-004, KHO-BRD-003 | |
-| KHO-FR-026 | Hệ thống phải nhắc làm đối soát mỗi lần chốt ca khi có mặt hàng đã tới lịch đếm (KHO-BR-012) mà chưa đếm; chỉ nhắc, vẫn cho chốt ca; không dùng mốc giờ "cuối ngày" cố định, ngày quán nghỉ không tính là thiếu (DOC-06 câu 2, chờ CR-014) | Should | KHO-UC-004 | KHO-BR-012 | TT-SCR-002 | Kiểm thử | 2 | KHO-UC-004, KHO-BRD-005, CR-014 | |
+| KHO-FR-026 | Hệ thống phải nhắc làm đối soát mỗi lần chốt ca khi có mặt hàng đã tới lịch đếm (KHO-BR-012) mà chưa đếm; chỉ nhắc, vẫn cho chốt ca; không dùng mốc giờ "cuối ngày" cố định, ngày quán nghỉ không tính là thiếu (DOC-06 câu 2, CR-014) | Should | KHO-UC-004 | KHO-BR-012 | TT-SCR-002 | Kiểm thử | 2 | KHO-UC-004, KHO-BRD-005, CR-014 | |
 | KHO-FR-027 | Hệ thống phải hiện mức cho phép đang dùng của nhóm hoặc nguyên liệu được chọn; khi mới cài dùng mức khởi điểm ở bảng dưới DOC-04 KHO-BR-015 | Must | KHO-UC-008#2 | KHO-BR-015 | KHO-SCR-004 | Trình diễn | 2 | KHO-UC-008, KHO-BRD-005 | |
 | KHO-FR-028 | Hệ thống phải nhận mức cho phép gồm kiểu (lượng cố định, % tồn tính, % lượng đã dùng) và giá trị là số không âm có 1 chữ số thập phân, từ chối giá trị âm hoặc không phải số | Must | KHO-UC-008#3, KHO-UC-008#4, KHO-UC-008#EF-1 | KHO-BR-015 | KHO-SCR-004 | Kiểm thử | 2 | KHO-UC-008, KHO-BRD-005 | |
 | KHO-FR-029 | Hệ thống phải lưu mức cho phép với người, giờ, giá trị trước và sau; mức mới áp cho lần đối soát sau, lần đối soát cũ giữ mức đã dùng | Must | KHO-UC-008#6 | KHO-BR-015 | KHO-SCR-004 | Kiểm thử | 2 | KHO-UC-008, KHO-BRD-005 | |
@@ -299,7 +300,7 @@ Kiểm bằng: Kiểm thử (Test) · Trình diễn (Demonstration) · Xem xét 
 | KHO-FR-036 | Hệ thống phải lưu lần báo cuối ngày, ghi một dòng dùng bằng số đã dùng được báo và, khi chênh khác 0, một dòng điều chỉnh bằng chênh với lý do tự điền "chênh số báo cuối ngày", để tồn sau lần báo bằng số còn | Must | KHO-UC-009#6 | KHO-BR-018, KHO-BR-001 | KHO-SCR-005 | Kiểm thử | 2 | KHO-UC-009, KHO-BRD-008 | |
 | KHO-FR-037 | Hệ thống phải đưa lần báo cuối ngày có chênh khác 0 vào danh sách riêng cho quản trị (DOC-04 câu 40, DOC-05 câu 31) | Should | KHO-UC-009#6 | KHO-BR-008 | KHO-SCR-005 | Kiểm thử | 2 | KHO-UC-009, KHO-BRD-008 | |
 | KHO-FR-038 | Hệ thống phải hỏi người báo có báo hết nguyên liệu đó không khi lần báo cuối ngày ghi "đã hết" (đề xuất của DOC-05) | Should | KHO-UC-009#AF-2 | MENU-BR-007 | KHO-SCR-005 | Kiểm thử | 2 | KHO-UC-009, MENU-BRD-006 | |
-| KHO-FR-039 | Hệ thống phải nhắc báo cuối ngày mỗi lần chốt ca khi còn nguyên liệu tự kiểm soát chưa báo kể từ lần báo trước; chỉ nhắc, không chặn chốt ca với mọi vai trò; không dùng mốc giờ cố định, ngày quán nghỉ không tính là thiếu, lần báo sau tính từ lần báo trước (DOC-06 câu 2, chờ CR-014) | Must | KHO-UC-009, KHO-BRD-008 | KHO-BR-017 | TT-SCR-002 | Kiểm thử | 2 | KHO-UC-009, TT-UC-002, KHO-BRD-008, CR-014 | |
+| KHO-FR-039 | Hệ thống phải nhắc báo cuối ngày mỗi lần chốt ca khi còn nguyên liệu tự kiểm soát chưa báo kể từ lần báo trước; chỉ nhắc, không chặn chốt ca với mọi vai trò; không dùng mốc giờ cố định, ngày quán nghỉ không tính là thiếu, lần báo sau tính từ lần báo trước (DOC-06 câu 2, CR-014) | Must | KHO-UC-009, KHO-BRD-008 | KHO-BR-017 | TT-SCR-002 | Kiểm thử | 2 | KHO-UC-009, TT-UC-002, KHO-BRD-008, CR-014 | |
 | KHO-FR-040 | Hệ thống phải cho ghi mẻ bán thành phẩm gồm loại, công thức mẻ (nguyên liệu, lượng), thể tích ra thực tế (ml, 1 chữ số thập phân), giờ làm | Should | KHO-UC-002 | KHO-BR-009 | — | Kiểm thử | 2 | KHO-UC-002, KHO-BRD-003 | |
 | KHO-FR-041 | Hệ thống phải trừ nguyên liệu đầu vào của mẻ (trừ nguyên liệu tự kiểm soát) và cộng tồn bán thành phẩm bằng thể tích ra thực tế | Should | KHO-UC-002 | KHO-BR-009, KHO-BR-016 | — | Kiểm thử | 2 | KHO-UC-002, KHO-BRD-003 | |
 | KHO-FR-042 | Hệ thống phải đặt hạn dùng của mẻ bằng giờ làm cộng thời hạn của loại đó, thời hạn do quản trị đặt theo giờ hoặc theo ngày cho từng loại | Should | KHO-UC-002 | KHO-BR-010 | — | Kiểm thử | 2 | KHO-UC-002, KHO-BRD-003 | |
@@ -312,8 +313,8 @@ Kiểm bằng: Kiểm thử (Test) · Trình diễn (Demonstration) · Xem xét 
 | KHO-FR-049 | Hệ thống phải cho nhân viên ghi số đồ dùng lại chuyển từ chờ rửa sang sạch, và ghi số vỡ kèm lý do | Could | KHO-UC-006, KHO-UC-003#AF-2 | KHO-BR-014, KHO-BR-007 | — | Kiểm thử | 2 | KHO-UC-006, KHO-BRD-007 | |
 | KHO-FR-050 | Hệ thống phải hiện danh sách riêng (dùng ngoài công thức, dòng tặng 0đ, ly làm lại, chênh báo cuối ngày) theo từng ngày, có tổng lượng theo nguyên liệu và tổng số ly | Should | KHO-UC-007, KHO-UC-003#AF-1 | KHO-BR-008 | — | Kiểm thử | 2 | KHO-UC-007, KHO-BRD-004 | |
 | KHO-FR-051 | Hệ thống phải cho quản trị đánh dấu "đã xem" từng dòng của danh sách riêng; dòng chưa xem dồn sang các ngày sau tới khi được xem; dòng do quản trị ghi tính là đã xem (đề xuất của DOC-05) | Should | KHO-UC-007 | KHO-BR-008, CA-BR-007 | — | Kiểm thử | 2 | KHO-UC-007, KHO-BRD-004 | |
-| KHO-FR-052 | Hệ thống phải liệt kê các món có nguyên liệu đang ở mức tối thiểu hoặc thấp hơn, kèm tên nguyên liệu đó (DOC-06 câu 10, chờ CR-021) | Should | KHO-UC-005 | KHO-BR-013 | — | Kiểm thử | 2 | KHO-UC-005, KHO-BRD-006, CR-021 | |
-| KHO-FR-053 | Hệ thống phải tính số cần mua từ số ly dự kiến của từng món do quản trị nhập: mỗi nguyên liệu bằng tổng (lượng trong công thức đang dùng × số ly dự kiến) trừ tồn tính, nhỏ nhất 0; đổi ra đơn vị mua bằng hệ số quy đổi và làm tròn lên (đổi và làm tròn: đề xuất, câu 17 mục 7) (DOC-06 câu 10, chờ CR-021) | Should | KHO-UC-005 | KHO-BR-013, KHO-BR-004 | — | Kiểm thử | 2 | KHO-UC-005, KHO-BRD-006, CR-021 | |
+| KHO-FR-052 | Hệ thống phải liệt kê các món có nguyên liệu đang ở mức tối thiểu hoặc thấp hơn, kèm tên nguyên liệu đó (DOC-06 câu 10, CR-021) | Should | KHO-UC-005 | KHO-BR-013 | — | Kiểm thử | 2 | KHO-UC-005, KHO-BRD-006, CR-021 | |
+| KHO-FR-053 | Hệ thống phải tính số cần mua từ số ly dự kiến của từng món do quản trị nhập: mỗi nguyên liệu bằng tổng (lượng trong công thức đang dùng × số ly dự kiến) trừ tồn tính, nhỏ nhất 0; đổi ra đơn vị mua bằng hệ số quy đổi và làm tròn lên (đổi và làm tròn: câu 17 mục 7) (DOC-06 câu 10, CR-021) | Should | KHO-UC-005 | KHO-BR-013, KHO-BR-004 | — | Kiểm thử | 2 | KHO-UC-005, KHO-BRD-006, CR-021 | |
 
 #### Module KH — Khách hàng
 
@@ -325,8 +326,8 @@ Kiểm bằng: Kiểm thử (Test) · Trình diễn (Demonstration) · Xem xét 
 | KH-FR-004 | Hệ thống phải cộng điểm khi đơn gắn khách đã đồng ý thành "đã trả", theo cấu hình 1 điểm mỗi đơn hoặc 1 điểm mỗi ly tính điểm; dòng 0đ và ly làm lại không tính; đơn mang đi tính hay không theo cấu hình | Could | KH-UC-002 | KH-BR-002 | — | Kiểm thử | 3 | KH-UC-002, KH-BRD-002 | |
 | KH-FR-005 | Hệ thống phải báo khi khách đủ điểm đổi thưởng; khi đổi thì ghi dòng tặng loại "đổi thưởng" cho món khách tự chọn trong danh sách món được đổi (KH-FR-007) và trừ đúng số điểm đổi | Could | KH-UC-002 | KH-BR-003, DON-BR-006 | — | Kiểm thử | 3 | KH-UC-002, KH-BRD-002 | |
 | KH-FR-006 | Hệ thống phải trừ lại điểm đã cộng khi đơn bị huỷ | Could | KH-UC-002 | KH-BR-002 | — | Kiểm thử | 3 | KH-UC-002, KH-BRD-002 | |
-| KH-FR-007 | Hệ thống phải cho quản trị cấu hình cách tính điểm, nhóm món tính điểm, có tính đơn mang đi, số điểm đổi một phần thưởng (số nguyên dương), danh sách món được chọn làm phần thưởng (cách hiểu DOC-06 câu 12: đề xuất), hạn điểm; lưu với ngày hiệu lực, giữ lịch sử, không tính lại điểm đã tích; mặc định khi mới cài: theo đơn, 10 điểm, hạn 3 tháng | Could | KH-UC-003 | KH-BR-002, KH-BR-003 | — | Kiểm thử | 3 | KH-UC-003, KH-BRD-002 | |
-| KH-FR-008 | Hệ thống phải bỏ điểm của khách khi đã quá hạn điểm cấu hình (mặc định 3 tháng) tính từ lần tích điểm gần nhất của khách (DOC-06 câu 12, chờ CR-023) | Could | KH-UC-002, KH-UC-003 | KH-BR-003 | — | Kiểm thử | 3 | KH-UC-002, KH-UC-003, KH-BRD-002, CR-023 | |
+| KH-FR-007 | Hệ thống phải cho quản trị cấu hình cách tính điểm, nhóm món tính điểm, có tính đơn mang đi, số điểm đổi một phần thưởng (số nguyên dương), danh sách món được chọn làm phần thưởng (DOC-06 câu 12), hạn điểm; lưu với ngày hiệu lực, giữ lịch sử, không tính lại điểm đã tích; mặc định khi mới cài: theo đơn, 10 điểm, hạn 3 tháng | Could | KH-UC-003 | KH-BR-002, KH-BR-003 | — | Kiểm thử | 3 | KH-UC-003, KH-BRD-002 | |
+| KH-FR-008 | Hệ thống phải bỏ điểm của khách khi đã quá hạn điểm cấu hình (mặc định 3 tháng) tính từ lần tích điểm gần nhất của khách (DOC-06 câu 12, CR-023) | Could | KH-UC-002, KH-UC-003 | KH-BR-003 | — | Kiểm thử | 3 | KH-UC-002, KH-UC-003, KH-BRD-002, CR-023 | |
 | KH-FR-009 | Hệ thống phải cho quản trị tìm khách theo số điện thoại và, sau khi xác nhận, xoá tên, số điện thoại, điểm của khách; đơn cũ giữ dạng "khách đã xoá"; ghi người xoá và giờ, không ghi lại dữ liệu đã xoá | Could | KH-UC-004 | KH-BR-004, CA-BR-007 | — | Kiểm thử | 3 | KH-UC-004, KH-BRD-001 | |
 
 **Số FR theo module**
@@ -334,18 +335,18 @@ Kiểm bằng: Kiểm thử (Test) · Trình diễn (Demonstration) · Xem xét 
 | Module | Must | Should | Could | Tổng |
 |---|---:|---:|---:|---:|
 | MENU | 17 | 4 | 3 | 24 |
-| DON | 43 | 6 | 5 | 54 |
+| DON | 43 | 10 | 5 | 58 |
 | TT | 21 | 1 | 3 | 25 |
 | CA | 31 | 4 | 0 | 35 |
 | KHO | 34 | 16 | 3 | 53 |
 | KH | 0 | 0 | 9 | 9 |
-| Cộng | 146 | 31 | 23 | 200 |
+| Cộng | 146 | 35 | 23 | 204 |
 
-FR nhắc bàn ngồi lâu đã huỷ (câu 9), không tính; dòng và ID giữ ở bảng DON, không dùng lại.
+Tính cả 4 FR chờ CR-024 (DON-FR-056 … DON-FR-059). FR nhắc bàn ngồi lâu đã huỷ (câu 9), không tính; dòng và ID giữ ở bảng DON, không dùng lại.
 
 ### 3.2 Bảng phủ use case → FR
 
-Mọi bước của hệ thống (luồng chính, thay thế, ngoại lệ) trong 17 UC mức Must. Bước của tác nhân có FR đi kèm cũng ghi để dễ dò.
+Mọi bước của hệ thống (luồng chính, thay thế, ngoại lệ) trong 20 UC mức Must. Bước của tác nhân có FR đi kèm cũng ghi để dễ dò.
 
 | UC | Bước / Luồng | Hành động của hệ thống | FR |
 |---|---|---|---|
@@ -369,7 +370,7 @@ Mọi bước của hệ thống (luồng chính, thay thế, ngoại lệ) tron
 | MENU-UC-005 | 3 | Ghi trạng thái hết, người, giờ | MENU-FR-015 |
 | MENU-UC-005 | 4 | Chặn món hết; cảnh báo thiếu nguyên liệu | MENU-FR-016, MENU-FR-017 |
 | MENU-UC-005 | AF-1 | Mở bán lại, ghi người, giờ | MENU-FR-018 |
-| MENU-UC-005 | EF-1 | Từ chối người không có quyền (bỏ khi áp CR-013, DOC-06 câu 1) | CA-FR-033 |
+| MENU-UC-005 | EF-1 | Từ chối mở bán lại khi không có quyền (báo hết không cần quyền, CR-013) | CA-FR-033 |
 | DON-UC-001 | 1 | Bắt số bàn khi tại quán | DON-FR-001 |
 | DON-UC-001 | 2 | Nhận dòng món, lựa chọn, ghi chú | DON-FR-002 |
 | DON-UC-001 | 3 | Tính tiền, hiện số phải trả | DON-FR-003 |
@@ -384,6 +385,7 @@ Mọi bước của hệ thống (luồng chính, thay thế, ngoại lệ) tron
 | DON-UC-001 | AF-6 | Ghi dòng tặng; bill chỉ có dòng tặng; tặng vào bill đã thu | DON-FR-019, DON-FR-020, DON-FR-021 |
 | DON-UC-001 | AF-7 | Báo thiếu nguyên liệu; ghi bỏ hoặc thay trên dòng món | MENU-FR-017, DON-FR-022, DON-FR-023 |
 | DON-UC-001 | AF-8 | Trả kết hợp tiền mặt và chuyển khoản | DON-FR-014 |
+| DON-UC-001 | AF-9 | In hoá đơn theo mẫu; in lại có chữ "In lại" | DON-FR-051, DON-FR-055 |
 | DON-UC-001 | EF-1 | Không cho ghi đơn khi chưa mở ca | CA-FR-010 |
 | DON-UC-001 | EF-2 | Báo còn thiếu, không cho xác nhận | DON-FR-005 |
 | DON-UC-001 | EF-3 | Giữ Chờ thanh toán, cho đổi tiền mặt hoặc huỷ | DON-FR-010, DON-FR-024 |
@@ -400,9 +402,16 @@ Mọi bước của hệ thống (luồng chính, thay thế, ngoại lệ) tron
 | DON-UC-002 | AF-3 | Huỷ món chưa pha kèm lý do, ghi hoàn tiền | DON-FR-035, DON-FR-025 |
 | DON-UC-002 | AF-4 | Ghi thiếu nguyên liệu lúc pha hoặc huỷ dòng | DON-FR-022, DON-FR-023, DON-FR-035 |
 | DON-UC-002 | AF-5 | Ghi và đóng lỗi tạm thời | DON-FR-036, DON-FR-037 |
+| DON-UC-002 | AF-6 | In phiếu pha theo mẫu | DON-FR-052 |
 | DON-UC-002 | EF-1 | Không cho pha đơn chưa thu | DON-FR-028 |
 | DON-UC-002 | EF-2 | Không cho pha đơn QR chưa xác nhận | DON-FR-028 |
 | DON-UC-002 | EF-3 | Báo thiếu công thức; ghi công thức tạm cho dòng món | DON-FR-038, DON-FR-039 |
+| DON-UC-006 | 2 | Hiện nội dung mẫu đang dùng (mặc định khi cài) và bản xem trước | DON-FR-053, DON-FR-054 |
+| DON-UC-006 | 4 | Hiện lại bản xem trước theo nội dung mới | DON-FR-054 |
+| DON-UC-006 | 6 | Lưu mẫu, ghi người, giờ, trước và sau; áp cho phiếu in sau giờ lưu | DON-FR-054 |
+| DON-UC-006 | AF-1 | Bỏ không lưu, giữ mẫu cũ | DON-FR-054 |
+| DON-UC-006 | EF-1 | Từ chối người không phải Quản trị | CA-FR-034 |
+| DON-UC-006 | EF-2 | Không lưu nửa mẫu khi mất điện (NFR-A04) | DON-FR-054 |
 | TT-UC-001 | 2 | Nhận số tiền, người nhận, mục đích | TT-FR-001 |
 | TT-UC-001 | 3 | Kiểm số tiền, quỹ, ngưỡng tự chi | TT-FR-002, TT-FR-003 |
 | TT-UC-001 | 5 | Ghi khoản chi vào ca đang mở | TT-FR-005 |
@@ -420,9 +429,21 @@ Mọi bước của hệ thống (luồng chính, thay thế, ngoại lệ) tron
 | TT-UC-002 | AF-1 | Bắt lý do khi lệch khác 0 | TT-FR-014 |
 | TT-UC-002 | AF-2 | Hiện danh sách đơn chưa thu | TT-FR-009 |
 | TT-UC-002 | AF-3 | Đánh dấu khoản chuyển khoản cần kiểm | TT-FR-015 |
+| TT-UC-002 | AF-4 | Nhắc báo cuối ngày, đối soát chưa làm; không chặn chốt ca | KHO-FR-039, KHO-FR-026 |
 | TT-UC-002 | EF-1 | Từ chối người không được chốt | TT-FR-019 |
 | TT-UC-002 | EF-2 | Ca vẫn Đang mở khi bị ngắt | TT-FR-020 |
 | TT-UC-002 | EF-3 | Không cho chốt khi còn lỗi tạm thời; đóng lỗi | TT-FR-010, DON-FR-037 |
+| TT-UC-004 | 2 | Lấy ca đã chốt mở trong ngày, cộng số liệu báo cáo ca | TT-FR-025 |
+| TT-UC-004 | 3 | Hiện báo cáo ngày | TT-FR-025 |
+| TT-UC-004 | AF-1 | Ghi "không có ca" | TT-FR-025 |
+| TT-UC-004 | AF-2 | Ghi ca còn Đang mở là chưa chốt, không cộng | TT-FR-025 |
+| TT-UC-004 | EF-1 | Từ chối người không có quyền xem báo cáo mọi ca | CA-FR-033 |
+| TT-UC-005 | 2 | Hiện tài khoản đang có (tối đa 3) | TT-FR-021 |
+| TT-UC-005 | 4 | Kiểm không trống, không trùng, không quá 3 | TT-FR-021 |
+| TT-UC-005 | 6 | Lưu, ghi người, giờ, trước và sau | TT-FR-021 |
+| TT-UC-005 | AF-1 | Bỏ tài khoản khỏi danh sách chọn (đề xuất) | TT-FR-021 |
+| TT-UC-005 | EF-1 | Từ chối người không phải Quản trị | CA-FR-034 |
+| TT-UC-005 | EF-2 | Báo lỗi, không lưu | TT-FR-021 |
 | CA-UC-001 | 2 | Xác định tài khoản, kiểm trạng thái | CA-FR-001 |
 | CA-UC-001 | 3, 4 | Nhận người chịu trách nhiệm, tiền đầu ca | CA-FR-006 |
 | CA-UC-001 | 5 | So tiền đầu ca với ca trước | CA-FR-007 |
@@ -540,7 +561,7 @@ Cột "Mô tả" chính là câu "Hệ thống phải …" ở mục 3.1, không
 
 #### Nhóm MENU-UC-005 — Báo hết, mở bán lại
 
-- Điều kiện trước: đã đăng nhập; mọi người đều báo hết và mở bán lại được (DOC-06 câu 1, chờ CR-013).
+- Điều kiện trước: đã đăng nhập; mọi người báo hết được, không cần quyền; mở bán lại cần vai trò Quản trị hoặc quyền mở bán lại (DOC-06 câu 1, CR-013).
 - Điều kiện sau: trạng thái "hết" của món / nguyên liệu đúng như lần báo cuối; có người, giờ.
 
 | FR | Đầu vào | Xử lý | Đầu ra | Xử lý lỗi |
@@ -639,7 +660,6 @@ Cột "Mô tả" chính là câu "Hệ thống phải …" ở mục 3.1, không
 | TT-FR-018 | Dữ liệu ca đã chốt | Lập báo cáo theo TT-BR-004, tổng giá gốc món tặng (DOC-05 câu 20) | Báo cáo ca xem được trên TT-SCR-002 | — |
 | TT-FR-019 | Người đăng nhập, ca | Kiểm người chịu trách nhiệm hoặc quyền việc 16 | Cho hoặc không cho chốt | "Bạn không có quyền làm việc này." |
 | TT-FR-020 | Việc chốt bị ngắt | Không ghi số đếm; ca giữ Đang mở | Ca Đang mở | — |
-| TT-FR-021 | Ngân hàng, số tài khoản, tên chủ | Quản trị khai; kiểm không trùng, tối đa 3 tài khoản | Danh sách tài khoản nhận | Trống, trùng hoặc đã đủ 3 tài khoản → không lưu (câu chữ: đề xuất) |
 
 #### Nhóm CA-UC-001 — Đăng nhập, mở ca
 
@@ -710,7 +730,7 @@ Cột "Mô tả" chính là câu "Hệ thống phải …" ở mục 3.1, không
 | CA-FR-031 | Nhân viên | Đọc 17 quyền và trạng thái | Danh sách trên CA-SCR-003 | — |
 | CA-FR-032 | Quyền cấp, thu hồi | Lưu từng dòng cấp, thu hồi | Quyền mới có hiệu lực | — |
 | CA-FR-033 | Thao tác thuộc 17 việc | Kiểm vai trò, quyền đang cấp | Cho hoặc từ chối, ghi nhật ký | "Bạn không có quyền làm việc này." |
-| CA-FR-034 | Thao tác thuộc 4 việc riêng quản trị | Kiểm vai trò Quản trị | Cho hoặc từ chối, ghi nhật ký | "Chỉ Quản trị được cấp quyền." |
+| CA-FR-034 | Thao tác thuộc 6 việc riêng quản trị | Kiểm vai trò Quản trị | Cho hoặc từ chối, ghi nhật ký | "Chỉ Quản trị được cấp quyền." |
 
 #### Nhóm KHO-UC-001 — Nhập hàng (đợt 2)
 
@@ -794,9 +814,9 @@ Cột "Mô tả" chính là câu "Hệ thống phải …" ở mục 3.1, không
 | KHO-FR-036 | Lần báo đã qua kiểm | Ghi dòng dùng, dòng điều chỉnh | Tồn = số còn | Mất điện giữa chừng → không lưu nửa lần báo (NFR-A04) |
 | KHO-FR-039 | Lệnh chốt ca | Kiểm nguyên liệu chưa báo kể từ lần báo trước | Nhắc, vẫn cho chốt ca | Câu chữ nhắc: đề xuất |
 
-#### Nhóm in phiếu (chờ CR-019, chưa có UC nguồn)
+#### Nhóm DON-UC-006 — Mẫu phiếu, in hoá đơn và phiếu pha (cùng DON-UC-001 AF-9, DON-UC-002 AF-6)
 
-- Điều kiện trước: đã đăng nhập; máy quầy nối được máy in (C-007, chọn ở DEV-01).
+- Điều kiện trước: đã đăng nhập; máy quầy nối được máy in khổ 80 mm (C-007, DON-BR-009; loại máy chọn ở DEV-01).
 - Điều kiện sau: phiếu in đúng mẫu đang dùng; sửa mẫu có nhật ký.
 
 | FR | Đầu vào | Xử lý | Đầu ra | Xử lý lỗi |
@@ -804,36 +824,34 @@ Cột "Mô tả" chính là câu "Hệ thống phải …" ở mục 3.1, không
 | DON-FR-051 | Đơn đã trả, mẫu hoá đơn | Điền dữ liệu đơn vào mẫu, gửi máy in | Phiếu hoá đơn | Máy in không trả lời → báo không in được, đơn vẫn lưu (câu chữ: đề xuất) |
 | DON-FR-052 | Món ở hàng chờ, mẫu phiếu pha | Điền dữ liệu món vào mẫu, gửi máy in | Phiếu pha | Máy in không trả lời → báo không in được, món vẫn ở hàng chờ (câu chữ: đề xuất) |
 | DON-FR-053 | Lần cài đầu | Tạo 2 mẫu với nội dung mặc định | Mẫu hoá đơn, mẫu phiếu pha | — |
-| DON-FR-054 | Dòng chữ cố định của mẫu | Kiểm quyền Quản trị (CA-FR-034); lưu, ghi trước và sau | Mẫu mới, bản xem trước | Không phải Quản trị → "Bạn không có quyền làm việc này." |
+| DON-FR-054 | Dòng chữ cố định của mẫu | Kiểm quyền Quản trị (CA-FR-034); lưu, ghi trước và sau | Mẫu mới, bản xem trước | Không phải Quản trị → "Bạn không có quyền làm việc này."; mất điện giữa chừng → không lưu nửa mẫu (NFR-A04) |
 
-#### Nhóm báo cáo ngày (chờ CR-017, chưa có UC nguồn)
+#### Nhóm TT-UC-004 — Xem báo cáo ngày
 
-- Điều kiện trước: người đăng nhập có quyền xem mọi báo cáo ca (CA-BR-003 việc 16) (đề xuất).
+- Điều kiện trước: người đăng nhập có quyền xem mọi báo cáo ca (CA-BR-003 việc 16).
 - Điều kiện sau: không đổi dữ liệu.
 
 | FR | Đầu vào | Xử lý | Đầu ra | Xử lý lỗi |
 |---|---|---|---|---|
-| TT-FR-025 | Ngày được chọn | Lấy các ca đã chốt mở trong ngày, cộng số liệu báo cáo ca (TT-FR-018) | Báo cáo ngày | Ngày không có ca → ghi "không có ca"; còn ca Đang mở → báo cáo ghi ca đó chưa chốt, không cộng (đề xuất) |
+| TT-FR-025 | Ngày được chọn | Lấy các ca đã chốt mở trong ngày, cộng số liệu báo cáo ca (TT-FR-018) | Báo cáo ngày | Ngày không có ca → ghi "không có ca"; còn ca Đang mở → báo cáo ghi ca đó chưa chốt, không cộng (TT-BR-006) |
+
+#### Nhóm TT-UC-005 — Khai báo tài khoản nhận chuyển khoản
+
+- Điều kiện trước: đã đăng nhập với vai trò Quản trị (CA-BR-007).
+- Điều kiện sau: danh sách tài khoản nhận (tối đa 3) lưu kèm người, giờ, trước và sau; dùng cho mã VietQR từ giờ lưu.
+
+| FR | Đầu vào | Xử lý | Đầu ra | Xử lý lỗi |
+|---|---|---|---|---|
+| TT-FR-021 | Ngân hàng, số tài khoản, tên chủ | Quản trị khai; kiểm không trùng, tối đa 3 tài khoản | Danh sách tài khoản nhận | Trống, trùng hoặc đã đủ 3 tài khoản → không lưu (câu chữ: đề xuất) |
 
 ### 3.4 FR phụ thuộc CR chưa duyệt
 
-Các FR dưới đây viết theo trả lời mục 7 (2026-12-05) nhưng DOC-03/04/05/19 chưa đổi. Khi CR được duyệt và áp thì cập nhật nguồn
-(BRD, UC mới) cho FR có nguồn ghi tên CR; nếu CR bị từ chối thì FR đó phải sửa lại. FR có nguồn là CR (chưa có UC, BRD) bị
-script cảnh báo C5 cho tới khi CR được áp; không ghi ID UC chưa có.
+CR-013 … CR-023 đã được chủ quán duyệt ngày 2026-12-07 và đã áp vào DOC-03 1.6, DOC-04 0.7, DOC-05 0.7; FR liên quan đã đổi
+nguồn sang UC, BRD, BR thật (màn hình mới chưa vẽ ở DOC-19). Chỉ còn CR-024 chưa duyệt: FR dưới đây có nguồn tạm ghi CR-024
+cho tới khi CR được duyệt và áp (khi đó đổi sang UC thật); nếu CR bị từ chối thì bỏ các FR này.
 
 | FR | Phụ thuộc | Phần chờ đổi ở tài liệu đầu vào |
 |---|---|---|
-| MENU-FR-015, MENU-FR-018, CA-FR-031 | CR-013 | Ai cũng báo hết; mở bán lại cần cấp quyền |
-| KHO-FR-026, KHO-FR-032, KHO-FR-039 | CR-014 | Chỉ nhắc, không mốc ngày cố định |
-| CA-FR-028 | CR-015 | Làm lại luôn bắt buộc lý do |
-| DON-FR-039 | CR-016 | Công thức tạm cho dòng món |
-| TT-FR-025 | CR-017 | Báo cáo ngày (nguồn tạm ghi CR-017) |
-| TT-FR-021 | CR-018 | Tài khoản nhận chuyển khoản |
-| DON-FR-051, DON-FR-052, DON-FR-053, DON-FR-054, DON-FR-055 | CR-019 | In phiếu, mẫu phiếu (nguồn tạm ghi CR-019) |
-| (FR nhắc bàn đã huỷ) | CR-020 | Bỏ nhắc bàn ngồi lâu ở DON-UC-003 |
-| KHO-FR-045, KHO-FR-052, KHO-FR-053 | CR-021 | Gợi ý mua |
-| MENU-FR-012, DON-FR-023 | CR-022 | Dấu topping |
-| KH-FR-005, KH-FR-007, KH-FR-008 | CR-023 | Hạn điểm, phần thưởng |
 | DON-FR-056, DON-FR-057, DON-FR-058, DON-FR-059 | CR-024 | Nhiều nhóm một bàn, ghép bàn (nguồn tạm ghi CR-024) |
 
 ## 4. Giao diện bên ngoài ▸ full
@@ -847,7 +865,7 @@ MENU-SCR-001 … MENU-SCR-003, TT-SCR-001 … TT-SCR-002). Cỡ màn hình: NFR-
 
 ### 4.2 Giao diện phần cứng
 
-Máy quầy chưa chọn (C-007). Đợt 1 cần máy in để in hoá đơn và phiếu pha (DOC-06 câu 7; DON-FR-051, DON-FR-052); loại máy in và khổ giấy chọn ở DEV-01 (câu 15 mục 7). Không bắt buộc máy quét hay ngăn kéo tiền.
+Máy quầy chưa chọn (C-007). Đợt 1 cần máy in để in hoá đơn và phiếu pha (DOC-06 câu 7; DON-FR-051, DON-FR-052); khổ giấy 80 mm (câu 15 mục 7, DON-BR-009, C-007); loại máy in chọn ở DEV-01. Không bắt buộc máy quét hay ngăn kéo tiền.
 
 ### 4.3 Giao diện phần mềm — xem DOC-10, DOC-12
 
@@ -871,8 +889,8 @@ Chế độ mvp: đăng ký ở đây, không có DOC-13. Con số đã được
 | NFR-A03  | Sẵn sàng (RPO) | Mất tối đa dữ liệu của 1 ngày; tự sao lưu mỗi ngày 1 lần ra nơi khác máy quầy                                                                                                                                                          | Mọi module                | tại đây  | ok    |
 | NFR-A04  | Toàn vẹn       | Mất điện hoặc tắt máy giữa một thao tác lưu thì thao tác đó hoặc lưu đủ, hoặc không lưu gì; 0 bản ghi lưu dở                                                                                                                           | Mọi FR có lưu dữ liệu     | tại đây  | ok    |
 | NFR-S01  | Bảo mật        | Mật khẩu không lưu ở dạng đọc được; luật tên và mật khẩu theo CA-BR-008                                                                                                                                                                | CA-FR-001, CA-FR-015      | tại đây  | ok    |
-| NFR-S02  | Bảo mật        | 100% thao tác thuộc 17 việc của quản trị và 4 việc riêng quản trị được hệ thống kiểm quyền trước khi làm                                                                                                                               | CA-FR-033, CA-FR-034      | tại đây  | ok    |
-| NFR-S03  | Bảo mật        | Đơn, dòng kho, khoản chi, ca đã chốt và nhật ký không sửa, không xoá được kể cả qua công cụ của phần mềm; chỉ ghi thêm dòng điều chỉnh (phạm vi: đề xuất, câu 14 mục 7)                                                                | DON, TT, KHO, CA-FR-024   | tại đây  | ok    |
+| NFR-S02  | Bảo mật        | 100% thao tác thuộc 17 việc của quản trị và 6 việc riêng quản trị được hệ thống kiểm quyền trước khi làm                                                                                                                               | CA-FR-033, CA-FR-034      | tại đây  | ok    |
+| NFR-S03  | Bảo mật        | Đơn, dòng kho, khoản chi, ca đã chốt và nhật ký không sửa, không xoá được kể cả qua công cụ của phần mềm; chỉ ghi thêm dòng điều chỉnh (phạm vi: câu 14 mục 7)                                                                | DON, TT, KHO, CA-FR-024   | tại đây  | ok    |
 | NFR-U01  | Khả dụng       | Mọi màn hình dùng được ở bề rộng 320 px đến 1920 px, không phải cuộn ngang; mốc đổi bố cục 820 px và 600 px theo DOC-19 (C-008)                                                                                                        | Mọi màn hình              | DOC-19   | ok    |
 | NFR-U02  | Khả dụng       | Đơn 1 món mang đi trả tiền mặt xong trong ≤ 6 lần chạm từ màn hình bán hàng (C-003)                                                                                                                                                    | DON-FR-001 … DON-FR-008   | tại đây  | ok    |
 | NFR-U03  | Khả dụng       | Toàn bộ chữ trên màn hình bằng tiếng Việt; tiền là số nguyên đồng; lượng và % lấy 1 chữ số thập phân                                                                                                                                   | Mọi module                | tại đây  | ok    |
@@ -891,7 +909,7 @@ Chỉ câu mới; câu đã trả lời ở DOC-03, DOC-04, DOC-05 không hỏi 
 
 | #   | Câu hỏi                                                                                                                                                                                                                                                                                                                                                        | Liên quan tới (FR / UC)                               | Hỏi ai (SH) | Hạn          | Trả lời                                                                                                                                                                                                                                                                  | Duyệt |
 | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- | ----------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----- |
-| 1   | Ai được báo hết món? DOC-05 câu 29 và DOC-04 câu 37 nói mọi nhân viên, không cần quyền; nhưng CA-BR-003 việc 4, MENU-BR-007, MENU-UC-005 và DOC-19 MENU-SCR-003 ghi "người có quyền". Đề xuất: theo câu trả lời (mọi nhân viên báo hết, chỉ người có quyền mở bán lại), sửa các tài liệu kia qua CR                                                            | MENU-FR-015, MENU-FR-018, MENU-UC-005                 | SH chủ quán | trước DEV-01 | "mọi người có quyền". Cách hiểu: mọi nhân viên đang đăng nhập đều báo hết và mở bán lại được, không cần cấp quyền (câu trả lời ngắn, cần chủ quán xác nhận cả phần mở bán lại). Sửa sau (chat 2026-12-05): mở bán lại phải được chủ quán cấp quyền (CR-013) |       |
+| 1 | Ai được báo hết món? DOC-05 câu 29 và DOC-04 câu 37 nói mọi nhân viên, không cần quyền; nhưng CA-BR-003 việc 4, MENU-BR-007, MENU-UC-005 và DOC-19 MENU-SCR-003 ghi "người có quyền". Đề xuất: theo câu trả lời (mọi nhân viên báo hết, chỉ người có quyền mở bán lại), sửa các tài liệu kia qua CR | MENU-FR-015, MENU-FR-018, MENU-UC-005 | SH chủ quán | trước DEV-01 | "mọi người có quyền". Cách hiểu: mọi nhân viên đang đăng nhập đều báo hết và mở bán lại được, không cần cấp quyền (câu trả lời ngắn, cần chủ quán xác nhận cả phần mở bán lại). Sửa sau (chat 2026-12-05): mở bán lại phải được chủ quán cấp quyền (CR-013). Chủ quán duyệt 2026-12-07 ("Duyệt tất cả"): mọi người báo hết, mở bán lại cần cấp quyền (CR-013 đã áp) | ok |
 | 2   | Chưa báo cuối ngày khi chốt ca cuối ngày: chặn hay chỉ nhắc? DOC-05 câu 30 nói nhân viên thì chặn; DOC-04 câu 39 và KHO-BR-017 nói chỉ nhắc. "Cuối ngày" biết bằng cách nào? Đề xuất: nhân viên bị chặn, quản trị chỉ nhắc; ca chốt sau 20 giờ là ca cuối ngày; sửa KHO-BR-017 qua CR                                                                          | KHO-FR-039, KHO-FR-026, KHO-UC-009                    | SH chủ quán | trước đợt 2  | "nhắc", không ép theo ngày cố định vì có ngày quán nghỉ. Chỉ nhắc, không chặn ai; lần báo sau tính từ lần báo trước                                                                                                                                                      | ok    |
 | 3   | Lý do làm lại ly có luôn bắt buộc không? DOC-05 câu 26 nói luôn bắt buộc, nhưng CA-BR-005 không có "làm lại" trong 4 loại luôn bắt buộc. Đề xuất: thêm "làm lại" vào loại luôn bắt buộc qua CR                                                                                                                                                                 | CA-FR-028, DON-FR-033                                 | SH chủ quán | trước DEV-01 | "có, chọn từ lý do sẵn": làm lại luôn bắt buộc chọn lý do từ danh sách                                                                                                                                                                                                   | ok    |
 | 4   | Món lỡ vào đơn mà thiếu công thức: DOC-05 câu 12 cho nhân viên tạo món tạm và chọn nguyên liệu, trái với MENU-BR-002 và DON-UC-002 EF-3 còn TBD. Đề xuất: chỉ cho ghi công thức tạm cho riêng dòng món đó (DON-FR-039), không tạo món mới trong menu; làm CR để sửa MENU-BR-002                                                                                | DON-FR-039, DON-UC-002                                | SH chủ quán | trước DEV-01 | "ghi tạm": ghi công thức tạm cho riêng dòng món (DON-FR-039)                                                                                                                                                                                                             | ok    |
@@ -902,7 +920,7 @@ Chỉ câu mới; câu đã trả lời ở DOC-03, DOC-04, DOC-05 không hỏi 
 | 9   | Bàn có khách bao lâu không có đơn mới thì nhắc nhân viên? Đề xuất: 120 phút, quản trị đổi được                                                                                                                                                                                                                                                                 | DON-UC-003                                            | SH chủ quán | trước đợt 1  | "không nhắc": yêu cầu nhắc bàn ngồi lâu đã huỷ (CR-020)                                                                                                                                                                                                                  | ok    |
 | 10  | Lượng gợi ý mua trong danh sách cần mua tính thế nào? Đề xuất: mức tối thiểu × 2 trừ tồn tính                                                                                                                                                                                                                                                                  | KHO-FR-045                                            | SH chủ quán | trước đợt 2  | Gợi ý các món sắp hết nguyên liệu (KHO-FR-052), hoặc nhập số ly dự kiến của từng món rồi nhân lượng công thức để ra số cần mua (KHO-FR-053)                                                                                                                              | ok    |
 | 11  | Topping là gì để biết nguyên liệu nào được thay (DOC-05 câu 24)? Đề xuất: thêm dấu "topping" cho nguyên liệu khi khai báo (MENU-FR-012)                                                                                                                                                                                                                        | DON-FR-023, MENU-FR-012                               | SH chủ quán | trước DEV-01 | "đánh dấu khi khai" (MENU-FR-012)                                                                                                                                                                                                                                        | ok    |
-| 12  | Hạn điểm tính từ ngày nào, phần thưởng mặc định là gì (DOC-05 câu 9 còn mở phần này)? Đề xuất: tính từ ngày tích điểm gần nhất; phần thưởng mặc định 1 ly cà phê đen                                                                                                                                                                                           | KH-FR-007, KH-FR-008                                  | SH chủ quán | trước đợt 3  | "hạn 3 tháng theo lần gần nhất; thưởng tùy món được tự chọn". Hạn điểm đã rõ. Cách hiểu phần thưởng (đề xuất): quản trị chọn danh sách món được đổi, khách tự chọn 1 món trong danh sách lúc đổi; cần chủ quán xác nhận ai chọn                                          |       |
+| 12 | Hạn điểm tính từ ngày nào, phần thưởng mặc định là gì (DOC-05 câu 9 còn mở phần này)? Đề xuất: tính từ ngày tích điểm gần nhất; phần thưởng mặc định 1 ly cà phê đen | KH-FR-007, KH-FR-008 | SH chủ quán | trước đợt 3 | "hạn 3 tháng theo lần gần nhất; thưởng tùy món được tự chọn". Hạn điểm đã rõ. Phần thưởng: quản trị lập danh sách món được đổi, khách tự chọn 1 món trong danh sách lúc đổi (chủ quán duyệt 2026-12-07, "Duyệt tất cả"; CR-023 đã áp) | ok |
 | 13  | Tiền nguyên liệu tự kiểm soát (DOC-05 câu 33): hiểu là cộng giá lô của lượng đã dùng theo báo cuối ngày, hiện riêng, không chia vào giá vốn từng món. Đúng không?                                                                                                                                                                                              | MENU-FR-021                                           | SH chủ quán | trước đợt 2  | "hiện riêng" (MENU-FR-021)                                                                                                                                                                                                                                               | ok    |
 | 14  | NFR-S03: đơn, dòng kho, khoản chi, ca đã chốt, nhật ký không ai sửa hay xoá được, kể cả quản trị; sai thì ghi dòng điều chỉnh. Phạm vi này đúng ý chủ quán không? Đề xuất: đúng, áp cho mọi vai trò                                                                                                                                                            | NFR-S03                                               | SH chủ quán | trước DEV-01 | đúng, áp cho mọi vai trò                                                                                                                                                                                                                                                 | ok    |
 | 15  | Mẫu phiếu: nội dung mặc định, khổ giấy, in tự động hay bấm, có in lại không? Đề xuất: hoá đơn gồm tên quán, địa chỉ, số điện thoại, mã đơn, giờ, bàn, từng món (số lượng, thành tiền), tổng, cách trả, tiền thối, lời cảm ơn; phiếu pha gồm mã đơn, bàn hoặc mang đi, món, lựa chọn, ghi chú; khổ 80 mm; chỉ in khi bấm In; cho in lại hoá đơn có chữ "In lại" | DON-FR-051, DON-FR-052, DON-FR-053, DON-FR-055        | SH chủ quán | trước DEV-01 | hoá đơn gồm tên quán, địa chỉ, số điện thoại, mã đơn, giờ, bàn, từng món (số lượng, thành tiền), tổng, cách trả, tiền thối, lời cảm ơn; phiếu pha gồm mã đơn, bàn hoặc mang đi, món, lựa chọn, ghi chú; khổ 80 mm; chỉ in khi bấm In; cho in lại hoá đơn có chữ "In lại" | ok    |

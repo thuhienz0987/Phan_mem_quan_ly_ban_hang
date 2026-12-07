@@ -2,7 +2,7 @@
 
 Tự sinh bởi thong-ke/truy-vet.js — không sửa tay
 
-Ngày sinh: 2026-12-05
+Ngày sinh: 2026-12-07
 
 ## Theo FR
 
@@ -40,8 +40,8 @@ Ngày sinh: 2026-12-05
 | CA-FR-030 | Must | CA-BRD-004, CA-UC-005, KHO-UC-003 | CA-BR-005 | DON-SCR-001, DON-SCR-002, DON-SCR-003, KHO-SCR-002 | — | — |
 | CA-FR-031 | Must | CA-BRD-005, CA-UC-006 | CA-BR-003, CA-BR-007 | CA-SCR-003 | — | — |
 | CA-FR-032 | Must | CA-BRD-005, CA-UC-006 | CA-BR-006 | CA-SCR-003 | — | — |
-| CA-FR-033 | Must | CA-BRD-003, CA-BRD-005, CA-UC-004, CA-UC-005, CA-UC-006, KHO-UC-008, MENU-UC-001, MENU-UC-002, MENU-UC-005 | CA-BR-003, CA-BR-006 | MENU-SCR-001 | — | — |
-| CA-FR-034 | Must | CA-BRD-003, CA-UC-003, CA-UC-006 | CA-BR-007 | CA-SCR-002, CA-SCR-003 | — | — |
+| CA-FR-033 | Must | CA-BRD-003, CA-BRD-005, CA-UC-004, CA-UC-005, CA-UC-006, KHO-UC-008, MENU-UC-001, MENU-UC-002, MENU-UC-005, TT-UC-004 | CA-BR-003, CA-BR-006 | MENU-SCR-001 | — | — |
+| CA-FR-034 | Must | CA-BRD-003, CA-UC-003, CA-UC-006, DON-UC-006, TT-UC-005 | CA-BR-007 | CA-SCR-002, CA-SCR-003 | — | — |
 | CA-FR-035 | Should | CA-BRD-005, CA-UC-006 | CA-BR-003 | — | — | — |
 | DON-FR-001 | Must | DON-BRD-001, DON-UC-001 | — | DON-SCR-001 | — | — |
 | DON-FR-002 | Must | DON-UC-001, MENU-BRD-005 | MENU-BR-006 | DON-SCR-001, DON-SCR-004 | — | — |
@@ -92,11 +92,11 @@ Ngày sinh: 2026-12-05
 | DON-FR-048 | Could | DON-BRD-004, DON-UC-004 | — | — | — | — |
 | DON-FR-049 | Should | DON-BRD-001, DON-UC-005 | DON-BR-003 | — | — | — |
 | DON-FR-050 | Should | DON-BRD-001, DON-UC-005 | DON-BR-003 | — | — | — |
-| DON-FR-051 | Must | — | DON-BR-003 | DON-SCR-002 | — | — |
-| DON-FR-052 | Must | — | MENU-BR-006 | DON-SCR-003 | — | — |
-| DON-FR-053 | Must | — | — | — | — | — |
-| DON-FR-054 | Must | — | CA-BR-001 | — | — | — |
-| DON-FR-055 | Should | — | — | DON-SCR-002 | — | — |
+| DON-FR-051 | Must | DON-BRD-006, DON-UC-001 | DON-BR-009 | DON-SCR-002 | — | — |
+| DON-FR-052 | Must | DON-BRD-006, DON-UC-002 | DON-BR-009, MENU-BR-006 | DON-SCR-003 | — | — |
+| DON-FR-053 | Must | DON-BRD-006, DON-UC-006 | DON-BR-009 | — | — | — |
+| DON-FR-054 | Must | DON-BRD-006, DON-UC-006 | CA-BR-001, CA-BR-007, DON-BR-009 | — | — | — |
+| DON-FR-055 | Should | DON-BRD-006, DON-UC-001 | DON-BR-009 | DON-SCR-002 | — | — |
 | DON-FR-056 | Should | DON-BRD-003, DON-UC-003 | — | — | — | — |
 | DON-FR-057 | Should | DON-BRD-003, DON-UC-003 | — | — | — | — |
 | DON-FR-058 | Should | DON-BRD-003, DON-UC-003 | — | — | — | — |
@@ -135,7 +135,7 @@ Ngày sinh: 2026-12-05
 | KHO-FR-023 | Must | KHO-BRD-005, KHO-UC-004 | KHO-BR-001, KHO-BR-011 | KHO-SCR-003 | — | — |
 | KHO-FR-024 | Must | KHO-BRD-005, KHO-UC-004 | KHO-BR-011, KHO-BR-012 | KHO-SCR-003 | — | — |
 | KHO-FR-025 | Should | KHO-BRD-003, KHO-UC-004 | KHO-BR-010 | KHO-SCR-003 | — | — |
-| KHO-FR-026 | Should | KHO-BRD-005, KHO-UC-004 | KHO-BR-012 | TT-SCR-002 | — | — |
+| KHO-FR-026 | Should | KHO-BRD-005, KHO-UC-004, TT-UC-002 | KHO-BR-012 | TT-SCR-002 | — | — |
 | KHO-FR-027 | Must | KHO-BRD-005, KHO-UC-008 | KHO-BR-015 | KHO-SCR-004 | — | — |
 | KHO-FR-028 | Must | KHO-BRD-005, KHO-UC-008 | KHO-BR-015 | KHO-SCR-004 | — | — |
 | KHO-FR-029 | Must | KHO-BRD-005, KHO-UC-008 | KHO-BR-015 | KHO-SCR-004 | — | — |
@@ -207,11 +207,11 @@ Ngày sinh: 2026-12-05
 | TT-FR-018 | Must | TT-BRD-004, TT-UC-002 | DON-BR-006, TT-BR-004 | TT-SCR-002 | — | — |
 | TT-FR-019 | Must | CA-BRD-005, TT-UC-002 | CA-BR-003 | TT-SCR-002 | — | — |
 | TT-FR-020 | Must | TT-BRD-004, TT-UC-002 | — | TT-SCR-002 | — | — |
-| TT-FR-021 | Must | DON-UC-001, TT-BRD-002 | CA-BR-007, TT-BR-002 | — | — | — |
+| TT-FR-021 | Must | DON-UC-001, TT-BRD-002, TT-UC-005 | CA-BR-007, TT-BR-002 | — | — | — |
 | TT-FR-022 | Could | TT-BRD-003, TT-UC-003 | TT-BR-002 | — | — | — |
 | TT-FR-023 | Could | TT-BRD-003, TT-UC-003 | TT-BR-002 | — | — | — |
 | TT-FR-024 | Could | TT-BRD-003, TT-UC-003 | TT-BR-002 | DON-SCR-002 | — | — |
-| TT-FR-025 | Must | — | DON-BR-006, TT-BR-004 | TT-SCR-002 | — | — |
+| TT-FR-025 | Must | TT-BRD-005, TT-UC-004 | DON-BR-006, TT-BR-004, TT-BR-006 | TT-SCR-002 | — | — |
 
 ## Theo NFR
 
@@ -240,7 +240,7 @@ Ngày sinh: 2026-12-05
 - [A3]: chế độ mvp thiếu DOC-16
 - [B4] DON-BR-004 (tai-lieu/DOC-04-business-rules.md): BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)
 
-## Cảnh báo (155)
+## Cảnh báo (146)
 
 - [C6] CA-FR-001 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
 - [C6] CA-FR-002 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
@@ -312,15 +312,10 @@ Ngày sinh: 2026-12-05
 - [C6] DON-FR-037 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
 - [C6] DON-FR-038 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
 - [C6] DON-FR-039 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-- [C5] DON-FR-051 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
 - [C6] DON-FR-051 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-- [C5] DON-FR-052 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
 - [C6] DON-FR-052 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-- [C5] DON-FR-053 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
 - [C6] DON-FR-053 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-- [C5] DON-FR-054 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
 - [C6] DON-FR-054 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-- [C5] DON-FR-055 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
 - [C6] KHO-FR-001 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
 - [C6] KHO-FR-002 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
 - [C6] KHO-FR-003 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
@@ -392,11 +387,7 @@ Ngày sinh: 2026-12-05
 - [C6] TT-FR-019 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
 - [C6] TT-FR-020 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
 - [C6] TT-FR-021 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-- [C5] TT-FR-025 (tai-lieu/DOC-06-srs.md): FR chưa có nguồn UC hoặc BRD (bản nháp)
 - [C6] TT-FR-025 (tai-lieu/DOC-06-srs.md): FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)
-- [F1] (tai-lieu/DOC-04-business-rules.md): "Dựa trên DOC-03 phiên bản 1.4" nhưng phiên bản hiện tại là 1.5 (dòng 16; bản nháp)
-- [F1] (tai-lieu/DOC-05-use-cases.md): "Dựa trên DOC-03 phiên bản 1.4" nhưng phiên bản hiện tại là 1.5 (dòng 13; bản nháp)
-- [F1] (tai-lieu/DOC-05-use-cases.md): "Dựa trên DOC-04 phiên bản 0.5" nhưng phiên bản hiện tại là 0.6 (dòng 13; bản nháp)
 
 ## Chưa kiểm bằng script
 

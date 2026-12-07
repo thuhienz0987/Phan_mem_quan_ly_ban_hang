@@ -32,3 +32,20 @@
 | 10 | TBD có câu hỏi | đạt | TBD cũ (câu 2, 10, 12) đã gỡ theo trả lời; cái mới là đề xuất, có câu 14-17 |
 | 11 | ID không trùng, không nhảy | đạt | DON-FR-043 giữ dòng [HUỶ] |
 | 14 | Nợ tài liệu | đạt | như 0.1 |
+
+## Áp CR-013 … CR-023 (2026-12-07) — DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4, DOC-18 0.4
+
+| # | Kiểm tra | Kết quả | Ghi chú |
+|---|---|---|---|
+| 1 | Bảng đầu đúng phiên bản, ngày | đạt | DOC-03 1.6, DOC-04/05 0.7, DOC-06 0.4, DOC-18 0.4, cùng 2026-12-07 |
+| 2 | ID mới đúng dạng, không trùng, không dùng lại | đạt | DON-BRD-006, TT-BRD-005, DON-BR-009, TT-BR-006, DON-UC-006, TT-UC-004, TT-UC-005 |
+| 3 | BR mới đăng ký ở DOC-03 mục 7 | đạt | DON-BR-009, TT-BR-006 (B4 chỉ còn DON-BR-004, có từ trước) |
+| 4 | UC Must mới viết đầy đủ | đạt | 3 UC có kích hoạt, điều kiện trước / sau, luồng chính, AF, EF |
+| 5 | FR có nguồn UC / BRD thật | đạt | truy-vet C5 = 0; DON-FR-056..059 nguồn CR-024 (Proposed) |
+| 6 | Bảng phủ UC Must | đạt | C4 = 0; 20 UC Must |
+| 7 | Dẫn chiếu có thật, không trỏ ID huỷ | đạt | B2 = 0, B5 = 0 |
+| 8 | Phiên bản "Dựa trên" đúng | đạt (phần được sửa) | F1 còn 2 ở DOC-19 (người giao việc sửa) |
+| 9 | Từ mơ hồ, TBD không câu hỏi | đạt | E1 = 0, E4 = 0 |
+| 10 | Duyệt: chỉ ghi ok theo lời chủ quán | đạt | CR-013..023, câu 1, 12, mục mới / sửa theo CR; Duyệt khác giữ nguyên |
+| 11 | Kiểu xuống dòng giữ nguyên | đạt | cả 6 file LF |
+| 12 | Lưu bản trước | đạt | `truoc-ap-cr013-023/` |

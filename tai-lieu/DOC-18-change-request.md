@@ -2,7 +2,7 @@
 
 | Phiên bản | Ngày       | Trạng thái | Việc  | Chế độ |
 | --------- | ---------- | ---------- | ----- | ------ |
-| 0.3       | 2026-12-05 | Draft      | BA-06 | mvp    |
+| 0.4       | 2026-12-07 | Draft      | BA-06 | mvp    |
 
 > Nguyên tắc: `quy-tac/BA/DOC-18-change-request.md`. Mục có `▸ full` chỉ bắt buộc ở chế độ standard.
 > Từ viết tắt và thuật ngữ: `quy-tac/thuat-ngu-viet-tat.md`.
@@ -21,6 +21,7 @@
 CR-001 đã áp vào DOC-03 1.1 (2026-12-04); CR-002 đến CR-006 Approved (2026-12-04, Chủ quán), đã áp vào DOC-03 1.2 (Draft, BA-08), chưa Implemented (chưa có ca kiểm thử).
 Thêm ngày 2026-12-04: CR-007, CR-008 (BA-09), Approved 2026-12-04, đã áp vào DOC-03 1.3 (BA-08), chưa Implemented.
 Thêm ngày 2026-12-05: CR-013 đến CR-023 (BA-06), Proposed, lập theo trả lời của chủ quán cho DOC-06 mục 7 (13 câu). Tách mỗi thay đổi một CR theo quy tắc của DOC-18. DOC-06 0.2 đã viết theo các trả lời; DOC-03/04/05/19 chưa sửa.
+Ngày 2026-12-07: chủ quán duyệt CR-013 đến CR-023 trong chat ("Duyệt tất cả"), Approved; đã áp vào DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4 (BA-06); DOC-19 chưa vẽ lại; chưa Implemented. CR-024 vẫn Proposed.
 
 ## 2. Nhật ký CR
 
@@ -41,18 +42,19 @@ Loại: Thêm · Sửa · Bỏ · Biên tập · Lớn.
 | CR-010 | 2026-12-04 | Thêm yêu cầu ảnh món, lưu dưới 1 MB                                     | Thêm | Chủ quán           | Approved   | Chủ quán    | 2026-12-04 | MENU-BRD-001                                                                                                                                                                                                                                                                                                                                                                                                                             | ok    |
 | CR-011 | 2026-12-04 | Đăng nhập bằng tài khoản và mật khẩu thay mã PIN                        | Sửa  | Chủ quán           | Approved   | Chủ quán    | 2026-12-04 | CA-BR-002, CA-BR-007, CA-UC-001, CA-UC-002, CA-UC-003, TT-UC-001                                                                                                                                                                                                                                                                                                                                                                         | ok    |
 | CR-012 | 2026-12-04 | Bổ sung theo trả lời DOC-19 câu 5–8 (tài khoản, ngưỡng chi, ảnh món)    | Thêm | Chủ quán           | Approved   | Chủ quán    | 2026-12-04 | CA-BR-008, MENU-BR-008, MENU-BRD-007, CA-UC-001, CA-UC-003, TT-UC-001, MENU-UC-001                                                                                                                                                                                                                                                                                                                                                       | ok    |
-| CR-013 | 2026-12-05 | Mọi nhân viên báo hết; mở bán lại phải được chủ quán cấp quyền          | Sửa  | Chủ quán           | Proposed   |             |            | MENU-BR-007, CA-BR-003, CA-BRD-005, MENU-UC-005, MENU-SCR-003, CA-SCR-003, MENU-FR-015, MENU-FR-018, CA-FR-031, CA-FR-033                                                                                                                                                                                                                                                                                                                | ok    |
-| CR-014 | 2026-12-05 | Báo cuối ngày và đối soát: chỉ nhắc khi chốt ca, không mốc ngày cố định | Sửa  | Chủ quán           | Proposed   |             |            | KHO-BRD-005, KHO-BRD-008, KHO-BR-012, KHO-BR-017, KHO-UC-004, KHO-UC-009, TT-UC-002, KHO-SCR-005, TT-SCR-002, KHO-FR-026, KHO-FR-032, KHO-FR-039                                                                                                                                                                                                                                                                                         | ok    |
-| CR-015 | 2026-12-05 | Làm lại ly: lý do luôn bắt buộc                                         | Sửa  | Chủ quán           | Proposed   |             |            | CA-BR-005, DON-BR-007, DON-UC-002, CA-UC-005, CA-SCR-005, CA-FR-028, DON-FR-033                                                                                                                                                                                                                                                                                                                                                          | ok    |
-| CR-016 | 2026-12-05 | Ghi công thức tạm cho dòng món thiếu công thức                          | Sửa  | Chủ quán           | Proposed   |             |            | MENU-BR-002, KHO-BR-008, DON-UC-002, DON-SCR-003, DON-FR-039                                                                                                                                                                                                                                                                                                                                                                             | ok    |
-| CR-017 | 2026-12-05 | Thêm báo cáo ngày gộp các báo cáo ca                                    | Thêm | Chủ quán           | Proposed   |             |            | TT-BRD-004, KHO-BRD-005, TT-BR-004, TT-UC-002, TT-SCR-002, TT-FR-025                                                                                                                                                                                                                                                                                                                                                                     | ok    |
-| CR-018 | 2026-12-05 | Quản trị khai tối đa 3 tài khoản nhận chuyển khoản                      | Thêm | Chủ quán           | Proposed   |             |            | TT-BRD-002, TT-BR-002, CA-BR-007, DON-UC-001, CA-SCR-002, DON-SCR-002, TT-FR-021, DON-FR-009                                                                                                                                                                                                                                                                                                                                             | ok    |
-| CR-019 | 2026-12-05 | In hoá đơn và phiếu pha theo mẫu; quản trị sửa nội dung mẫu             | Thêm | Chủ quán           | Proposed   |             |            | C-001, C-007, DON-BRD-001, DON-BRD-002, CA-BR-007, DON-UC-001, DON-UC-002, DON-SCR-002, DON-SCR-003, CA-SCR-002, DON-FR-051, DON-FR-052, DON-FR-053, DON-FR-054, DON-FR-055                                                                                                                                                                                                                                                              | ok    |
-| CR-020 | 2026-12-05 | Bỏ nhắc bàn có khách quá lâu                                            | Bỏ   | Chủ quán           | Proposed   |             |            | DON-UC-003, DON-BRD-003                                                                                                                                                                                                                                                                                                                                                                                                                  | ok    |
-| CR-021 | 2026-12-05 | Gợi ý mua: món sắp hết nguyên liệu, số cần mua theo số ly dự kiến       | Thêm | Chủ quán           | Proposed   |             |            | KHO-BRD-006, KHO-BR-013, KHO-UC-005, KHO-FR-045, KHO-FR-052, KHO-FR-053                                                                                                                                                                                                                                                                                                                                                                  | ok    |
-| CR-022 | 2026-12-05 | Dấu topping khi khai báo nguyên liệu                                    | Sửa  | Chủ quán           | Proposed   |             |            | DON-BR-008, KHO-BR-003, MENU-UC-002, DON-UC-001, DON-UC-002, MENU-SCR-002, MENU-FR-012, DON-FR-023                                                                                                                                                                                                                                                                                                                                       | ok    |
-| CR-023 | 2026-12-05 | Hạn điểm 3 tháng từ lần tích gần nhất; phần thưởng là món tự chọn       | Sửa  | Chủ quán           | Proposed   |             |            | KH-BRD-002, KH-BR-003, KH-UC-002, KH-UC-003, KH-FR-005, KH-FR-007, KH-FR-008                                                                                                                                                                                                                                                                                                                                                             | ok    |
+| CR-013 | 2026-12-05 | Mọi nhân viên báo hết; mở bán lại phải được chủ quán cấp quyền          | Sửa  | Chủ quán           | Approved   | Chủ quán    | 2026-12-07 | MENU-BR-007, CA-BR-003, CA-BRD-005, MENU-UC-005, MENU-SCR-003, CA-SCR-003, MENU-FR-015, MENU-FR-018, CA-FR-031, CA-FR-033                                                                                                                                                                                                                                                                                                                | ok    |
+| CR-014 | 2026-12-05 | Báo cuối ngày và đối soát: chỉ nhắc khi chốt ca, không mốc ngày cố định | Sửa  | Chủ quán           | Approved   | Chủ quán    | 2026-12-07 | KHO-BRD-005, KHO-BRD-008, KHO-BR-012, KHO-BR-017, KHO-UC-004, KHO-UC-009, TT-UC-002, KHO-SCR-005, TT-SCR-002, KHO-FR-026, KHO-FR-032, KHO-FR-039                                                                                                                                                                                                                                                                                         | ok    |
+| CR-015 | 2026-12-05 | Làm lại ly: lý do luôn bắt buộc                                         | Sửa  | Chủ quán           | Approved   | Chủ quán    | 2026-12-07 | CA-BR-005, DON-BR-007, DON-UC-002, CA-UC-005, CA-SCR-005, CA-FR-028, DON-FR-033                                                                                                                                                                                                                                                                                                                                                          | ok    |
+| CR-016 | 2026-12-05 | Ghi công thức tạm cho dòng món thiếu công thức                          | Sửa  | Chủ quán           | Approved   | Chủ quán    | 2026-12-07 | MENU-BR-002, KHO-BR-008, DON-UC-002, DON-SCR-003, DON-FR-039                                                                                                                                                                                                                                                                                                                                                                             | ok    |
+| CR-017 | 2026-12-05 | Thêm báo cáo ngày gộp các báo cáo ca                                    | Thêm | Chủ quán           | Approved   | Chủ quán    | 2026-12-07 | TT-BRD-004, KHO-BRD-005, TT-BR-004, TT-UC-002, TT-SCR-002, TT-FR-025, TT-BRD-005, TT-BR-006, TT-UC-004                                                                                                                                                                                                                                                                                                                                   | ok    |
+| CR-018 | 2026-12-05 | Quản trị khai tối đa 3 tài khoản nhận chuyển khoản                      | Thêm | Chủ quán           | Approved   | Chủ quán    | 2026-12-07 | TT-BRD-002, TT-BR-002, CA-BR-007, DON-UC-001, CA-SCR-002, DON-SCR-002, TT-FR-021, DON-FR-009, TT-UC-005                                                                                                                                                                                                                                                                                                                                  | ok    |
+| CR-019 | 2026-12-05 | In hoá đơn và phiếu pha theo mẫu; quản trị sửa nội dung mẫu             | Thêm | Chủ quán           | Approved   | Chủ quán    | 2026-12-07 | C-001, C-007, DON-BRD-001, DON-BRD-002, CA-BR-007, DON-UC-001, DON-UC-002, DON-SCR-002, DON-SCR-003, CA-SCR-002, DON-FR-051, DON-FR-052, DON-FR-053, DON-FR-054, DON-FR-055, DON-BRD-006, DON-BR-009, DON-UC-006                                                                                                                                                                                                                         | ok    |
+| CR-020 | 2026-12-05 | Bỏ nhắc bàn có khách quá lâu                                            | Bỏ   | Chủ quán           | Approved   | Chủ quán    | 2026-12-07 | DON-UC-003, DON-BRD-003                                                                                                                                                                                                                                                                                                                                                                                                                  | ok    |
+| CR-021 | 2026-12-05 | Gợi ý mua: món sắp hết nguyên liệu, số cần mua theo số ly dự kiến       | Thêm | Chủ quán           | Approved   | Chủ quán    | 2026-12-07 | KHO-BRD-006, KHO-BR-013, KHO-UC-005, KHO-FR-045, KHO-FR-052, KHO-FR-053                                                                                                                                                                                                                                                                                                                                                                  | ok    |
+| CR-022 | 2026-12-05 | Dấu topping khi khai báo nguyên liệu                                    | Sửa  | Chủ quán           | Approved   | Chủ quán    | 2026-12-07 | DON-BR-008, KHO-BR-003, MENU-UC-002, DON-UC-001, DON-UC-002, MENU-SCR-002, MENU-FR-012, DON-FR-023                                                                                                                                                                                                                                                                                                                                       | ok    |
+| CR-023 | 2026-12-05 | Hạn điểm 3 tháng từ lần tích gần nhất; phần thưởng là món tự chọn       | Sửa  | Chủ quán           | Approved   | Chủ quán    | 2026-12-07 | KH-BRD-002, KH-BR-003, KH-UC-002, KH-UC-003, KH-FR-005, KH-FR-007, KH-FR-008                                                                                                                                                                                                                                                                                                                                                             | ok    |
 | CR-024 | 2026-12-05 | Nhiều nhóm ngồi chung bàn; nhóm đông ghép bàn                           | Thêm | Chủ quán           | Proposed   |             |            | DON-BRD-003, DON-UC-001, DON-UC-003, DON-SCR-001, DON-FR-001, DON-FR-041, DON-FR-042, DON-FR-056, DON-FR-057, DON-FR-058, DON-FR-059                                                                                                                                                                                                                                                                                                     | ok    |
+| CR-025 | 2026-12-07 | Xem bàn nào có khách và tổng quan tình hình quán trên một màn | Sửa | Chủ quán | Proposed |  |  | DON-BRD-003, DON-UC-003, DON-FR-040, DON-FR-041, DON-FR-042, DON-SCR-001, DON-SCR-006 |  |
 
 ## 3. Chi tiết CR
 
@@ -451,7 +453,7 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | ID phải đổi | DOC-04: MENU-BR-007 (tách: báo hết ai cũng làm, mở bán lại cần quyền), CA-BR-003 (đổi tên việc 4). DOC-05: MENU-UC-005 (tác nhân, điều kiện trước; EF-1 chỉ áp cho mở bán lại). DOC-19: MENU-SCR-003 (nút mở bán lại chỉ hiện cho người có quyền), CA-SCR-003 (đổi tên quyền). DOC-06 0.3 đã viết theo: MENU-FR-015, MENU-FR-018, CA-FR-031, CA-FR-033 |
 | Công, chi phí | Sửa tài liệu khoảng 0,2 ngày (ước lượng) |
 | Rủi ro | Báo hết nhầm khi không có ai được cấp quyền trong ca thì món bị khoá bán tới khi quản trị mở |
-| Trạng thái | Proposed (chờ chủ quán duyệt) |
+| Trạng thái | Approved (Chủ quán, 2026-12-07, trong chat: "Duyệt tất cả"); đã áp: DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4; DOC-19 chưa vẽ lại; chưa Implemented |
 
 ### CR-014 — Báo cuối ngày và đối soát: chỉ nhắc khi chốt ca, không mốc ngày cố định
 
@@ -462,7 +464,7 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | ID phải đổi | DOC-03: KHO-BRD-005 ("cuối ngày được nhắc đối soát" → nhắc khi chốt ca), KHO-BRD-008 ("mỗi ngày" → mỗi lần báo, tính từ lần báo trước). DOC-04: KHO-BR-017 (ghi rõ chỉ nhắc, không chặn, kỳ tính từ lần báo trước), KHO-BR-012 (nhắc đối soát khi có mặt hàng tới lịch đếm). DOC-05: KHO-UC-009 (kích hoạt, bỏ ý chặn chốt ca), KHO-UC-004 (kích hoạt), TT-UC-002 (thêm bước nhắc trước khi xác nhận chốt). DOC-19: TT-SCR-002 (thêm dòng nhắc), KHO-SCR-005 (danh sách "chưa báo kể từ lần trước"). DOC-06 0.2 đã viết theo: KHO-FR-026, KHO-FR-032, KHO-FR-039 |
 | Công, chi phí | Sửa tài liệu khoảng 0,3 ngày (ước lượng) |
 | Rủi ro | Không chặn thì có thể nhiều ngày không báo; chênh dồn vào một lần báo |
-| Trạng thái | Proposed (chờ chủ quán duyệt) |
+| Trạng thái | Approved (Chủ quán, 2026-12-07, trong chat: "Duyệt tất cả"); đã áp: DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4; DOC-19 chưa vẽ lại; chưa Implemented |
 
 ### CR-015 — Làm lại ly: lý do luôn bắt buộc
 
@@ -472,7 +474,7 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | Lý do | Chủ quán trả lời DOC-06 mục 7 câu 3 (chat 2026-12-05): "có, chọn từ lý do sẵn". Giải mâu thuẫn DOC-05 câu 26 với CA-BR-005 |
 | ID phải đổi | DOC-04: CA-BR-005 (danh sách loại luôn bắt buộc thêm "làm lại"), DON-BR-007 (soát). DOC-05: CA-UC-005 (EF-1 thêm loại), DON-UC-002 (AF-2 ghi lý do bắt buộc). DOC-19: CA-SCR-005 (ô bắt buộc của loại "làm lại" khoá bật). DOC-06 0.2 đã viết theo: CA-FR-028 |
 | Công, chi phí | Sửa tài liệu khoảng 0,1 ngày (ước lượng) |
-| Trạng thái | Proposed (chờ chủ quán duyệt) |
+| Trạng thái | Approved (Chủ quán, 2026-12-07, trong chat: "Duyệt tất cả"); đã áp: DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4; DOC-19 chưa vẽ lại; chưa Implemented |
 
 ### CR-016 — Ghi công thức tạm cho dòng món thiếu công thức
 
@@ -483,7 +485,7 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | ID phải đổi | DOC-04: MENU-BR-002 (thêm ngoại lệ công thức tạm cho dòng món), KHO-BR-008 (thêm loại dòng vào danh sách riêng). DOC-05: DON-UC-002 (EF-3: thay chỗ đang để ngỏ bằng cách xử lý này). DOC-19: DON-SCR-003 (hộp ghi công thức tạm). DOC-06 0.2 đã viết theo: DON-FR-039 |
 | Công, chi phí | Sửa tài liệu khoảng 0,2 ngày (ước lượng) |
 | Rủi ro | Công thức tạm làm trừ kho lệch thật; quản trị cần xem danh sách riêng |
-| Trạng thái | Proposed (chờ chủ quán duyệt) |
+| Trạng thái | Approved (Chủ quán, 2026-12-07, trong chat: "Duyệt tất cả"); đã áp: DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4; DOC-19 chưa vẽ lại; chưa Implemented |
 
 ### CR-017 — Thêm báo cáo ngày gộp các báo cáo ca
 
@@ -494,7 +496,8 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | ID phải đổi | DOC-03: mục 3.1 (trỏ BRD mới), KHO-BRD-005 (soát chữ "để có báo cáo ngày"), mục 7 (đăng ký BR mới). DOC-04: TT-BR-004 (soát). DOC-05: TT-UC-002 (soát; báo cáo ngày làm UC mới). DOC-19: TT-SCR-002 hoặc màn mới. DOC-06 0.2 đã viết theo: TT-FR-025 (nguồn tạm là CR này) |
 | Thêm mới (ID cấp khi áp) | DOC-03: 1 BRD module TT, ưu tiên đề xuất Must, đợt 1. DOC-04: 1 BR (ca tính vào ngày mở ca: đề xuất, DOC-06 câu 16). DOC-05: 1 UC "Xem báo cáo ngày" (rút gọn). DOC-19: 1 màn hoặc 1 thẻ trên TT-SCR-002 |
 | Công, chi phí | Sửa tài liệu khoảng 0,3 ngày (ước lượng) |
-| Trạng thái | Proposed (chờ chủ quán duyệt) |
+| ID đã cấp khi áp | DOC-03: TT-BRD-005 (Must, đợt 1). DOC-04: TT-BR-006 (ca tính vào ngày mở ca). DOC-05: TT-UC-004 "Xem báo cáo ngày" (viết đầy đủ vì Must, không rút gọn). DOC-19: chưa vẽ |
+| Trạng thái | Approved (Chủ quán, 2026-12-07, trong chat: "Duyệt tất cả"); đã áp: DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4; DOC-19 chưa vẽ lại; chưa Implemented |
 
 ### CR-018 — Quản trị khai tối đa 3 tài khoản nhận chuyển khoản
 
@@ -504,7 +507,8 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | Lý do | Chủ quán trả lời DOC-06 mục 7 câu 6 (chat 2026-12-05): "quản trị khai tối đa 3". Trước đây chưa tài liệu nào ghi chỗ khai tài khoản nhận |
 | ID phải đổi | DOC-03: TT-BRD-002 (soát). DOC-04: TT-BR-002 (thêm tài khoản nhận, tối đa 3), CA-BR-007 (thêm vào việc chỉ quản trị làm). DOC-05: DON-UC-001 (AF-1 chọn tài khoản nhận), thêm bước hoặc UC khai tài khoản. DOC-19: CA-SCR-002 (phần khai tài khoản nhận), DON-SCR-002 (chọn tài khoản). DOC-06 0.2 đã viết theo: TT-FR-021 |
 | Công, chi phí | Sửa tài liệu khoảng 0,2 ngày (ước lượng) |
-| Trạng thái | Proposed (chờ chủ quán duyệt) |
+| ID đã cấp khi áp | DOC-05: TT-UC-005 "Khai báo tài khoản nhận chuyển khoản" (Must, đầy đủ). DOC-04: không thêm BR, sửa TT-BR-002, CA-BR-007 (e). DOC-19: chưa vẽ |
+| Trạng thái | Approved (Chủ quán, 2026-12-07, trong chat: "Duyệt tất cả"); đã áp: DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4; DOC-19 chưa vẽ lại; chưa Implemented |
 
 ### CR-019 — In hoá đơn và phiếu pha theo mẫu; quản trị sửa nội dung mẫu
 
@@ -516,7 +520,8 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | Thêm mới (ID cấp khi áp) | DOC-03: 1 BRD module DON (in phiếu theo mẫu), ưu tiên đề xuất Must, đợt 1. DOC-04: 1 BR mẫu phiếu (nội dung mặc định, ai sửa, áp cho phiếu sau giờ lưu). DOC-05: 1 UC "Sửa mẫu phiếu". DOC-19: 1 màn "Mẫu phiếu" có xem trước |
 | Công, chi phí | Sửa tài liệu khoảng 0,5 ngày (ước lượng); tiền máy in chưa báo giá (thêm vào C-001) |
 | Rủi ro | Vốn quán đang vượt trần (C-001); máy in phải hợp với máy quầy chưa chọn (C-007) |
-| Trạng thái | Proposed (chờ chủ quán duyệt) |
+| ID đã cấp khi áp | DOC-03: DON-BRD-006 (Must, đợt 1). DOC-04: DON-BR-009 (mẫu phiếu, khổ 80 mm, chỉ in khi bấm, in lại); CA-BR-007 (f) sửa mẫu là việc chỉ quản trị. DOC-05: DON-UC-006 "Sửa mẫu phiếu in" (Must, đầy đủ); DON-UC-001 AF-9, DON-UC-002 AF-6. DOC-19: chưa vẽ |
+| Trạng thái | Approved (Chủ quán, 2026-12-07, trong chat: "Duyệt tất cả"); đã áp: DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4; DOC-19 chưa vẽ lại; chưa Implemented |
 
 ### CR-020 — Bỏ nhắc bàn có khách quá lâu
 
@@ -526,7 +531,7 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | Lý do | Chủ quán trả lời DOC-06 mục 7 câu 9 (chat 2026-12-05): "không nhắc" |
 | ID phải đổi | DOC-05: DON-UC-003 (bỏ câu cuối của tóm tắt). DOC-03: DON-BRD-003 không đổi. DOC-06 0.2: FR nhắc bàn đã đánh dấu huỷ |
 | Công, chi phí | Sửa tài liệu khoảng 0,05 ngày (ước lượng) |
-| Trạng thái | Proposed (chờ chủ quán duyệt) |
+| Trạng thái | Approved (Chủ quán, 2026-12-07, trong chat: "Duyệt tất cả"); đã áp: DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4; DOC-19 chưa vẽ lại; chưa Implemented |
 
 ### CR-021 — Gợi ý mua: món sắp hết nguyên liệu, số cần mua theo số ly dự kiến
 
@@ -536,7 +541,7 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | Lý do | Chủ quán trả lời DOC-06 mục 7 câu 10 (chat 2026-12-05): "có thể gợi ý những món sắp hết nguyên liệu, hoặc tổng hợp vd mỗi món cần bn nguyên liệu cho bn ly setup thì nhân số nguyên liệu lên và tính toán ra số cần mua" |
 | ID phải đổi | DOC-03: KHO-BRD-006 (thêm tiêu chí gợi ý số cần mua). DOC-04: KHO-BR-013 (thêm cách tính lượng gợi ý). DOC-05: KHO-UC-005 (thêm bước nhập số ly dự kiến). DOC-19: chưa có màn KHO-UC-005 (Should, vẽ khi tới đợt 2). DOC-06 0.2 đã viết theo: KHO-FR-045, KHO-FR-052, KHO-FR-053 |
 | Công, chi phí | Sửa tài liệu khoảng 0,2 ngày (ước lượng) |
-| Trạng thái | Proposed (chờ chủ quán duyệt) |
+| Trạng thái | Approved (Chủ quán, 2026-12-07, trong chat: "Duyệt tất cả"); đã áp: DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4; DOC-19 chưa vẽ lại; chưa Implemented |
 
 ### CR-022 — Dấu topping khi khai báo nguyên liệu
 
@@ -546,7 +551,7 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | Lý do | Chủ quán trả lời DOC-06 mục 7 câu 11 (chat 2026-12-05): "đánh dấu khi khai" |
 | ID phải đổi | DOC-04: DON-BR-008 (topping là nguyên liệu có dấu), KHO-BR-003 (thêm trường dấu topping). DOC-05: MENU-UC-002 (AF-1 thêm dấu topping), DON-UC-001 (AF-7), DON-UC-002 (AF-4) soát. DOC-19: MENU-SCR-002 (ô dấu topping). DOC-06 0.2 đã viết theo: MENU-FR-012, DON-FR-023 |
 | Công, chi phí | Sửa tài liệu khoảng 0,1 ngày (ước lượng) |
-| Trạng thái | Proposed (chờ chủ quán duyệt) |
+| Trạng thái | Approved (Chủ quán, 2026-12-07, trong chat: "Duyệt tất cả"); đã áp: DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4; DOC-19 chưa vẽ lại; chưa Implemented |
 
 ### CR-023 — Hạn điểm 3 tháng từ lần tích gần nhất; phần thưởng là món tự chọn
 
@@ -556,7 +561,7 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | Lý do | Chủ quán trả lời DOC-06 mục 7 câu 12 (chat 2026-12-05): "hạn 3 tháng theo lần gần nhất. thưởng tùy món được tự chọn". Phần "ai chọn món" còn mơ hồ, cần chủ quán xác nhận trước khi duyệt |
 | ID phải đổi | DOC-03: KH-BRD-002 (soát). DOC-04: KH-BR-003 (mốc hạn điểm, phần thưởng là món tự chọn). DOC-05: KH-UC-002 (bước đổi thưởng chọn món), KH-UC-003 (cấu hình danh sách món được đổi, hạn điểm). DOC-19: chưa có màn KH (đợt 3). DOC-06 0.2 đã viết theo: KH-FR-005, KH-FR-007, KH-FR-008 |
 | Công, chi phí | Sửa tài liệu khoảng 0,1 ngày (ước lượng) |
-| Trạng thái | Proposed (chờ chủ quán duyệt) |
+| Trạng thái | Approved (Chủ quán, 2026-12-07, trong chat: "Duyệt tất cả"); đã áp: DOC-03 1.6, DOC-04 0.7, DOC-05 0.7, DOC-06 0.4; DOC-19 chưa vẽ lại; chưa Implemented |
 
 ### CR-024 — Nhiều nhóm ngồi chung bàn; nhóm đông ghép bàn
 
@@ -570,6 +575,18 @@ Chung cho CR-013 đến CR-024: Phiên bản khi áp: DOC-03 1.5 → 1.6; DOC-04
 | Trạng thái | Proposed (chờ chủ quán duyệt) |
 
 Câu 8 (con số yêu cầu phi chức năng) và câu 13 (hiện riêng tiền nguyên liệu tự kiểm soát) chỉ đổi DOC-06, không cần CR.
+
+### CR-025 — Xem bàn nào có khách và tổng quan tình hình quán trên một màn
+
+| Trường | Nội dung |
+|---|---|
+| Đổi gì | (1) Nâng DON-BRD-003 và DON-UC-003 (theo dõi trạng thái bàn) từ Should lên Must, đợt 1; DON-FR-040, 041, 042 theo đó lên Must. (2) Thêm yêu cầu "Tổng quan quán": một màn chỉ xem, hiện cùng lúc 12 bàn (trống hay có khách, giờ vào, thời gian ngồi, tiền các đơn của bàn), đơn chờ pha, đơn chưa thu, ca đang mở và tiền mặt dự kiến, món đang hết, nguyên liệu sắp hết. (3) Màn Bán hàng tô màu bàn đang có khách và ghi số phút. Ghi đơn tại quán cho bàn trống thì bàn tự chuyển Có khách |
+| Lý do | Chủ quán nhắn trong chat 2026-12-07: chưa thấy bàn nào đang có khách, cần nắm mọi tình hình trong quán qua hệ thống |
+| ID phải đổi | DOC-03: DON-BRD-003 (Should → Must) và một BRD mới cho tổng quan (ID cấp khi áp). DOC-05: DON-UC-003 (rút gọn → đầy đủ, Must) và một UC mới "Xem tổng quan quán" (ID cấp khi áp). DOC-04: có thể thêm BR cho dữ liệu tổng quan. DOC-06: DON-FR-040, 041, 042 → Must (có chi tiết ở mục 3.3); thêm FR cho màn tổng quan. DOC-19: DON-SCR-006 (đã vẽ ở 0.8, ghi "đề xuất nâng Must"), DON-SCR-001 (bàn tô màu, nút Tổng quan) |
+| Liên quan | CR-024 (nhiều nhóm ngồi chung bàn) cùng sửa DON-UC-003; nên duyệt cùng nhau. Nguyên liệu sắp hết dùng KHO-UC-005 (Should, đợt 2); chưa có thì ô đó để trống |
+| Công, chi phí | Sửa tài liệu khoảng 0,3 ngày (ước lượng); công lập trình chưa ước lượng |
+| Rủi ro | Quên đánh dấu khách về thì trạng thái bàn sai; màn tổng quan cần dữ liệu từ nhiều module, dễ làm chậm nếu đợt 1 chưa có kho |
+| Trạng thái | Proposed (chờ chủ quán duyệt) |
 
 ## 4. Lịch sử baseline
 

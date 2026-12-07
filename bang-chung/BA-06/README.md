@@ -56,3 +56,10 @@
 - Truy vết lần cuối: `07-truy-vet.txt`, `07-thong-ke.txt`. Lỗi: 3, đều có từ trước (A3 ×2, B4). Cảnh báo mới: 6 C5 (FR in phiếu, báo cáo ngày chưa có UC/BRD, chờ CR-017, CR-019); C6 tăng lên 146.
 - Còn mơ hồ: câu 1 (mở bán lại có cần quyền không), câu 12 (ai chọn món thưởng); Duyệt để trống. Câu mới 14-17.
 - Không sửa DOC-03/04/05/19, prototype, bảng việc, ghi-chu.
+
+## Áp CR-013 … CR-023 (2026-12-07)
+- Đầu vào: chủ quán trả lời trong chat 2026-12-07 "Duyệt tất cả" (người giao việc chuyển): CR-013 … CR-023 Approved; câu 1, 12 (và 14–17) mục 7 DOC-06 duyệt.
+- Bản trước: `truoc-ap-cr013-023/`. Chi tiết thay đổi: `04-thay-doi.txt` (phần 2026-12-07); kiểm: `05-checklist.md` (phần cuối).
+- ID mới: DON-BRD-006, TT-BRD-005; DON-BR-009, TT-BR-006; DON-UC-006, TT-UC-004, TT-UC-005.
+- Truy vết lần cuối: `07-truy-vet.txt`, `07-thong-ke.txt`. Lỗi 3 (A3 ×2, B4 DON-BR-004, có từ trước). Cảnh báo: C6 ×146 (chưa có AC, dự kiến), C10 ×3 (UC mới chưa có màn), F1 ×2 (DOC-19 trỏ DOC-04/05 0.6).
+- Không sửa DOC-19, prototype, bảng việc, ghi-chu. Script chạy từ scratchpad. Chạy thong-ke.js tự sinh lại `ma-tran-truy-vet.md`, `ket-qua.json`, phần số của `dang-lam.md`.

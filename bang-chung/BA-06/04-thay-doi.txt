@@ -34,3 +34,31 @@ tai-lieu/DOC-06-srs.md 0.1 -> 0.2
   Thêm mục 3.4 (FR phụ thuộc CR chưa duyệt); mục 4.2 thêm máy in
   Mục 7: ghi Trả lời câu 1-13; Duyệt `ok` câu 2-11, 13; câu 1, 12 để trống (còn mơ hồ); thêm câu 14-17
 tai-lieu/DOC-18-change-request.md 0.2 -> 0.3: thêm CR-013..CR-023 (Proposed) ở nhật ký và mục 3
+
+=== Áp CR-013..CR-023 (2026-12-07) — chủ quán duyệt trong chat: "Duyệt tất cả" ===
+Bản trước: truoc-ap-cr013-023/ (DOC-03 1.5, DOC-04 0.6, DOC-05 0.6, DOC-06 0.3, DOC-18 0.3, thuat-ngu-viet-tat.md)
+tai-lieu/DOC-03-brd.md 1.5 -> 1.6:
+  Mới: DON-BRD-006 (in phiếu theo mẫu, Must, đợt 1, CR-019), TT-BRD-005 (báo cáo ngày, Must, CR-017); Duyệt ok
+  Sửa: KHO-BRD-005, KHO-BRD-008 (CR-014), KHO-BRD-006 (CR-021); mục 3.1 trỏ BRD mới
+  Mục 7: thêm DON-BR-009, TT-BR-006; sửa tên/nguồn MENU-BR-007, CA-BR-003, CA-BR-005, CA-BR-007, MENU-BR-002, KHO-BR-003/008/012/013/017, DON-BR-008, TT-BR-002, KH-BR-003
+  C-001 (thêm máy in phiếu, giá chưa báo), C-007 (máy in khổ 80 mm) theo CR-019
+tai-lieu/DOC-04-business-rules.md 0.6 -> 0.7 (Dựa trên DOC-03 1.6):
+  Mới: DON-BR-009 (mẫu phiếu, 80 mm, in khi bấm, in lại), TT-BR-006 (ca tính vào ngày mở ca)
+  Sửa: MENU-BR-007, CA-BR-003 việc 4 = "mở bán lại" (CR-013), KHO-BR-017/012/008 (CR-014/016), CA-BR-005 (+làm lại), MENU-BR-002 (công thức tạm),
+       CA-BR-007 (+e khai tài khoản nhận, +f sửa mẫu phiếu), TT-BR-002 (tối đa 3 tài khoản), DON-BR-008, KHO-BR-003 (topping), KHO-BR-013, KH-BR-003, CA-BR-006 (ví dụ)
+tai-lieu/DOC-05-use-cases.md 0.6 -> 0.7 (Dựa trên DOC-03 1.6, DOC-04 0.7):
+  Mới (Must, đầy đủ, ok): DON-UC-006 Sửa mẫu phiếu in, TT-UC-004 Xem báo cáo ngày, TT-UC-005 Khai báo tài khoản nhận chuyển khoản
+  Sửa: MENU-UC-005 (báo hết ai cũng làm, mở bán lại cần quyền), MENU-UC-002 AF-1, DON-UC-001 (AF-1, AF-7, +AF-9 in hoá đơn),
+       DON-UC-002 (AF-2, AF-4, +AF-6 in phiếu pha, EF-3 công thức tạm), DON-UC-003 (bỏ nhắc bàn, CR-020), TT-UC-002 (+AF-4 nhắc),
+       CA-UC-005 EF-1, KHO-UC-004, KHO-UC-005, KHO-UC-009, KH-UC-002, KH-UC-003
+tai-lieu/DOC-06-srs.md 0.3 -> 0.4:
+  Bỏ "chờ" trước CR-013..023 (20 chỗ); đổi nguồn DON-FR-051..055 (DON-UC-001#AF-9, DON-UC-002#AF-6, DON-UC-006), TT-FR-021 (TT-UC-005), TT-FR-025 (TT-UC-004, TT-BR-006)
+  CA-FR-033 +TT-UC-004#EF-1; CA-FR-034 6 việc (+TT-UC-005#EF-1, DON-UC-006#EF-1); NFR-S02 6 việc; mục 2.2 6 việc
+  Bỏ "đề xuất" đã duyệt: DON-FR-053, DON-FR-055, KHO-FR-053, KH-FR-007, NFR-S03, điều kiện trước báo cáo ngày
+  Bảng phủ: thêm DON-UC-001 AF-9, DON-UC-002 AF-6, DON-UC-006 (6 dòng), TT-UC-002 AF-4, TT-UC-004 (5), TT-UC-005 (6); sửa MENU-UC-005 EF-1
+  Mục 3.3: nhóm DON-UC-006, TT-UC-004, TT-UC-005 (chuyển TT-FR-021 ra khỏi nhóm TT-UC-002); sửa điều kiện trước MENU-UC-005 (đúng CR-013)
+  Mục 3.4: chỉ còn CR-024 (DON-FR-056..059). Bảng số FR: DON 58, cộng 204 (trước thiếu 4 FR CR-024)
+  Mục 1: 35 UC, 20 UC Must; Dựa trên DOC-03 1.6, DOC-04 0.7, DOC-05 0.7. Mục 4.2: khổ 80 mm
+  Mục 7: câu 1, 12 Duyệt ok (chủ quán 2026-12-07). Duyệt khác giữ nguyên (MENU-FR-018, CA-FR-031 vẫn "hỏi lại")
+tai-lieu/DOC-18-change-request.md 0.3 -> 0.4: CR-013..023 Approved, Chủ quán, 2026-12-07, Duyệt ok; thêm dòng "ID đã cấp khi áp" ở CR-017/018/019; CR-024 vẫn Proposed
+quy-tac/thuat-ngu-viet-tat.md: "Mức cho phép" bỏ PIN (ghi lý do theo KHO-BR-002); dòng PIN ghi dự án không dùng (CR-011)

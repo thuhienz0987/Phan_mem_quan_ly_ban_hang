@@ -29,3 +29,7 @@
 - 2026-12-05: BA-06 viết xong DOC-06 0.1 (193 FR, 16 NFR), chờ duyệt; 13 câu hỏi, câu 1–5 do tài liệu trước mâu thuẫn / thiếu.
 - 2026-12-05: Chủ quán trả lời 13 câu DOC-06; DOC-06 0.2; CR-013..023 Proposed (chưa sửa DOC-03/04/05/19). Câu 1, 12, 14-17 còn mở.
 - 2026-12-05: CR-013 sửa (mở bán lại cần cấp quyền), thêm CR-024 (nhiều nhóm một bàn, ghép bàn); DOC-06 0.3 (FR 056-059), câu 18 mở. Chờ duyệt.
+- 2026-12-07: CR-013..023 đã áp DOC-03 1.6, DOC-04/05 0.7, DOC-06 0.4; DOC-19 0.8 (Draft, chờ chốt lại). Câu 1 (mở bán lại) mâu thuẫn lời nhắn, chờ chủ quán.
+- 2026-12-07: Chủ quán chốt câu 1: mở bán lại chỉ người có quyền (đúng CR-013); MENU-FR-018, CA-FR-031 ok.
+- 2026-12-07: Giao diện bản phác 0.8 thêm icon, nút gọn (v08.py), chưa đổi chức năng.
+- 2026-12-07: Chủ quán muốn thấy bàn nào có khách và tổng quan quán; vẽ DON-SCR-006 (DOC-19 0.8); lập CR-025 Proposed.

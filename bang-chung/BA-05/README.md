@@ -46,3 +46,16 @@ Phiên chính (Sonnet) tự làm, không giao subagent Opus.
 
 ## Chốt (2026-12-04)
 - "Chốt DOC-19": ghi mục 8, ý chính 1–4 và câu 1 ok. Bản chốt: DOC-19-0.7-da-chot.md, prototype-0.7-da-chot.html (chot.py).
+
+## Bản 0.8, CR-013..023 (2026-12-07)
+- v07.py, sua-0.8.py; bản trước: truoc-0.8/. 23 màn (thêm DON-SCR-005 mẫu phiếu, TT-SCR-003 báo cáo ngày, TT-SCR-004 tài khoản nhận). Mục 7–8 và dấu ok ý chính giữ nguyên.
+- Thử: mẫu phiếu xem trước đổi theo chữ; tài khoản nhận nhận đủ 3, từ chối thứ 4, trùng, trống; báo cáo ngày 3 trạng thái; chọn chuyển khoản mới hiện tài khoản nhận; lý do làm lại bị khoá; 23 màn không tràn ở 320 px; không lỗi console. Chưa thử máy thật, in thật.
+- Cần chốt lại 0.8 (cổng mục 8 đang ghi bản 0.7).
+
+## Giao diện gọn hơn, có icon (2026-12-07)
+- v08.py: icon nét mảnh cho menu và nút, nút bo góc, nút xoá màu đỏ, thẻ và hộp nổi có bóng; bản trước: prototype-0.8a.html. Không đổi chức năng, không đổi danh sách màn.
+- Thử: 1024 px và 390 px nhìn bằng mắt, 23 màn không tràn ngang ở 390 px, không lỗi console. Chưa thử 320 px lại, máy thật.
+
+## Màn Tổng quan quán (2026-12-07)
+- v09.py, them-cr025.py. DON-SCR-006: 12 bàn trống / có khách, số phút, tiền; số liệu nhanh; cần chú ý; bấm bàn để ghi thêm đơn hoặc đánh dấu trống. Màn Bán hàng tô màu bàn có khách. Ưu tiên đang Should, đề xuất Must (CR-025).
+- Thử: đánh dấu trống giảm số bàn; thu tiền ở bàn trống thì bàn thành có khách; 24 màn không tràn ở 390 px; không lỗi console. Dữ liệu bàn là dữ liệu giả.

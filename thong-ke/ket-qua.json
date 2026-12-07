@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-05T09:11:26.271Z",
+  "cap_nhat": "2026-12-07T01:49:39.518Z",
   "nhanh": {
     "chung": {
       "tong": 0,
@@ -131,7 +131,7 @@
         "BA-03",
         "BA-05"
       ],
-      "ghi_chu": "Opus; tai-lieu/DOC-06-srs.md 0.1; bằng chứng: bang-chung/BA-06/; DOC-06 0.2 chờ duyệt; CR-013..023 Proposed; câu 1, 12, 14-17 còn mở",
+      "ghi_chu": "Opus; tai-lieu/DOC-06-srs.md 0.1; bằng chứng: bang-chung/BA-06/; DOC-06 0.3 chờ duyệt; CR-013..024 Proposed; câu 18 mới",
       "nhanh": "BA",
       "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:11",
       "cho_viec": [],
@@ -276,12 +276,12 @@
       "canh_bao": null
     },
     "so_dong_nhat_ky": {
-      "gia_tri": 28,
+      "gia_tri": 33,
       "mo_ta": "Số việc đã ghi vào nhật ký",
       "nguon": "ghi-chu/chung/nhat-ky.md",
       "so_file": 1,
       "chi_tiet": {
-        "ghi-chu/chung/nhat-ky.md": 28
+        "ghi-chu/chung/nhat-ky.md": 33
       },
       "canh_bao": null
     },
@@ -356,58 +356,58 @@
       {
         "file": "tai-lieu/DOC-03-brd.md",
         "doc": 3,
-        "phien_ban": "1.5",
+        "phien_ban": "1.6",
         "nhap": false,
         "trang_thai": "Draft"
       },
       {
         "file": "tai-lieu/DOC-04-business-rules.md",
         "doc": 4,
-        "phien_ban": "0.6",
+        "phien_ban": "0.7",
         "nhap": true,
         "trang_thai": "Draft"
       },
       {
         "file": "tai-lieu/DOC-05-use-cases.md",
         "doc": 5,
-        "phien_ban": "0.6",
+        "phien_ban": "0.7",
         "nhap": true,
         "trang_thai": "Draft"
       },
       {
         "file": "tai-lieu/DOC-06-srs.md",
         "doc": 6,
-        "phien_ban": "0.3",
+        "phien_ban": "0.4",
         "nhap": true,
         "trang_thai": "Draft"
       },
       {
         "file": "tai-lieu/DOC-18-change-request.md",
         "doc": 18,
-        "phien_ban": "0.3",
+        "phien_ban": "0.4",
         "nhap": true,
         "trang_thai": "Draft"
       },
       {
         "file": "tai-lieu/DOC-19-prototype.md",
         "doc": 19,
-        "phien_ban": "0.7",
+        "phien_ban": "0.8",
         "nhap": true,
-        "trang_thai": "Approved"
+        "trang_thai": "Draft"
       }
     ],
     "so_id_theo_loai": {
       "A": 2,
       "C": 8,
       "BO": 4,
-      "BRD": 31,
-      "BR": 51,
+      "BRD": 33,
+      "BR": 53,
       "ACT": 4,
-      "UC": 32,
-      "SCR": 20,
+      "UC": 35,
+      "SCR": 24,
       "FR": 204,
       "NFR": 16,
-      "CR": 24,
+      "CR": 25,
       "BL": 1
     },
     "loi": [
@@ -852,22 +852,10 @@
         "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
       },
       {
-        "ma": "C5",
-        "id": "DON-FR-051",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR chưa có nguồn UC hoặc BRD (bản nháp)"
-      },
-      {
         "ma": "C6",
         "id": "DON-FR-051",
         "file": "tai-lieu/DOC-06-srs.md",
         "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C5",
-        "id": "DON-FR-052",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR chưa có nguồn UC hoặc BRD (bản nháp)"
       },
       {
         "ma": "C6",
@@ -876,34 +864,16 @@
         "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
       },
       {
-        "ma": "C5",
-        "id": "DON-FR-053",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR chưa có nguồn UC hoặc BRD (bản nháp)"
-      },
-      {
         "ma": "C6",
         "id": "DON-FR-053",
         "file": "tai-lieu/DOC-06-srs.md",
         "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
       },
       {
-        "ma": "C5",
-        "id": "DON-FR-054",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR chưa có nguồn UC hoặc BRD (bản nháp)"
-      },
-      {
         "ma": "C6",
         "id": "DON-FR-054",
         "file": "tai-lieu/DOC-06-srs.md",
         "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C5",
-        "id": "DON-FR-055",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR chưa có nguồn UC hoặc BRD (bản nháp)"
       },
       {
         "ma": "C6",
@@ -1332,34 +1302,10 @@
         "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
       },
       {
-        "ma": "C5",
-        "id": "TT-FR-025",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR chưa có nguồn UC hoặc BRD (bản nháp)"
-      },
-      {
         "ma": "C6",
         "id": "TT-FR-025",
         "file": "tai-lieu/DOC-06-srs.md",
         "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "F1",
-        "id": null,
-        "file": "tai-lieu/DOC-04-business-rules.md",
-        "thong_bao": "\"Dựa trên DOC-03 phiên bản 1.4\" nhưng phiên bản hiện tại là 1.5 (dòng 16; bản nháp)"
-      },
-      {
-        "ma": "F1",
-        "id": null,
-        "file": "tai-lieu/DOC-05-use-cases.md",
-        "thong_bao": "\"Dựa trên DOC-03 phiên bản 1.4\" nhưng phiên bản hiện tại là 1.5 (dòng 13; bản nháp)"
-      },
-      {
-        "ma": "F1",
-        "id": null,
-        "file": "tai-lieu/DOC-05-use-cases.md",
-        "thong_bao": "\"Dựa trên DOC-04 phiên bản 0.5\" nhưng phiên bản hiện tại là 0.6 (dòng 13; bản nháp)"
       }
     ],
     "chua_ho_tro": [
@@ -1377,15 +1323,15 @@
     ],
     "cr": {
       "theo_trang_thai": {
-        "Proposed": 12,
-        "Approved": 12,
+        "Proposed": 2,
+        "Approved": 23,
         "Rejected": 0,
         "Deferred": 0,
         "Implemented": 0
       },
       "theo_loai": {
         "Thêm": 14,
-        "Sửa": 9,
+        "Sửa": 10,
         "Bỏ": 1,
         "Biên tập": 0,
         "Lớn": 0
@@ -1955,7 +1901,8 @@
           "KHO-UC-008",
           "MENU-UC-001",
           "MENU-UC-002",
-          "MENU-UC-005"
+          "MENU-UC-005",
+          "TT-UC-004"
         ],
         "br": [
           "CA-BR-003",
@@ -1974,7 +1921,9 @@
         "nguon": [
           "CA-BRD-003",
           "CA-UC-003",
-          "CA-UC-006"
+          "CA-UC-006",
+          "DON-UC-006",
+          "TT-UC-005"
         ],
         "br": [
           "CA-BR-007"
@@ -2831,9 +2780,12 @@
         "loai": "FR",
         "id": "DON-FR-051",
         "uu_tien": "Must",
-        "nguon": [],
+        "nguon": [
+          "DON-BRD-006",
+          "DON-UC-001"
+        ],
         "br": [
-          "DON-BR-003"
+          "DON-BR-009"
         ],
         "scr": [
           "DON-SCR-002"
@@ -2845,8 +2797,12 @@
         "loai": "FR",
         "id": "DON-FR-052",
         "uu_tien": "Must",
-        "nguon": [],
+        "nguon": [
+          "DON-BRD-006",
+          "DON-UC-002"
+        ],
         "br": [
+          "DON-BR-009",
           "MENU-BR-006"
         ],
         "scr": [
@@ -2859,8 +2815,13 @@
         "loai": "FR",
         "id": "DON-FR-053",
         "uu_tien": "Must",
-        "nguon": [],
-        "br": [],
+        "nguon": [
+          "DON-BRD-006",
+          "DON-UC-006"
+        ],
+        "br": [
+          "DON-BR-009"
+        ],
         "scr": [],
         "ac": [],
         "tc": []
@@ -2869,9 +2830,14 @@
         "loai": "FR",
         "id": "DON-FR-054",
         "uu_tien": "Must",
-        "nguon": [],
+        "nguon": [
+          "DON-BRD-006",
+          "DON-UC-006"
+        ],
         "br": [
-          "CA-BR-001"
+          "CA-BR-001",
+          "CA-BR-007",
+          "DON-BR-009"
         ],
         "scr": [],
         "ac": [],
@@ -2881,8 +2847,13 @@
         "loai": "FR",
         "id": "DON-FR-055",
         "uu_tien": "Should",
-        "nguon": [],
-        "br": [],
+        "nguon": [
+          "DON-BRD-006",
+          "DON-UC-001"
+        ],
+        "br": [
+          "DON-BR-009"
+        ],
         "scr": [
           "DON-SCR-002"
         ],
@@ -3521,7 +3492,8 @@
         "uu_tien": "Should",
         "nguon": [
           "KHO-BRD-005",
-          "KHO-UC-004"
+          "KHO-UC-004",
+          "TT-UC-002"
         ],
         "br": [
           "KHO-BR-012"
@@ -4726,7 +4698,8 @@
         "uu_tien": "Must",
         "nguon": [
           "DON-UC-001",
-          "TT-BRD-002"
+          "TT-BRD-002",
+          "TT-UC-005"
         ],
         "br": [
           "CA-BR-007",
@@ -4787,10 +4760,14 @@
         "loai": "FR",
         "id": "TT-FR-025",
         "uu_tien": "Must",
-        "nguon": [],
+        "nguon": [
+          "TT-BRD-005",
+          "TT-UC-004"
+        ],
         "br": [
           "DON-BR-006",
-          "TT-BR-004"
+          "TT-BR-004",
+          "TT-BR-006"
         ],
         "scr": [
           "TT-SCR-002"

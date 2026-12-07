@@ -195,7 +195,7 @@ def md(h, rows):
 D = []
 w = D.append
 w('# DOC-19 — Bản phác giao diện (Prototype): Phần mềm quản lý bán hàng quán HIÊN — mọi module\n')
-w(md(['Phiên bản', 'Ngày', 'Trạng thái', 'Việc', 'Chế độ'], [['0.7', '2026-12-04', 'Draft', 'BA-05', 'mvp']]))
+w(md(['Phiên bản', 'Ngày', 'Trạng thái', 'Việc', 'Chế độ'], [['0.8', '2026-12-07', 'Draft', 'BA-05', 'mvp']]))
 w('\n> Nguyên tắc: `quy-tac/BA/DOC-19-prototype.md`. Mục có `▸ full` chỉ bắt buộc ở chế độ standard.\n')
 w('## Duyệt ý chính\n')
 w(md(['#', 'Ý chính', 'Phạm vi (mục / ID)', 'Duyệt'], [
@@ -203,10 +203,10 @@ w(md(['#', 'Ý chính', 'Phạm vi (mục / ID)', 'Duyệt'], [
     [2, 'Mọi cỡ màn hình; bố cục dày thông tin; lựa chọn là ô tô nổi; thao tác phụ là hộp nổi trên cùng màn hình; xem cách pha chia hai khung', 'Mục 3', ''],
     [3, 'Đường đi chính: mở ca → bán hàng → thu tiền → hàng chờ pha', 'Mục 4', ''],
     [4, 'Trường, nút, câu thông báo của từng màn hình', 'Mục 5', '']]))
-w('\n## 1. Phạm vi prototype\n\n- Dựa trên: DOC-05 phiên bản 0.6, DOC-04 phiên bản 0.6.\n- Use case được vẽ: mọi UC mức Must (đợt 1 và đợt 2). UC mức Should / Could chưa vẽ (câu 4).\n- Mức chi tiết: bản phác đơn giản, bấm thử được, dữ liệu giả.\n- Yêu cầu của chủ quán (chat 2026-12-04, DOC-03 C-008): giao diện co giãn theo mọi cỡ màn hình, thử từ rộng 320 px đến 1920 px. Rộng hơn 820 px: menu bên trái; từ 820 px trở xuống (gồm mốc): nút Menu; từ 600 px trở xuống (gồm mốc): bảng xếp thành thẻ.\n- Yêu cầu của chủ quán (chat 2026-12-04): hạn chế chuyển màn, dùng hộp nổi trên cùng màn hình (đóng bằng nút Đóng, phím Esc hoặc bấm ra ngoài); giao diện gọn, nhiều thông tin; lựa chọn là ô bấm có tô nổi; mỗi dòng món chọn riêng đường, đá, topping theo cấu hình của quản trị; xem cách pha hai khung trái phải (từ 600 px trở xuống thì xếp trên dưới); ảnh món tối đa 4, mỗi ảnh lưu dưới 1 MB (MENU-BR-008).\n- Đăng nhập (chat 2026-12-04, CA-BR-008): tài khoản và mật khẩu thay mã PIN; quản trị tạo tài khoản; tên tài khoản tự viết hoa, 4–20 ký tự; mật khẩu 6–50 ký tự, sai 5 lần khoá 15 phút, có nút con mắt, tự đổi được (CA-BR-009); ngưỡng tự chi quản trị cấu hình (TT-BR-005). Người duyệt khoản chi nhập tài khoản và mật khẩu (đề xuất).\n- Lý do (chat 2026-12-04, theo CA-BR-005): chọn bằng ô từ danh sách quản trị cấu hình, ô Khác thì nhập. Ô lý do và nút chỉ hiện hoặc mở khi cần (lệch tiền, trả sau, tặng, thiếu nguyên liệu).\n- Nơi lưu: [tai-lieu/prototype/index.html](prototype/index.html), mở bằng trình duyệt; một file, mỗi màn hình có địa chỉ `#ID`.\n')
+w('\n## 1. Phạm vi prototype\n\n- Dựa trên: DOC-05 phiên bản 0.7, DOC-04 phiên bản 0.7.\n- Use case được vẽ: mọi UC mức Must (đợt 1 và đợt 2). UC mức Should / Could chưa vẽ (câu 4).\n- Mức chi tiết: bản phác đơn giản, bấm thử được, dữ liệu giả.\n- Yêu cầu của chủ quán (chat 2026-12-04, DOC-03 C-008): giao diện co giãn theo mọi cỡ màn hình, thử từ rộng 320 px đến 1920 px. Rộng hơn 820 px: menu bên trái; từ 820 px trở xuống (gồm mốc): nút Menu; từ 600 px trở xuống (gồm mốc): bảng xếp thành thẻ.\n- Yêu cầu của chủ quán (chat 2026-12-04): hạn chế chuyển màn, dùng hộp nổi trên cùng màn hình (đóng bằng nút Đóng, phím Esc hoặc bấm ra ngoài); giao diện gọn, nhiều thông tin; lựa chọn là ô bấm có tô nổi; mỗi dòng món chọn riêng đường, đá, topping theo cấu hình của quản trị; xem cách pha hai khung trái phải (từ 600 px trở xuống thì xếp trên dưới); ảnh món tối đa 4, mỗi ảnh lưu dưới 1 MB (MENU-BR-008).\n- Đăng nhập (chat 2026-12-04, CA-BR-008): tài khoản và mật khẩu thay mã PIN; quản trị tạo tài khoản; tên tài khoản tự viết hoa, 4–20 ký tự; mật khẩu 6–50 ký tự, sai 5 lần khoá 15 phút, có nút con mắt, tự đổi được (CA-BR-009); ngưỡng tự chi quản trị cấu hình (TT-BR-005). Người duyệt khoản chi nhập tài khoản và mật khẩu (đề xuất).\n- Bản 0.8 (chat 2026-12-07, CR-013 … CR-023): mọi người báo hết, mở bán lại cần quyền (MENU-SCR-003); in hoá đơn và phiếu pha, mẫu phiếu quản trị sửa (DON-SCR-002, 003, 005); tài khoản nhận chuyển khoản tối đa 3 (TT-SCR-004); báo cáo ngày (TT-SCR-003); công thức tạm (DON-SCR-003); dấu topping (MENU-SCR-002); nhắc báo cuối ngày khi chốt ca, không chặn (TT-SCR-002, KHO-SCR-005); lý do làm lại luôn bắt buộc (CA-SCR-005).\n- Lý do (chat 2026-12-04, theo CA-BR-005): chọn bằng ô từ danh sách quản trị cấu hình, ô Khác thì nhập. Ô lý do và nút chỉ hiện hoặc mở khi cần (lệch tiền, trả sau, tặng, thiếu nguyên liệu).\n- Nơi lưu: [tai-lieu/prototype/index.html](prototype/index.html), mở bằng trình duyệt; một file, mỗi màn hình có địa chỉ `#ID`.\n')
 w('## 2. Danh sách màn hình\n')
 w(md(['ID', 'Tên màn hình', 'Mục đích', 'Tác nhân', 'Ưu tiên (MoSCoW)', 'File / Link bản vẽ', 'Trace', 'Duyệt'],
-     [[s['i'], s['ten'], s['md'], s['ai'], 'Must', f'[bản vẽ](prototype/index.html#{s["i"]})', s['tr'], ''] for s in S]))
+     [[s['i'], s['ten'], s['md'], s['ai'], s.get('mo', 'Must'), f'[bản vẽ](prototype/index.html#{s["i"]})', s['tr'], ''] for s in S]))
 w('\n### Bảng phủ use case\n')
 w(md(['UC', 'Bước của tác nhân (luồng chính)', 'Màn hình'], cov))
 w('\n## 3. Wireframe\n\nTất cả nằm trong một file bấm thử được; mỗi dòng dưới là một khung màn hình.\n')
@@ -225,6 +225,10 @@ old = open('tai-lieu/DOC-19-prototype.md', encoding='utf-8').read()
 w('## 6. Trạng thái màn hình ▸ full\n\n> Nợ tài liệu: chế độ mvp.\n')
 w(old[old.index('## 7. Câu hỏi mở'):].rstrip())
 doc = '\n'.join(D) + '\n'
+_a = doc.index('## Duyệt ý chính'); _b = doc.index('## 1. Phạm vi')
+_ok = set(re.findall(r'(?m)^\| ([1-4]) \|[^\n]*\| ok \|[ ]*$', old[old.index('## Duyệt ý chính'):old.index('## 1. Phạm vi')]))
+_s = re.sub(r'(?m)^(\| ([1-4]) \|[^\n]*\|) +\|$', lambda m: m[1] + ' ok |' if m[2] in _ok else m[0], doc[_a:_b])
+doc = doc[:_a] + _s + doc[_b:]
 open('tai-lieu/DOC-19-prototype.md', 'w', encoding='utf-8').write(doc)
 
 # ---------- tự kiểm

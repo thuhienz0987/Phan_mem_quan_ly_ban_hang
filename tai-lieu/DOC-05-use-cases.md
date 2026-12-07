@@ -267,7 +267,7 @@ Khi mất internet, máy quầy vẫn ghi đơn, thu tiền, pha, ghi kho; phầ
 | Tác nhân phụ                   | ACT-001 (cũng làm được)                                                |
 | Mục tiêu                       | Người bán không nhận món đã hết và biết món nào đang thiếu nguyên liệu |
 | Kích hoạt (Trigger)            | Phát hiện một món hoặc nguyên liệu đã hết, hoặc đã có lại              |
-| Điều kiện trước (Precondition) | Đã đăng nhập; mọi người báo hết và mở bán lại được, không cần cấp quyền (CR-013) |
+| Điều kiện trước (Precondition) | Đã đăng nhập. Báo hết: mọi người, không cần cấp quyền; mở bán lại: quản trị hoặc nhân viên được cấp quyền mở bán lại (CR-013) |
 | Điều kiện sau khi thành công   | Món hoặc nguyên liệu mang trạng thái mới; ghi người, giờ               |
 | Điều kiện sau khi thất bại     | Trạng thái giữ nguyên                                                  |
 | Ưu tiên · Tần suất             | Must · 0–5 lần mỗi ngày (ước lượng)                                    |
@@ -291,7 +291,7 @@ Khi mất internet, máy quầy vẫn ghi đơn, thu tiền, pha, ghi kho; phầ
 
 | ID   | Từ bước | Điều kiện      | Các bước                                                                  | Quay về  |
 | ---- | ------- | -------------- | ------------------------------------------------------------------------- | -------- |
-| AF-1 | 2       | Đã có hàng lại | Người đang đăng nhập mở bán lại; hệ thống ghi người, giờ và bỏ trạng thái "hết" | Kết thúc |
+| AF-1 | 2       | Đã có hàng lại | Người có quyền mở bán lại mở bán lại; hệ thống ghi người, giờ và bỏ trạng thái "hết" | Kết thúc |
 
 
 **Luồng ngoại lệ**
@@ -299,7 +299,7 @@ Khi mất internet, máy quầy vẫn ghi đơn, thu tiền, pha, ghi kho; phầ
 
 | ID   | Từ bước | Điều kiện lỗi                  | Hệ thống xử lý       | Kết thúc ở                 |
 | ---- | ------- | ------------------------------ | -------------------- | -------------------------- |
-| EF-1 | 1 | [HUỶ] Bỏ theo CR-013: báo hết không còn cần quyền | — | — |
+| EF-1 | AF-1 | Người đăng nhập không có quyền mở bán lại (báo hết thì không cần quyền, CR-013) | Từ chối, ghi nhật ký | Điều kiện sau khi thất bại |
 
 
 
