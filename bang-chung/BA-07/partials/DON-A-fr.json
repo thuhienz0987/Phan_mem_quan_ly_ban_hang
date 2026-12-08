@@ -1,0 +1,353 @@
+[
+  {
+    "id": "DON-FR-001",
+    "desc": "Hệ thống phải bắt chọn ít nhất một số bàn (1–12) khi đơn có hình thức tại quán, cho chọn nhiều bàn khi nhóm đông ghép bàn; bàn đang có khách thì bắt chọn nhóm (gọi thêm của một nhóm đang ngồi hoặc nhóm mới ngồi chung)",
+    "uc": "DON-UC-001#1, DON-UC-001#AF-10",
+    "br": "DON-BR-010",
+    "scr": "DON-SCR-001",
+    "phase": "1",
+    "src": "DON-UC-001, DON-BRD-001, DON-BRD-003, CR-024"
+  },
+  {
+    "id": "DON-FR-002",
+    "desc": "Hệ thống phải cho mỗi dòng món ghi món, số lượng (số nguyên từ 1), lựa chọn gia giảm, ghi chú; nhóm không chọn thì dùng lựa chọn mặc định",
+    "uc": "DON-UC-001#2",
+    "br": "MENU-BR-006",
+    "scr": "DON-SCR-001, DON-SCR-004",
+    "phase": "1",
+    "src": "DON-UC-001, MENU-BRD-005"
+  },
+  {
+    "id": "DON-FR-003",
+    "desc": "Hệ thống phải tính thành tiền mỗi dòng bằng (giá món theo hình thức tại giờ thêm + tổng giá cộng thêm của lựa chọn) × số lượng, rồi hiện số phải trả của đơn",
+    "uc": "DON-UC-001#3",
+    "br": "MENU-BR-001, MENU-BR-006, TT-BR-003",
+    "scr": "DON-SCR-001",
+    "phase": "1",
+    "src": "DON-UC-001, MENU-BRD-001"
+  },
+  {
+    "id": "DON-FR-004",
+    "desc": "Hệ thống phải tính tiền thối bằng tiền khách đưa trừ phần còn phải trả bằng tiền mặt",
+    "uc": "DON-UC-001#6",
+    "br": "TT-BR-001",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, TT-BRD-001"
+  },
+  {
+    "id": "DON-FR-005",
+    "desc": "Hệ thống phải chặn xác nhận thu khi tiền mặt khách đưa nhỏ hơn phần còn phải trả mà đơn không có phần chuyển khoản",
+    "uc": "DON-UC-001#6, DON-UC-001#EF-2",
+    "br": "TT-BR-001",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, TT-BRD-001"
+  },
+  {
+    "id": "DON-FR-006",
+    "desc": "Hệ thống phải cấp mã đơn khi đơn được ghi lần đầu, gồm ngày tạo, phần phân biệt máy và số thứ tự tăng dần trong ngày trên máy (đặt lại mỗi ngày); mã không trùng với mọi đơn khác, kể cả đơn đã huỷ",
+    "uc": "DON-UC-001#8, DON-UC-001#AF-2",
+    "br": "DON-BR-003",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, DON-BRD-001"
+  },
+  {
+    "id": "DON-FR-007",
+    "desc": "Hệ thống phải lưu đơn đã thu đủ ở trạng thái Đã thu – Chờ pha cùng các thông tin ở điều kiện sau của DON-UC-001",
+    "uc": "DON-UC-001#8",
+    "br": "DON-BR-002, CA-BR-001, CA-BR-004",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, DON-BRD-001, CA-BRD-001"
+  },
+  {
+    "id": "DON-FR-008",
+    "desc": "Hệ thống phải đưa các món của đơn Đã thu – Chờ pha vào hàng chờ pha",
+    "uc": "DON-UC-001#9",
+    "br": "DON-BR-002",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-001, DON-BRD-002"
+  },
+  {
+    "id": "DON-FR-009",
+    "desc": "Hệ thống phải hiện mã VietQR có sẵn số tiền còn phải trả và mã đơn trong nội dung khi nhân viên chọn chuyển khoản",
+    "uc": "DON-UC-001#AF-1",
+    "br": "TT-BR-002",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, TT-BRD-002"
+  },
+  {
+    "id": "DON-FR-010",
+    "desc": "Hệ thống phải giữ đơn chờ chuyển khoản ở trạng thái Chờ thanh toán, ngoài hàng chờ pha, tới khi nhân viên xác nhận tiền về; trong lúc đó cho đổi sang tiền mặt hoặc huỷ đơn",
+    "uc": "DON-UC-001#AF-1, DON-UC-001#EF-3",
+    "br": "TT-BR-002, DON-BR-002",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, TT-BRD-002"
+  },
+  {
+    "id": "DON-FR-011",
+    "desc": "Hệ thống phải ghi khoản chuyển khoản khi nhân viên xác nhận đã thấy tiền về: số tiền thực nhận, tài khoản nhận, giờ xác nhận, người xác nhận",
+    "uc": "DON-UC-001#AF-1",
+    "br": "TT-BR-002",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, TT-BRD-002"
+  },
+  {
+    "id": "DON-FR-012",
+    "desc": "Hệ thống phải ghi khoản trả lại tiền mặt bằng phần chuyển dư (thực nhận trừ còn phải trả) kèm ghi chú, tính là chi tiền mặt của ca",
+    "uc": "DON-UC-001#AF-1",
+    "br": "TT-BR-002, TT-BR-004",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, TT-BRD-002"
+  },
+  {
+    "id": "DON-FR-013",
+    "desc": "Hệ thống phải giữ đơn chưa \"đã trả\" khi tiền chuyển khoản về thiếu, hiện số còn thiếu và cho thu thêm bằng tiền mặt hoặc chuyển khoản",
+    "uc": "DON-UC-001#AF-1",
+    "br": "TT-BR-002, TT-BR-003",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, TT-BRD-002"
+  },
+  {
+    "id": "DON-FR-014",
+    "desc": "Hệ thống phải cho trả kết hợp: số tiền mặt nhận được nhỏ hơn số phải trả, phần còn lại trả chuyển khoản; đơn chỉ thành \"đã trả\" khi tổng đã nhận bằng số phải trả",
+    "uc": "DON-UC-001#AF-8",
+    "br": "TT-BR-001, TT-BR-003",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, TT-BRD-001, TT-BRD-002"
+  },
+  {
+    "id": "DON-FR-015",
+    "desc": "Hệ thống phải ghi đơn, cấp mã, thu tiền và đưa món vào hàng chờ pha khi máy quầy mất internet, đánh dấu các bản ghi đó là chờ đồng bộ",
+    "uc": "DON-UC-001#AF-2",
+    "br": "CA-BR-001, DON-BR-003",
+    "scr": "DON-SCR-001",
+    "phase": "1",
+    "src": "DON-UC-001, DON-BRD-001"
+  },
+  {
+    "id": "DON-FR-016",
+    "desc": "Hệ thống phải đồng bộ các bản ghi chờ đồng bộ khi có internet lại, không mất và không nhân đôi bản ghi nào",
+    "uc": "DON-UC-001#AF-2",
+    "br": "DON-BR-003",
+    "scr": "—",
+    "phase": "1",
+    "src": "DON-UC-001, DON-BRD-001"
+  },
+  {
+    "id": "DON-FR-017",
+    "desc": "Hệ thống phải cho nhân viên hoặc quản trị đánh dấu đơn trả sau với lý do theo danh sách loại \"trả sau\", ghi đơn ở trạng thái Chưa thu – Chờ pha và đưa món vào hàng chờ pha",
+    "uc": "DON-UC-001#AF-4",
+    "br": "DON-BR-002, CA-BR-005",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, DON-BRD-002"
+  },
+  {
+    "id": "DON-FR-018",
+    "desc": "Hệ thống phải giữ danh sách đơn chờ thu của ca và cho thu tiếp một đơn trả sau từ bước chọn cách trả",
+    "uc": "DON-UC-001#AF-4",
+    "br": "DON-BR-002",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, TT-BRD-004"
+  },
+  {
+    "id": "DON-FR-019",
+    "desc": "Hệ thống phải ghi dòng tặng trên bill với giá niêm yết (gồm giá cộng thêm), khoản giảm bằng giá niêm yết, thành tiền 0đ, loại tặng bắt buộc chọn từ danh sách loại \"tặng\"",
+    "uc": "DON-UC-001#AF-6",
+    "br": "DON-BR-006",
+    "scr": "DON-SCR-004",
+    "phase": "1",
+    "src": "DON-UC-001, KHO-BRD-004"
+  },
+  {
+    "id": "DON-FR-020",
+    "desc": "Hệ thống phải tạo bill mới chỉ có dòng tặng khi khách chưa có bill; bill có số phải trả 0đ thành \"đã trả\" ngay, không qua bước thu tiền",
+    "uc": "DON-UC-001#AF-6",
+    "br": "DON-BR-006, TT-BR-003",
+    "scr": "DON-SCR-004",
+    "phase": "1",
+    "src": "DON-UC-001, KHO-BRD-004"
+  },
+  {
+    "id": "DON-FR-021",
+    "desc": "Hệ thống phải cho thêm dòng tặng vào bill đã thu mà không đổi trạng thái đã thu và số phải trả",
+    "uc": "DON-UC-001#AF-6",
+    "br": "DON-BR-002, DON-BR-006",
+    "scr": "DON-SCR-004",
+    "phase": "1",
+    "src": "DON-UC-001, KHO-BRD-004"
+  },
+  {
+    "id": "DON-FR-022",
+    "desc": "Hệ thống phải ghi trên dòng món khi một nguyên liệu hết hoặc thiếu (lúc ghi đơn hoặc lúc pha): nguyên liệu bị bỏ, \"khách đồng ý\", lý do theo danh sách loại \"thay, bỏ nguyên liệu\"; giá dòng giữ nguyên",
+    "uc": "DON-UC-001#AF-7, DON-UC-002#AF-4",
+    "br": "DON-BR-008",
+    "scr": "DON-SCR-001, DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-001, DON-UC-002, DON-BRD-005"
+  },
+  {
+    "id": "DON-FR-023",
+    "desc": "Hệ thống phải chỉ ghi nguyên liệu thay khi nhân viên tự chọn nguyên liệu thay và lượng thay, và chỉ khi nguyên liệu thiếu có dấu topping (MENU-FR-012); không tự gợi ý nguyên liệu thay",
+    "uc": "DON-UC-001#AF-7, DON-UC-002#AF-4",
+    "br": "DON-BR-008",
+    "scr": "DON-SCR-001, DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-001, DON-UC-002, DON-BRD-005"
+  },
+  {
+    "id": "DON-FR-024",
+    "desc": "Hệ thống phải cho huỷ đơn với lý do bắt buộc, ghi đơn Đã huỷ kèm lý do, người, giờ; đơn không bị xoá và không vào hàng chờ pha",
+    "uc": "DON-UC-001#EF-4, DON-UC-001#EF-3",
+    "br": "DON-BR-003, CA-BR-005",
+    "scr": "DON-SCR-001",
+    "phase": "1",
+    "src": "DON-UC-001, DON-BRD-001"
+  },
+  {
+    "id": "DON-FR-025",
+    "desc": "Hệ thống phải ghi khoản hoàn tiền mặt từ quỹ ca bằng số đã thu của phần bị huỷ khi huỷ đơn hoặc huỷ món đã thu tiền; khoản hoàn tính là chi tiền mặt của ca",
+    "uc": "DON-UC-002#AF-3",
+    "br": "DON-BR-003, TT-BR-004",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, TT-BRD-004"
+  },
+  {
+    "id": "DON-FR-026",
+    "desc": "Hệ thống phải chặn thêm vào đơn món có pha chế chưa có công thức hợp lệ cho hình thức đã chọn",
+    "uc": "DON-UC-001#EF-5",
+    "br": "MENU-BR-002",
+    "scr": "DON-SCR-001",
+    "phase": "1",
+    "src": "DON-UC-001, MENU-BRD-002"
+  },
+  {
+    "id": "DON-FR-027",
+    "desc": "Hệ thống phải hiện hàng chờ pha theo thứ tự giờ vào hàng chờ, mỗi món kèm số bàn hoặc \"mang đi\", ghi chú, số phút đã chờ",
+    "uc": "DON-UC-002#1",
+    "br": "—",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, DON-BRD-002"
+  },
+  {
+    "id": "DON-FR-028",
+    "desc": "Hệ thống phải chỉ cho pha món thuộc đơn đã trả, đơn trả sau, dòng tặng, ly làm lại hoặc đơn QR đã xác nhận",
+    "uc": "DON-UC-002#3, DON-UC-002#EF-1, DON-UC-002#EF-2",
+    "br": "DON-BR-002, DON-BR-001",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, DON-BRD-002"
+  },
+  {
+    "id": "DON-FR-029",
+    "desc": "Hệ thống phải hiện công thức thực của dòng món đang chọn (phiên bản lúc bán, cộng lựa chọn gia giảm, thay hoặc bỏ nguyên liệu): nguyên liệu, lượng, bước làm",
+    "uc": "DON-UC-002#4",
+    "br": "KHO-BR-006, MENU-BR-006",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, MENU-BRD-002"
+  },
+  {
+    "id": "DON-FR-030",
+    "desc": "Hệ thống phải ghi món Đã xong với giờ xong và người pha khi nhân viên đánh dấu xong",
+    "uc": "DON-UC-002#6",
+    "br": "CA-BR-001",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, DON-BRD-002"
+  },
+  {
+    "id": "DON-FR-031",
+    "desc": "Hệ thống phải chuyển đơn sang Hoàn tất khi mọi món chưa huỷ của đơn đã xong; còn món chưa xong thì đơn giữ Chờ pha",
+    "uc": "DON-UC-002#7, DON-UC-002#AF-1",
+    "br": "—",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, DON-BRD-002"
+  },
+  {
+    "id": "DON-FR-032",
+    "desc": "Hệ thống phải mở lại đơn Hoàn tất khi được thêm dòng tặng, đưa dòng tặng vào hàng chờ pha",
+    "uc": "DON-UC-002#7",
+    "br": "DON-BR-006",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, KHO-BRD-004"
+  },
+  {
+    "id": "DON-FR-033",
+    "desc": "Hệ thống phải ghi bản ghi làm lại gắn đơn gốc và dòng món gốc (món, số lượng, lý do theo danh sách loại \"làm lại\", người làm, giờ, ca đang mở) mà không đổi bill và số phải trả của đơn gốc",
+    "uc": "DON-UC-002#AF-2",
+    "br": "DON-BR-007",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, KHO-BRD-004"
+  },
+  {
+    "id": "DON-FR-034",
+    "desc": "Hệ thống phải đưa ly làm lại vào hàng chờ pha, kể cả khi đơn gốc thuộc ca đã chốt",
+    "uc": "DON-UC-002#AF-2",
+    "br": "DON-BR-007, CA-BR-004",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, KHO-BRD-004"
+  },
+  {
+    "id": "DON-FR-035",
+    "desc": "Hệ thống phải cho huỷ một món chưa pha với lý do bắt buộc, ghi dòng huỷ, người, giờ",
+    "uc": "DON-UC-002#AF-3, DON-UC-002#AF-4",
+    "br": "DON-BR-003, CA-BR-005",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, DON-BRD-002"
+  },
+  {
+    "id": "DON-FR-036",
+    "desc": "Hệ thống phải ghi lỗi tạm thời gồm trường hợp (đã thu quên làm, hoặc đã làm quên ghi đơn), đơn liên quan nếu có, lý do theo danh sách, người, giờ, trạng thái Chưa đóng",
+    "uc": "DON-UC-002#AF-5",
+    "br": "DON-BR-005",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, DON-BRD-002"
+  },
+  {
+    "id": "DON-FR-037",
+    "desc": "Hệ thống phải cho đóng lỗi tạm thời kèm cách xử lý (làm bù, hoàn tiền, ghi bổ sung đơn, ghi nhầm), người, giờ",
+    "uc": "DON-UC-002#AF-5, TT-UC-002#EF-3",
+    "br": "DON-BR-005",
+    "scr": "DON-SCR-003, TT-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-002, TT-UC-002, TT-BRD-004"
+  },
+  {
+    "id": "DON-FR-038",
+    "desc": "Hệ thống phải báo cho quản trị khi hàng chờ pha có món có pha chế mà không có công thức",
+    "uc": "DON-UC-002#EF-3",
+    "br": "MENU-BR-002",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, MENU-BRD-002"
+  },
+  {
+    "id": "DON-FR-039",
+    "desc": "Hệ thống phải cho nhân viên ghi công thức tạm cho riêng dòng món thiếu công thức đã lỡ vào đơn, bằng cách chọn nguyên liệu và lượng; công thức tạm không thành công thức của món và đưa vào danh sách riêng cho quản trị (DOC-05 câu 12, DOC-06 câu 4, CR-016)",
+    "uc": "DON-UC-002#EF-3",
+    "br": "MENU-BR-002, KHO-BR-008",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, MENU-BRD-002, CR-016"
+  }
+]

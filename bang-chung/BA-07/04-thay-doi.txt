@@ -1,0 +1,14 @@
+BA-07 / DOC-07 0.1 — 2026-12-08
+
+Tạo mới: tai-lieu/DOC-07-acceptance-criteria.md
+
+Số ID:
+- AC: 623 (MENU 66, DON 188, TT 108, CA 118, KHO 143)
+- AC-NFR: 28 (phủ 16 NFR)
+- FR Must phủ: 174/174 (mỗi FR ≥ 1 đúng + ≥ 1 sai/biên/ngoại lệ)
+- Câu hỏi mở: 118 (ô Duyệt trống)
+
+Nguồn partial: bang-chung/BA-07/partials/*-ac.md (Opus theo module), ghép bằng ghep-doc07.js.
+Đánh lại số: DON-B 115–188, KHO-B 080–143 (tránh trùng phần A).
+
+Không đặt ok / Duyệt. Không sửa DOC-03/04/05/06/18/19.

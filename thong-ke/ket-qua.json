@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-07T01:49:39.518Z",
+  "cap_nhat": "2026-12-08T08:45:48.079Z",
   "nhanh": {
     "chung": {
       "tong": 0,
@@ -13,13 +13,13 @@
     },
     "BA": {
       "tong": 9,
-      "chua_lam": 1,
+      "chua_lam": 0,
       "dang_lam": 0,
       "cho": 0,
-      "xong_cho_duyet": 1,
-      "ok": 7,
+      "xong_cho_duyet": 0,
+      "ok": 9,
       "tra_lai": 0,
-      "bi_chan": 1
+      "bi_chan": 0
     },
     "DEV": {
       "tong": 4,
@@ -29,7 +29,7 @@
       "xong_cho_duyet": 0,
       "ok": 0,
       "tra_lai": 0,
-      "bi_chan": 4
+      "bi_chan": 3
     },
     "PM": {
       "tong": 0,
@@ -49,7 +49,7 @@
       "xong_cho_duyet": 0,
       "ok": 0,
       "tra_lai": 0,
-      "bi_chan": 1
+      "bi_chan": 0
     }
   },
   "canh_bao": [],
@@ -62,7 +62,7 @@
       "can_truoc": [],
       "ghi_chu": "bằng chứng: bang-chung/BA-01/",
       "nhanh": "BA",
-      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:6",
+      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:5",
       "cho_viec": [],
       "bi_chan": false
     },
@@ -76,7 +76,7 @@
       ],
       "ghi_chu": "tai-lieu/DOC-03-brd.md; bằng chứng: bang-chung/BA-02/. Người dùng yêu cầu viết cùng đợt với BA-01; ok: người dùng duyệt trong chat 2026-12-03; 4 lỗi A3 do tài liệu sau chưa viết; DOC-03 lên 1.1 theo CR-001; mục cũ vẫn ok, 36 BR mới chờ ok từng dòng",
       "nhanh": "BA",
-      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:7",
+      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:6",
       "cho_viec": [],
       "bi_chan": false
     },
@@ -90,7 +90,7 @@
       ],
       "ghi_chu": "Opus; tai-lieu/DOC-04-business-rules.md 0.4; bằng chứng: bang-chung/BA-03/; B4 còn DON-BR-004 (đã huỷ); ok: người dùng duyệt trong chat 2026-12-04",
       "nhanh": "BA",
-      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:8",
+      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:7",
       "cho_viec": [],
       "bi_chan": false
     },
@@ -104,7 +104,7 @@
       ],
       "ghi_chu": "Opus; Opus; tai-lieu/DOC-05-use-cases.md; bằng chứng: bang-chung/BA-04/",
       "nhanh": "BA",
-      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:9",
+      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:8",
       "cho_viec": [],
       "bi_chan": false
     },
@@ -116,9 +116,9 @@
       "can_truoc": [
         "BA-04"
       ],
-      "ghi_chu": "DOC-19 0.7 đã chốt, tai-lieu/prototype/; bằng chứng: bang-chung/BA-05/; ok: chủ quán chốt trong chat 2026-12-04",
+      "ghi_chu": "DOC-19 0.7 đã chốt, tai-lieu/prototype/; bằng chứng: bang-chung/BA-05/; ok: chủ quán chốt trong chat 2026-12-04; DOC-19 0.9 chủ quán duyệt trong chat 2026-12-07",
       "nhanh": "BA",
-      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:10",
+      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:9",
       "cho_viec": [],
       "bi_chan": false
     },
@@ -126,32 +126,30 @@
       "id": "BA-06",
       "viec": "DOC-06 SRS",
       "ai": "xong",
-      "duyet": "chua_duyet",
+      "duyet": "ok",
       "can_truoc": [
         "BA-03",
         "BA-05"
       ],
-      "ghi_chu": "Opus; tai-lieu/DOC-06-srs.md 0.1; bằng chứng: bang-chung/BA-06/; DOC-06 0.3 chờ duyệt; CR-013..024 Proposed; câu 18 mới",
+      "ghi_chu": "Opus; tai-lieu/DOC-06-srs.md 0.8; bằng chứng: bang-chung/BA-06/ (17-ok-doc06.md); chủ quán duyệt trong chat 2026-12-08 (\"đã duyệt\"): bảng Duyệt ý chính 11 dòng ok, câu 18 mục 7 ok; CR-013..026 đã áp. Hệ quả câu 18 (đổi bàn, thêm/bớt bàn ghép) chưa vào FR/UC/DOC-19, chờ chủ quán quyết mở CR",
       "nhanh": "BA",
-      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:11",
+      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:10",
       "cho_viec": [],
       "bi_chan": false
     },
     {
       "id": "BA-07",
       "viec": "DOC-07 tiêu chí chấp nhận",
-      "ai": "chua_lam",
-      "duyet": "chua_duyet",
+      "ai": "xong",
+      "duyet": "ok",
       "can_truoc": [
         "BA-06"
       ],
-      "ghi_chu": "Opus",
+      "ghi_chu": "Opus; tai-lieu/DOC-07-acceptance-criteria.md 0.1; 623 AC + 28 AC-NFR, phủ 174 FR Must; bằng chứng: bang-chung/BA-07/; chủ quán duyệt toàn bộ trong chat 2026-12-08 (\"đã xem xong doc 7 và duyệt toàn bộ\"): 5 ý chính, 651 AC, 118 câu hỏi mở đều ok; bằng chứng 08-ok-doc07.md; DOC-07 giữ 0.1",
       "nhanh": "BA",
-      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:12",
-      "cho_viec": [
-        "BA-06"
-      ],
-      "bi_chan": true
+      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:11",
+      "cho_viec": [],
+      "bi_chan": false
     },
     {
       "id": "BA-08",
@@ -163,7 +161,7 @@
       ],
       "ghi_chu": "CR-001..008 đã áp, DOC-03 1.3 (2026-12-04); bằng chứng: bang-chung/BA-08/; chưa Implemented; ok: người dùng duyệt trong chat 2026-12-04",
       "nhanh": "BA",
-      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:13",
+      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:12",
       "cho_viec": [],
       "bi_chan": false
     },
@@ -177,7 +175,7 @@
       ],
       "ghi_chu": "Sonnet; bang-chung/BA-09/; chờ duyệt (người dùng yêu cầu trong chat 2026-12-04)",
       "nhanh": "BA",
-      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:14",
+      "vi_tri": "ghi-chu/nhanh/BA/dang-lam.md:13",
       "cho_viec": [],
       "bi_chan": false
     },
@@ -192,10 +190,8 @@
       "ghi_chu": "Opus",
       "nhanh": "DEV",
       "vi_tri": "ghi-chu/nhanh/DEV/dang-lam.md:5",
-      "cho_viec": [
-        "BA-06"
-      ],
-      "bi_chan": true
+      "cho_viec": [],
+      "bi_chan": false
     },
     {
       "id": "DEV-02",
@@ -258,10 +254,8 @@
       "ghi_chu": "Opus",
       "nhanh": "TEST",
       "vi_tri": "ghi-chu/nhanh/TEST/dang-lam.md:5",
-      "cho_viec": [
-        "BA-07"
-      ],
-      "bi_chan": true
+      "cho_viec": [],
+      "bi_chan": false
     }
   ],
   "bien": {
@@ -356,42 +350,49 @@
       {
         "file": "tai-lieu/DOC-03-brd.md",
         "doc": 3,
-        "phien_ban": "1.6",
+        "phien_ban": "1.8",
         "nhap": false,
         "trang_thai": "Draft"
       },
       {
         "file": "tai-lieu/DOC-04-business-rules.md",
         "doc": 4,
-        "phien_ban": "0.7",
+        "phien_ban": "0.10",
         "nhap": true,
         "trang_thai": "Draft"
       },
       {
         "file": "tai-lieu/DOC-05-use-cases.md",
         "doc": 5,
-        "phien_ban": "0.7",
+        "phien_ban": "0.12",
         "nhap": true,
         "trang_thai": "Draft"
       },
       {
         "file": "tai-lieu/DOC-06-srs.md",
         "doc": 6,
-        "phien_ban": "0.4",
+        "phien_ban": "0.10",
+        "nhap": true,
+        "trang_thai": "Draft"
+      },
+      {
+        "file": "tai-lieu/DOC-07-acceptance-criteria.md",
+        "doc": 7,
+        "phien_ban": "0.3",
         "nhap": true,
         "trang_thai": "Draft"
       },
       {
         "file": "tai-lieu/DOC-18-change-request.md",
         "doc": 18,
-        "phien_ban": "0.4",
+        "phien_ban": "0.6",
         "nhap": true,
         "trang_thai": "Draft"
       },
       {
         "file": "tai-lieu/DOC-19-prototype.md",
         "doc": 19,
-        "phien_ban": "0.8",
+        "phien_ban": "0.14",
         "nhap": true,
         "trang_thai": "Draft"
       }
@@ -400,23 +401,19 @@
       "A": 2,
       "C": 8,
       "BO": 4,
-      "BRD": 33,
-      "BR": 53,
+      "BRD": 35,
+      "BR": 56,
       "ACT": 4,
-      "UC": 35,
+      "UC": 36,
       "SCR": 24,
-      "FR": 204,
+      "FR": 225,
       "NFR": 16,
-      "CR": 25,
+      "AC": 623,
+      "AC-NFR": 28,
+      "CR": 26,
       "BL": 1
     },
     "loi": [
-      {
-        "ma": "A3",
-        "id": null,
-        "file": null,
-        "thong_bao": "chế độ mvp thiếu DOC-07"
-      },
       {
         "ma": "A3",
         "id": null,
@@ -432,880 +429,10 @@
     ],
     "canh_bao": [
       {
-        "ma": "C6",
-        "id": "CA-FR-001",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-002",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-003",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-004",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-005",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-006",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-007",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-008",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-009",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-010",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-014",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-015",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-016",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-017",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-018",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-019",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-020",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-021",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-022",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-023",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-024",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-025",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-026",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-027",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-028",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-029",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-030",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-031",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-032",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-033",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "CA-FR-034",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
+        "ma": "E1",
         "id": "DON-FR-001",
         "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-002",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-003",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-004",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-005",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-006",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-007",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-008",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-009",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-010",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-011",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-012",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-013",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-014",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-015",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-016",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-017",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-018",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-019",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-020",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-021",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-022",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-023",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-024",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-025",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-026",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-027",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-028",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-029",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-030",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-031",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-032",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-033",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-034",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-035",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-036",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-037",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-038",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-039",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-051",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-052",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-053",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "DON-FR-054",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-001",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-002",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-003",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-004",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-005",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-006",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-007",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-008",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-010",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-011",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-012",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-013",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-014",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-015",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-016",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-017",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-018",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-019",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-020",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-021",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-022",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-023",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-024",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-027",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-028",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-029",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-030",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-031",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-032",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-033",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-034",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-035",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-036",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "KHO-FR-039",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-001",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-002",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-003",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-004",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-005",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-006",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-008",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-009",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-010",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-011",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-012",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-013",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-014",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-015",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-016",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-017",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "MENU-FR-018",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-001",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-002",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-003",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-004",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-005",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-006",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-008",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-009",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-010",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-011",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-012",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-013",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-014",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-015",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-016",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-017",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-018",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-019",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-020",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-021",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
-      },
-      {
-        "ma": "C6",
-        "id": "TT-FR-025",
-        "file": "tai-lieu/DOC-06-srs.md",
-        "thong_bao": "FR mức Must thiếu AC loại đúng và AC loại sai/biên/ngoại lệ (bản nháp)"
+        "thong_bao": "từ mơ hồ: một số (dòng 142; bản nháp)"
       }
     ],
     "chua_ho_tro": [
@@ -1323,15 +450,15 @@
     ],
     "cr": {
       "theo_trang_thai": {
-        "Proposed": 2,
-        "Approved": 23,
+        "Proposed": 0,
+        "Approved": 26,
         "Rejected": 0,
         "Deferred": 0,
         "Implemented": 0
       },
       "theo_loai": {
         "Thêm": 14,
-        "Sửa": 10,
+        "Sửa": 11,
         "Bỏ": 1,
         "Biên tập": 0,
         "Lớn": 0
@@ -1344,7 +471,9 @@
         "uu_tien": "Must",
         "nguon": [
           "CA-BRD-001",
-          "CA-UC-001"
+          "CA-UC-001",
+          "DON-UC-007",
+          "TT-UC-004"
         ],
         "br": [
           "CA-BR-008"
@@ -1352,7 +481,11 @@
         "scr": [
           "CA-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-001",
+          "CA-AC-002",
+          "CA-AC-003"
+        ],
         "tc": []
       },
       {
@@ -1369,7 +502,10 @@
         "scr": [
           "CA-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-004",
+          "CA-AC-005"
+        ],
         "tc": []
       },
       {
@@ -1386,7 +522,13 @@
         "scr": [
           "CA-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-006",
+          "CA-AC-007",
+          "CA-AC-008",
+          "CA-AC-009",
+          "CA-AC-010"
+        ],
         "tc": []
       },
       {
@@ -1403,7 +545,10 @@
         "scr": [
           "CA-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-011",
+          "CA-AC-012"
+        ],
         "tc": []
       },
       {
@@ -1420,7 +565,10 @@
         "scr": [
           "CA-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-013",
+          "CA-AC-014"
+        ],
         "tc": []
       },
       {
@@ -1437,7 +585,14 @@
         "scr": [
           "CA-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-015",
+          "CA-AC-016",
+          "CA-AC-017",
+          "CA-AC-018",
+          "CA-AC-019",
+          "CA-AC-020"
+        ],
         "tc": []
       },
       {
@@ -1454,7 +609,12 @@
         "scr": [
           "CA-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-021",
+          "CA-AC-022",
+          "CA-AC-023",
+          "CA-AC-024"
+        ],
         "tc": []
       },
       {
@@ -1472,7 +632,10 @@
           "CA-SCR-001",
           "DON-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-025",
+          "CA-AC-026"
+        ],
         "tc": []
       },
       {
@@ -1490,7 +653,14 @@
         "scr": [
           "CA-SCR-006"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-027",
+          "CA-AC-028",
+          "CA-AC-029",
+          "CA-AC-030",
+          "CA-AC-031",
+          "CA-AC-032"
+        ],
         "tc": []
       },
       {
@@ -1499,6 +669,7 @@
         "uu_tien": "Must",
         "nguon": [
           "DON-UC-001",
+          "DON-UC-003",
           "TT-BRD-004",
           "TT-UC-001"
         ],
@@ -1508,7 +679,13 @@
         "scr": [
           "DON-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-033",
+          "CA-AC-034",
+          "CA-AC-035",
+          "CA-AC-036",
+          "CA-AC-037"
+        ],
         "tc": []
       },
       {
@@ -1570,7 +747,13 @@
         "scr": [
           "CA-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-038",
+          "CA-AC-039",
+          "CA-AC-040",
+          "CA-AC-041",
+          "CA-AC-042"
+        ],
         "tc": []
       },
       {
@@ -1587,7 +770,13 @@
         "scr": [
           "CA-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-043",
+          "CA-AC-044",
+          "CA-AC-045",
+          "CA-AC-046",
+          "CA-AC-047"
+        ],
         "tc": []
       },
       {
@@ -1604,7 +793,10 @@
         "scr": [
           "CA-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-048",
+          "CA-AC-049"
+        ],
         "tc": []
       },
       {
@@ -1621,7 +813,11 @@
         "scr": [
           "CA-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-050",
+          "CA-AC-051",
+          "CA-AC-052"
+        ],
         "tc": []
       },
       {
@@ -1638,7 +834,11 @@
         "scr": [
           "CA-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-053",
+          "CA-AC-054",
+          "CA-AC-055"
+        ],
         "tc": []
       },
       {
@@ -1656,7 +856,11 @@
         "scr": [
           "CA-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-056",
+          "CA-AC-057",
+          "CA-AC-058"
+        ],
         "tc": []
       },
       {
@@ -1673,7 +877,10 @@
         "scr": [
           "CA-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-059",
+          "CA-AC-060"
+        ],
         "tc": []
       },
       {
@@ -1690,7 +897,12 @@
         "scr": [
           "CA-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-061",
+          "CA-AC-062",
+          "CA-AC-063",
+          "CA-AC-064"
+        ],
         "tc": []
       },
       {
@@ -1707,7 +919,11 @@
         "scr": [
           "CA-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-065",
+          "CA-AC-066",
+          "CA-AC-067"
+        ],
         "tc": []
       },
       {
@@ -1724,7 +940,11 @@
         "scr": [
           "CA-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-068",
+          "CA-AC-069",
+          "CA-AC-070"
+        ],
         "tc": []
       },
       {
@@ -1742,7 +962,11 @@
         "scr": [
           "CA-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-071",
+          "CA-AC-072",
+          "CA-AC-073"
+        ],
         "tc": []
       },
       {
@@ -1759,7 +983,10 @@
         "scr": [
           "CA-SCR-005"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-074",
+          "CA-AC-075"
+        ],
         "tc": []
       },
       {
@@ -1776,7 +1003,12 @@
         "scr": [
           "CA-SCR-005"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-076",
+          "CA-AC-077",
+          "CA-AC-078",
+          "CA-AC-079"
+        ],
         "tc": []
       },
       {
@@ -1793,7 +1025,12 @@
         "scr": [
           "CA-SCR-005"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-080",
+          "CA-AC-081",
+          "CA-AC-082",
+          "CA-AC-083"
+        ],
         "tc": []
       },
       {
@@ -1812,7 +1049,11 @@
         "scr": [
           "CA-SCR-005"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-084",
+          "CA-AC-085",
+          "CA-AC-086"
+        ],
         "tc": []
       },
       {
@@ -1829,7 +1070,10 @@
         "scr": [
           "CA-SCR-005"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-087",
+          "CA-AC-088"
+        ],
         "tc": []
       },
       {
@@ -1850,7 +1094,13 @@
           "DON-SCR-003",
           "KHO-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-089",
+          "CA-AC-090",
+          "CA-AC-091",
+          "CA-AC-092",
+          "CA-AC-093"
+        ],
         "tc": []
       },
       {
@@ -1868,7 +1118,12 @@
         "scr": [
           "CA-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-094",
+          "CA-AC-095",
+          "CA-AC-096",
+          "CA-AC-097"
+        ],
         "tc": []
       },
       {
@@ -1885,7 +1140,11 @@
         "scr": [
           "CA-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-098",
+          "CA-AC-099",
+          "CA-AC-100"
+        ],
         "tc": []
       },
       {
@@ -1901,8 +1160,7 @@
           "KHO-UC-008",
           "MENU-UC-001",
           "MENU-UC-002",
-          "MENU-UC-005",
-          "TT-UC-004"
+          "MENU-UC-005"
         ],
         "br": [
           "CA-BR-003",
@@ -1911,7 +1169,14 @@
         "scr": [
           "MENU-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-101",
+          "CA-AC-102",
+          "CA-AC-103",
+          "CA-AC-104",
+          "CA-AC-105",
+          "CA-AC-106"
+        ],
         "tc": []
       },
       {
@@ -1930,9 +1195,17 @@
         ],
         "scr": [
           "CA-SCR-002",
-          "CA-SCR-003"
+          "CA-SCR-003",
+          "DON-SCR-005",
+          "TT-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "CA-AC-107",
+          "CA-AC-108",
+          "CA-AC-109",
+          "CA-AC-110",
+          "CA-AC-111"
+        ],
         "tc": []
       },
       {
@@ -1952,17 +1225,60 @@
       },
       {
         "loai": "FR",
+        "id": "CA-FR-036",
+        "uu_tien": "Must",
+        "nguon": [
+          "CA-BRD-003",
+          "CA-UC-006",
+          "KHO-UC-001",
+          "KHO-UC-003",
+          "KHO-UC-004",
+          "MENU-UC-003"
+        ],
+        "br": [
+          "CA-BR-003",
+          "CA-BR-010"
+        ],
+        "scr": [
+          "CA-SCR-003",
+          "KHO-SCR-001",
+          "KHO-SCR-002",
+          "KHO-SCR-003",
+          "TT-SCR-002"
+        ],
+        "ac": [
+          "CA-AC-112",
+          "CA-AC-113",
+          "CA-AC-114",
+          "CA-AC-115",
+          "CA-AC-116",
+          "CA-AC-117",
+          "CA-AC-118"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
         "id": "DON-FR-001",
         "uu_tien": "Must",
         "nguon": [
           "DON-BRD-001",
+          "DON-BRD-003",
           "DON-UC-001"
         ],
-        "br": [],
+        "br": [
+          "DON-BR-010"
+        ],
         "scr": [
           "DON-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-001",
+          "DON-AC-002",
+          "DON-AC-003",
+          "DON-AC-004",
+          "DON-AC-005"
+        ],
         "tc": []
       },
       {
@@ -1980,7 +1296,12 @@
           "DON-SCR-001",
           "DON-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-006",
+          "DON-AC-007",
+          "DON-AC-008",
+          "DON-AC-009"
+        ],
         "tc": []
       },
       {
@@ -1999,7 +1320,11 @@
         "scr": [
           "DON-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-010",
+          "DON-AC-011",
+          "DON-AC-012"
+        ],
         "tc": []
       },
       {
@@ -2016,7 +1341,11 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-013",
+          "DON-AC-014",
+          "DON-AC-015"
+        ],
         "tc": []
       },
       {
@@ -2033,7 +1362,12 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-016",
+          "DON-AC-017",
+          "DON-AC-018",
+          "DON-AC-019"
+        ],
         "tc": []
       },
       {
@@ -2050,7 +1384,12 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-020",
+          "DON-AC-021",
+          "DON-AC-022",
+          "DON-AC-023"
+        ],
         "tc": []
       },
       {
@@ -2070,7 +1409,11 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-024",
+          "DON-AC-025",
+          "DON-AC-026"
+        ],
         "tc": []
       },
       {
@@ -2087,7 +1430,10 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-027",
+          "DON-AC-028"
+        ],
         "tc": []
       },
       {
@@ -2104,7 +1450,11 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-029",
+          "DON-AC-030",
+          "DON-AC-031"
+        ],
         "tc": []
       },
       {
@@ -2122,7 +1472,11 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-032",
+          "DON-AC-033",
+          "DON-AC-034"
+        ],
         "tc": []
       },
       {
@@ -2139,7 +1493,10 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-035",
+          "DON-AC-036"
+        ],
         "tc": []
       },
       {
@@ -2157,7 +1514,10 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-037",
+          "DON-AC-038"
+        ],
         "tc": []
       },
       {
@@ -2175,7 +1535,11 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-039",
+          "DON-AC-040",
+          "DON-AC-041"
+        ],
         "tc": []
       },
       {
@@ -2194,7 +1558,10 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-042",
+          "DON-AC-043"
+        ],
         "tc": []
       },
       {
@@ -2212,7 +1579,10 @@
         "scr": [
           "DON-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-044",
+          "DON-AC-045"
+        ],
         "tc": []
       },
       {
@@ -2227,7 +1597,11 @@
           "DON-BR-003"
         ],
         "scr": [],
-        "ac": [],
+        "ac": [
+          "DON-AC-046",
+          "DON-AC-047",
+          "DON-AC-048"
+        ],
         "tc": []
       },
       {
@@ -2245,7 +1619,11 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-049",
+          "DON-AC-050",
+          "DON-AC-051"
+        ],
         "tc": []
       },
       {
@@ -2262,7 +1640,11 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-052",
+          "DON-AC-053",
+          "DON-AC-054"
+        ],
         "tc": []
       },
       {
@@ -2279,7 +1661,10 @@
         "scr": [
           "DON-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-055",
+          "DON-AC-056"
+        ],
         "tc": []
       },
       {
@@ -2297,7 +1682,10 @@
         "scr": [
           "DON-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-057",
+          "DON-AC-058"
+        ],
         "tc": []
       },
       {
@@ -2315,7 +1703,10 @@
         "scr": [
           "DON-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-059",
+          "DON-AC-060"
+        ],
         "tc": []
       },
       {
@@ -2334,7 +1725,13 @@
           "DON-SCR-001",
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-061",
+          "DON-AC-062",
+          "DON-AC-063",
+          "DON-AC-064",
+          "DON-AC-065"
+        ],
         "tc": []
       },
       {
@@ -2353,7 +1750,11 @@
           "DON-SCR-001",
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-066",
+          "DON-AC-067",
+          "DON-AC-068"
+        ],
         "tc": []
       },
       {
@@ -2371,7 +1772,11 @@
         "scr": [
           "DON-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-069",
+          "DON-AC-070",
+          "DON-AC-071"
+        ],
         "tc": []
       },
       {
@@ -2389,7 +1794,13 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-072",
+          "DON-AC-073",
+          "DON-AC-074",
+          "DON-AC-075",
+          "DON-AC-076"
+        ],
         "tc": []
       },
       {
@@ -2406,7 +1817,11 @@
         "scr": [
           "DON-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-077",
+          "DON-AC-078",
+          "DON-AC-079"
+        ],
         "tc": []
       },
       {
@@ -2421,7 +1836,10 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-080",
+          "DON-AC-081"
+        ],
         "tc": []
       },
       {
@@ -2439,7 +1857,13 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-082",
+          "DON-AC-083",
+          "DON-AC-084",
+          "DON-AC-085",
+          "DON-AC-086"
+        ],
         "tc": []
       },
       {
@@ -2457,7 +1881,12 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-087",
+          "DON-AC-088",
+          "DON-AC-089",
+          "DON-AC-090"
+        ],
         "tc": []
       },
       {
@@ -2474,7 +1903,10 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-091",
+          "DON-AC-092"
+        ],
         "tc": []
       },
       {
@@ -2489,7 +1921,11 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-093",
+          "DON-AC-094",
+          "DON-AC-095"
+        ],
         "tc": []
       },
       {
@@ -2506,7 +1942,10 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-096",
+          "DON-AC-097"
+        ],
         "tc": []
       },
       {
@@ -2523,7 +1962,10 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-098",
+          "DON-AC-099"
+        ],
         "tc": []
       },
       {
@@ -2541,7 +1983,10 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-100",
+          "DON-AC-101"
+        ],
         "tc": []
       },
       {
@@ -2559,7 +2004,10 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-102",
+          "DON-AC-103"
+        ],
         "tc": []
       },
       {
@@ -2576,7 +2024,11 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-104",
+          "DON-AC-105",
+          "DON-AC-106"
+        ],
         "tc": []
       },
       {
@@ -2595,7 +2047,11 @@
           "DON-SCR-003",
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-107",
+          "DON-AC-108",
+          "DON-AC-109"
+        ],
         "tc": []
       },
       {
@@ -2612,7 +2068,10 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-110",
+          "DON-AC-111"
+        ],
         "tc": []
       },
       {
@@ -2630,46 +2089,78 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-112",
+          "DON-AC-113",
+          "DON-AC-114"
+        ],
         "tc": []
       },
       {
         "loai": "FR",
         "id": "DON-FR-040",
-        "uu_tien": "Should",
+        "uu_tien": "Must",
         "nguon": [
           "DON-BRD-003",
+          "DON-UC-001",
           "DON-UC-003"
         ],
-        "br": [],
-        "scr": [],
-        "ac": [],
+        "br": [
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-001",
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-115",
+          "DON-AC-116",
+          "DON-AC-117",
+          "DON-AC-118"
+        ],
         "tc": []
       },
       {
         "loai": "FR",
         "id": "DON-FR-041",
-        "uu_tien": "Should",
+        "uu_tien": "Must",
         "nguon": [
           "DON-BRD-003",
           "DON-UC-003"
         ],
-        "br": [],
-        "scr": [],
-        "ac": [],
+        "br": [
+          "CA-BR-001",
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-119",
+          "DON-AC-120",
+          "DON-AC-121"
+        ],
         "tc": []
       },
       {
         "loai": "FR",
         "id": "DON-FR-042",
-        "uu_tien": "Should",
+        "uu_tien": "Must",
         "nguon": [
           "DON-BRD-003",
           "DON-UC-003"
         ],
-        "br": [],
-        "scr": [],
-        "ac": [],
+        "br": [
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-122",
+          "DON-AC-123",
+          "DON-AC-124"
+        ],
         "tc": []
       },
       {
@@ -2790,7 +2281,12 @@
         "scr": [
           "DON-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-125",
+          "DON-AC-126",
+          "DON-AC-127",
+          "DON-AC-128"
+        ],
         "tc": []
       },
       {
@@ -2808,7 +2304,12 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "DON-AC-129",
+          "DON-AC-130",
+          "DON-AC-131",
+          "DON-AC-132"
+        ],
         "tc": []
       },
       {
@@ -2823,7 +2324,11 @@
           "DON-BR-009"
         ],
         "scr": [],
-        "ac": [],
+        "ac": [
+          "DON-AC-133",
+          "DON-AC-134",
+          "DON-AC-135"
+        ],
         "tc": []
       },
       {
@@ -2840,7 +2345,14 @@
           "DON-BR-009"
         ],
         "scr": [],
-        "ac": [],
+        "ac": [
+          "DON-AC-136",
+          "DON-AC-137",
+          "DON-AC-138",
+          "DON-AC-139",
+          "DON-AC-140",
+          "DON-AC-141"
+        ],
         "tc": []
       },
       {
@@ -2863,53 +2375,329 @@
       {
         "loai": "FR",
         "id": "DON-FR-056",
-        "uu_tien": "Should",
+        "uu_tien": "Must",
         "nguon": [
           "DON-BRD-003",
+          "DON-UC-001",
           "DON-UC-003"
         ],
-        "br": [],
-        "scr": [],
-        "ac": [],
+        "br": [
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-001"
+        ],
+        "ac": [
+          "DON-AC-142",
+          "DON-AC-143",
+          "DON-AC-144",
+          "DON-AC-145"
+        ],
         "tc": []
       },
       {
         "loai": "FR",
         "id": "DON-FR-057",
-        "uu_tien": "Should",
+        "uu_tien": "Must",
         "nguon": [
           "DON-BRD-003",
           "DON-UC-003"
         ],
-        "br": [],
-        "scr": [],
-        "ac": [],
+        "br": [
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-146",
+          "DON-AC-147"
+        ],
         "tc": []
       },
       {
         "loai": "FR",
         "id": "DON-FR-058",
-        "uu_tien": "Should",
+        "uu_tien": "Must",
         "nguon": [
           "DON-BRD-003",
+          "DON-UC-001",
           "DON-UC-003"
         ],
-        "br": [],
-        "scr": [],
-        "ac": [],
+        "br": [
+          "DON-BR-009",
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-001",
+          "DON-SCR-003"
+        ],
+        "ac": [
+          "DON-AC-148",
+          "DON-AC-149",
+          "DON-AC-150"
+        ],
         "tc": []
       },
       {
         "loai": "FR",
         "id": "DON-FR-059",
-        "uu_tien": "Should",
+        "uu_tien": "Must",
         "nguon": [
           "DON-BRD-003",
           "DON-UC-003"
         ],
+        "br": [
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-151",
+          "DON-AC-152",
+          "DON-AC-153",
+          "DON-AC-154"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "DON-FR-060",
+        "uu_tien": "Must",
+        "nguon": [
+          "DON-BRD-003",
+          "DON-BRD-007",
+          "DON-UC-007"
+        ],
+        "br": [
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-155",
+          "DON-AC-156",
+          "DON-AC-157"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "DON-FR-061",
+        "uu_tien": "Must",
+        "nguon": [
+          "DON-BRD-007",
+          "DON-UC-007"
+        ],
         "br": [],
-        "scr": [],
-        "ac": [],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-158",
+          "DON-AC-159",
+          "DON-AC-160"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "DON-FR-062",
+        "uu_tien": "Must",
+        "nguon": [
+          "DON-BRD-007",
+          "DON-UC-007"
+        ],
+        "br": [
+          "DON-BR-002"
+        ],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-161",
+          "DON-AC-162",
+          "DON-AC-163"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "DON-FR-063",
+        "uu_tien": "Must",
+        "nguon": [
+          "DON-BRD-007",
+          "DON-UC-007",
+          "TT-BRD-004"
+        ],
+        "br": [
+          "TT-BR-004"
+        ],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-164",
+          "DON-AC-165",
+          "DON-AC-166"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "DON-FR-064",
+        "uu_tien": "Must",
+        "nguon": [
+          "DON-BRD-007",
+          "DON-UC-007",
+          "MENU-BRD-006"
+        ],
+        "br": [
+          "MENU-BR-007"
+        ],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-167",
+          "DON-AC-168"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "DON-FR-065",
+        "uu_tien": "Must",
+        "nguon": [
+          "DON-BRD-007",
+          "DON-UC-007",
+          "KHO-BRD-006",
+          "KHO-UC-005"
+        ],
+        "br": [
+          "KHO-BR-013"
+        ],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-169",
+          "DON-AC-170",
+          "DON-AC-171"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "DON-FR-066",
+        "uu_tien": "Must",
+        "nguon": [
+          "DON-BRD-007",
+          "DON-UC-007"
+        ],
+        "br": [],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-172",
+          "DON-AC-173"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "DON-FR-067",
+        "uu_tien": "Must",
+        "nguon": [
+          "DON-BRD-007",
+          "DON-UC-007"
+        ],
+        "br": [
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-001",
+          "DON-SCR-003",
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-174",
+          "DON-AC-175",
+          "DON-AC-176",
+          "DON-AC-177"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "DON-FR-068",
+        "uu_tien": "Must",
+        "nguon": [
+          "DON-BRD-003",
+          "DON-UC-001",
+          "DON-UC-003"
+        ],
+        "br": [
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-001"
+        ],
+        "ac": [
+          "DON-AC-178",
+          "DON-AC-179",
+          "DON-AC-180"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "DON-FR-069",
+        "uu_tien": "Must",
+        "nguon": [
+          "DON-BRD-003",
+          "DON-UC-003"
+        ],
+        "br": [
+          "DON-BR-002",
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-001",
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-181",
+          "DON-AC-182",
+          "DON-AC-183",
+          "DON-AC-184"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "DON-FR-070",
+        "uu_tien": "Must",
+        "nguon": [
+          "DON-BRD-003",
+          "DON-UC-003"
+        ],
+        "br": [
+          "CA-BR-005",
+          "DON-BR-010"
+        ],
+        "scr": [
+          "DON-SCR-006"
+        ],
+        "ac": [
+          "DON-AC-185",
+          "DON-AC-186",
+          "DON-AC-187",
+          "DON-AC-188"
+        ],
         "tc": []
       },
       {
@@ -3066,7 +2854,13 @@
         "scr": [
           "KHO-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-001",
+          "KHO-AC-002",
+          "KHO-AC-003",
+          "KHO-AC-004",
+          "KHO-AC-005"
+        ],
         "tc": []
       },
       {
@@ -3083,7 +2877,12 @@
         "scr": [
           "KHO-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-006",
+          "KHO-AC-007",
+          "KHO-AC-008",
+          "KHO-AC-009"
+        ],
         "tc": []
       },
       {
@@ -3101,7 +2900,11 @@
         "scr": [
           "KHO-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-010",
+          "KHO-AC-011",
+          "KHO-AC-012"
+        ],
         "tc": []
       },
       {
@@ -3118,7 +2921,11 @@
         "scr": [
           "KHO-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-013",
+          "KHO-AC-014",
+          "KHO-AC-015"
+        ],
         "tc": []
       },
       {
@@ -3135,7 +2942,11 @@
         "scr": [
           "KHO-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-016",
+          "KHO-AC-017",
+          "KHO-AC-018"
+        ],
         "tc": []
       },
       {
@@ -3147,12 +2958,17 @@
           "KHO-UC-001"
         ],
         "br": [
+          "CA-BR-010",
           "KHO-BR-004"
         ],
         "scr": [
           "KHO-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-019",
+          "KHO-AC-020",
+          "KHO-AC-021"
+        ],
         "tc": []
       },
       {
@@ -3171,7 +2987,11 @@
         "scr": [
           "KHO-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-022",
+          "KHO-AC-023",
+          "KHO-AC-024"
+        ],
         "tc": []
       },
       {
@@ -3187,7 +3007,10 @@
         "scr": [
           "KHO-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-025",
+          "KHO-AC-026"
+        ],
         "tc": []
       },
       {
@@ -3218,8 +3041,17 @@
         "br": [
           "KHO-BR-001"
         ],
-        "scr": [],
-        "ac": [],
+        "scr": [
+          "KHO-SCR-001"
+        ],
+        "ac": [
+          "KHO-AC-027",
+          "KHO-AC-028",
+          "KHO-AC-029",
+          "KHO-AC-030",
+          "KHO-AC-031",
+          "KHO-AC-032"
+        ],
         "tc": []
       },
       {
@@ -3237,7 +3069,16 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-033",
+          "KHO-AC-034",
+          "KHO-AC-035",
+          "KHO-AC-036",
+          "KHO-AC-037",
+          "KHO-AC-038",
+          "KHO-AC-039",
+          "KHO-AC-040"
+        ],
         "tc": []
       },
       {
@@ -3256,7 +3097,12 @@
         "scr": [
           "DON-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-041",
+          "KHO-AC-042",
+          "KHO-AC-043",
+          "KHO-AC-044"
+        ],
         "tc": []
       },
       {
@@ -3272,7 +3118,12 @@
           "KHO-BR-006"
         ],
         "scr": [],
-        "ac": [],
+        "ac": [
+          "KHO-AC-045",
+          "KHO-AC-046",
+          "KHO-AC-047",
+          "KHO-AC-048"
+        ],
         "tc": []
       },
       {
@@ -3290,7 +3141,13 @@
         "scr": [
           "KHO-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-049",
+          "KHO-AC-050",
+          "KHO-AC-051",
+          "KHO-AC-052",
+          "KHO-AC-053"
+        ],
         "tc": []
       },
       {
@@ -3302,13 +3159,19 @@
           "KHO-UC-003"
         ],
         "br": [
+          "CA-BR-010",
           "KHO-BR-006",
           "MENU-BR-004"
         ],
         "scr": [
           "KHO-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-054",
+          "KHO-AC-055",
+          "KHO-AC-056",
+          "KHO-AC-057"
+        ],
         "tc": []
       },
       {
@@ -3325,7 +3188,11 @@
         "scr": [
           "KHO-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-058",
+          "KHO-AC-059",
+          "KHO-AC-060"
+        ],
         "tc": []
       },
       {
@@ -3342,7 +3209,13 @@
         "scr": [
           "KHO-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-061",
+          "KHO-AC-062",
+          "KHO-AC-063",
+          "KHO-AC-064",
+          "KHO-AC-065"
+        ],
         "tc": []
       },
       {
@@ -3359,7 +3232,12 @@
         "scr": [
           "KHO-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-066",
+          "KHO-AC-067",
+          "KHO-AC-068",
+          "KHO-AC-069"
+        ],
         "tc": []
       },
       {
@@ -3377,7 +3255,12 @@
         "scr": [
           "KHO-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-070",
+          "KHO-AC-071",
+          "KHO-AC-072",
+          "KHO-AC-073"
+        ],
         "tc": []
       },
       {
@@ -3395,7 +3278,14 @@
         "scr": [
           "KHO-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-074",
+          "KHO-AC-075",
+          "KHO-AC-076",
+          "KHO-AC-077",
+          "KHO-AC-078",
+          "KHO-AC-079"
+        ],
         "tc": []
       },
       {
@@ -3413,7 +3303,14 @@
         "scr": [
           "KHO-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-080",
+          "KHO-AC-081",
+          "KHO-AC-082",
+          "KHO-AC-083",
+          "KHO-AC-084",
+          "KHO-AC-085"
+        ],
         "tc": []
       },
       {
@@ -3430,7 +3327,12 @@
         "scr": [
           "KHO-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-086",
+          "KHO-AC-087",
+          "KHO-AC-088",
+          "KHO-AC-089"
+        ],
         "tc": []
       },
       {
@@ -3448,7 +3350,11 @@
         "scr": [
           "KHO-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-090",
+          "KHO-AC-091",
+          "KHO-AC-092"
+        ],
         "tc": []
       },
       {
@@ -3466,7 +3372,10 @@
         "scr": [
           "KHO-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-093",
+          "KHO-AC-094"
+        ],
         "tc": []
       },
       {
@@ -3518,7 +3427,11 @@
         "scr": [
           "KHO-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-095",
+          "KHO-AC-096",
+          "KHO-AC-097"
+        ],
         "tc": []
       },
       {
@@ -3535,7 +3448,12 @@
         "scr": [
           "KHO-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-098",
+          "KHO-AC-099",
+          "KHO-AC-100",
+          "KHO-AC-101"
+        ],
         "tc": []
       },
       {
@@ -3552,7 +3470,11 @@
         "scr": [
           "KHO-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-102",
+          "KHO-AC-103",
+          "KHO-AC-104"
+        ],
         "tc": []
       },
       {
@@ -3569,7 +3491,10 @@
         "scr": [
           "KHO-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-105",
+          "KHO-AC-106"
+        ],
         "tc": []
       },
       {
@@ -3586,7 +3511,11 @@
         "scr": [
           "KHO-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-107",
+          "KHO-AC-108",
+          "KHO-AC-109"
+        ],
         "tc": []
       },
       {
@@ -3603,7 +3532,10 @@
         "scr": [
           "KHO-SCR-005"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-110",
+          "KHO-AC-111"
+        ],
         "tc": []
       },
       {
@@ -3620,7 +3552,13 @@
         "scr": [
           "KHO-SCR-005"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-112",
+          "KHO-AC-113",
+          "KHO-AC-114",
+          "KHO-AC-115",
+          "KHO-AC-116"
+        ],
         "tc": []
       },
       {
@@ -3637,7 +3575,11 @@
         "scr": [
           "KHO-SCR-005"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-117",
+          "KHO-AC-118",
+          "KHO-AC-119"
+        ],
         "tc": []
       },
       {
@@ -3654,7 +3596,10 @@
         "scr": [
           "KHO-SCR-005"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-120",
+          "KHO-AC-121"
+        ],
         "tc": []
       },
       {
@@ -3672,7 +3617,10 @@
         "scr": [
           "KHO-SCR-005"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-122",
+          "KHO-AC-123"
+        ],
         "tc": []
       },
       {
@@ -3724,7 +3672,12 @@
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "KHO-AC-124",
+          "KHO-AC-125",
+          "KHO-AC-126",
+          "KHO-AC-127"
+        ],
         "tc": []
       },
       {
@@ -3891,6 +3844,7 @@
           "KHO-UC-007"
         ],
         "br": [
+          "CA-BR-010",
           "KHO-BR-008"
         ],
         "scr": [],
@@ -3946,6 +3900,97 @@
       },
       {
         "loai": "FR",
+        "id": "KHO-FR-054",
+        "uu_tien": "Must",
+        "nguon": [
+          "KHO-BRD-009",
+          "KHO-UC-004"
+        ],
+        "br": [
+          "KHO-BR-019"
+        ],
+        "scr": [
+          "KHO-SCR-003"
+        ],
+        "ac": [
+          "KHO-AC-128",
+          "KHO-AC-129",
+          "KHO-AC-130",
+          "KHO-AC-131"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "KHO-FR-055",
+        "uu_tien": "Must",
+        "nguon": [
+          "KHO-BRD-009",
+          "KHO-UC-004"
+        ],
+        "br": [
+          "KHO-BR-011",
+          "KHO-BR-019"
+        ],
+        "scr": [
+          "KHO-SCR-003"
+        ],
+        "ac": [
+          "KHO-AC-132",
+          "KHO-AC-133",
+          "KHO-AC-134"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "KHO-FR-056",
+        "uu_tien": "Must",
+        "nguon": [
+          "KHO-BRD-005",
+          "KHO-UC-004"
+        ],
+        "br": [
+          "CA-BR-010",
+          "KHO-BR-011"
+        ],
+        "scr": [
+          "KHO-SCR-003"
+        ],
+        "ac": [
+          "KHO-AC-135",
+          "KHO-AC-136",
+          "KHO-AC-137"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "KHO-FR-057",
+        "uu_tien": "Must",
+        "nguon": [
+          "KHO-BRD-001",
+          "KHO-UC-001"
+        ],
+        "br": [
+          "CA-BR-010",
+          "KHO-BR-001"
+        ],
+        "scr": [
+          "KHO-SCR-001"
+        ],
+        "ac": [
+          "KHO-AC-138",
+          "KHO-AC-139",
+          "KHO-AC-140",
+          "KHO-AC-141",
+          "KHO-AC-142",
+          "KHO-AC-143"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
         "id": "MENU-FR-001",
         "uu_tien": "Must",
         "nguon": [
@@ -3958,7 +4003,11 @@
         "scr": [
           "MENU-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-001",
+          "MENU-AC-002",
+          "MENU-AC-003"
+        ],
         "tc": []
       },
       {
@@ -3975,7 +4024,14 @@
         "scr": [
           "MENU-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-004",
+          "MENU-AC-005",
+          "MENU-AC-006",
+          "MENU-AC-007",
+          "MENU-AC-008",
+          "MENU-AC-009"
+        ],
         "tc": []
       },
       {
@@ -3992,7 +4048,12 @@
         "scr": [
           "MENU-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-010",
+          "MENU-AC-011",
+          "MENU-AC-012",
+          "MENU-AC-013"
+        ],
         "tc": []
       },
       {
@@ -4009,7 +4070,11 @@
         "scr": [
           "CA-SCR-004"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-014",
+          "MENU-AC-015",
+          "MENU-AC-016"
+        ],
         "tc": []
       },
       {
@@ -4026,7 +4091,10 @@
         "scr": [
           "DON-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-017",
+          "MENU-AC-018"
+        ],
         "tc": []
       },
       {
@@ -4044,7 +4112,11 @@
           "DON-SCR-001",
           "MENU-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-019",
+          "MENU-AC-020",
+          "MENU-AC-021"
+        ],
         "tc": []
       },
       {
@@ -4078,7 +4150,11 @@
         "scr": [
           "MENU-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-022",
+          "MENU-AC-023",
+          "MENU-AC-024"
+        ],
         "tc": []
       },
       {
@@ -4096,7 +4172,16 @@
         "scr": [
           "MENU-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-025",
+          "MENU-AC-026",
+          "MENU-AC-027",
+          "MENU-AC-028",
+          "MENU-AC-029",
+          "MENU-AC-030",
+          "MENU-AC-031",
+          "MENU-AC-032"
+        ],
         "tc": []
       },
       {
@@ -4113,7 +4198,13 @@
         "scr": [
           "MENU-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-033",
+          "MENU-AC-034",
+          "MENU-AC-035",
+          "MENU-AC-036",
+          "MENU-AC-037"
+        ],
         "tc": []
       },
       {
@@ -4130,7 +4221,12 @@
         "scr": [
           "MENU-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-038",
+          "MENU-AC-039",
+          "MENU-AC-040",
+          "MENU-AC-041"
+        ],
         "tc": []
       },
       {
@@ -4148,7 +4244,14 @@
         "scr": [
           "MENU-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-042",
+          "MENU-AC-043",
+          "MENU-AC-044",
+          "MENU-AC-045",
+          "MENU-AC-046",
+          "MENU-AC-047"
+        ],
         "tc": []
       },
       {
@@ -4165,7 +4268,11 @@
         "scr": [
           "MENU-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-048",
+          "MENU-AC-049",
+          "MENU-AC-050"
+        ],
         "tc": []
       },
       {
@@ -4182,7 +4289,14 @@
         "scr": [
           "MENU-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-051",
+          "MENU-AC-052",
+          "MENU-AC-053",
+          "MENU-AC-054",
+          "MENU-AC-055",
+          "MENU-AC-056"
+        ],
         "tc": []
       },
       {
@@ -4200,7 +4314,10 @@
           "DON-SCR-001",
           "MENU-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-057",
+          "MENU-AC-058"
+        ],
         "tc": []
       },
       {
@@ -4218,7 +4335,11 @@
         "scr": [
           "DON-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-059",
+          "MENU-AC-060",
+          "MENU-AC-061"
+        ],
         "tc": []
       },
       {
@@ -4237,7 +4358,10 @@
         "scr": [
           "DON-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-062",
+          "MENU-AC-063"
+        ],
         "tc": []
       },
       {
@@ -4254,7 +4378,11 @@
         "scr": [
           "MENU-SCR-003"
         ],
-        "ac": [],
+        "ac": [
+          "MENU-AC-064",
+          "MENU-AC-065",
+          "MENU-AC-066"
+        ],
         "tc": []
       },
       {
@@ -4266,6 +4394,7 @@
           "MENU-UC-003"
         ],
         "br": [
+          "CA-BR-010",
           "MENU-BR-004"
         ],
         "scr": [],
@@ -4281,6 +4410,7 @@
           "MENU-UC-003"
         ],
         "br": [
+          "CA-BR-010",
           "KHO-BR-016",
           "MENU-BR-004"
         ],
@@ -4297,6 +4427,7 @@
           "MENU-UC-003"
         ],
         "br": [
+          "CA-BR-010",
           "KHO-BR-018",
           "MENU-BR-004"
         ],
@@ -4366,7 +4497,11 @@
         "scr": [
           "TT-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-001",
+          "TT-AC-002",
+          "TT-AC-003"
+        ],
         "tc": []
       },
       {
@@ -4383,7 +4518,14 @@
         "scr": [
           "TT-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-004",
+          "TT-AC-005",
+          "TT-AC-006",
+          "TT-AC-007",
+          "TT-AC-008",
+          "TT-AC-009"
+        ],
         "tc": []
       },
       {
@@ -4400,7 +4542,12 @@
         "scr": [
           "TT-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-010",
+          "TT-AC-011",
+          "TT-AC-012",
+          "TT-AC-013"
+        ],
         "tc": []
       },
       {
@@ -4418,7 +4565,14 @@
         "scr": [
           "TT-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-014",
+          "TT-AC-015",
+          "TT-AC-016",
+          "TT-AC-017",
+          "TT-AC-018",
+          "TT-AC-019"
+        ],
         "tc": []
       },
       {
@@ -4435,7 +4589,11 @@
         "scr": [
           "TT-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-020",
+          "TT-AC-021",
+          "TT-AC-022"
+        ],
         "tc": []
       },
       {
@@ -4452,7 +4610,12 @@
         "scr": [
           "TT-SCR-001"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-023",
+          "TT-AC-024",
+          "TT-AC-025",
+          "TT-AC-026"
+        ],
         "tc": []
       },
       {
@@ -4485,7 +4648,14 @@
         "scr": [
           "CA-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-027",
+          "TT-AC-028",
+          "TT-AC-029",
+          "TT-AC-030",
+          "TT-AC-031",
+          "TT-AC-032"
+        ],
         "tc": []
       },
       {
@@ -4502,7 +4672,10 @@
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-033",
+          "TT-AC-034"
+        ],
         "tc": []
       },
       {
@@ -4519,7 +4692,10 @@
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-035",
+          "TT-AC-036"
+        ],
         "tc": []
       },
       {
@@ -4536,7 +4712,12 @@
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-037",
+          "TT-AC-038",
+          "TT-AC-039",
+          "TT-AC-040"
+        ],
         "tc": []
       },
       {
@@ -4553,7 +4734,11 @@
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-041",
+          "TT-AC-042",
+          "TT-AC-043"
+        ],
         "tc": []
       },
       {
@@ -4570,7 +4755,12 @@
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-044",
+          "TT-AC-045",
+          "TT-AC-046",
+          "TT-AC-047"
+        ],
         "tc": []
       },
       {
@@ -4588,7 +4778,12 @@
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-048",
+          "TT-AC-049",
+          "TT-AC-050",
+          "TT-AC-051"
+        ],
         "tc": []
       },
       {
@@ -4605,7 +4800,10 @@
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-052",
+          "TT-AC-053"
+        ],
         "tc": []
       },
       {
@@ -4617,12 +4815,17 @@
           "TT-UC-002"
         ],
         "br": [
+          "KHO-BR-019",
           "TT-BR-004"
         ],
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-054",
+          "TT-AC-055",
+          "TT-AC-056"
+        ],
         "tc": []
       },
       {
@@ -4639,7 +4842,10 @@
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-057",
+          "TT-AC-058"
+        ],
         "tc": []
       },
       {
@@ -4647,17 +4853,24 @@
         "id": "TT-FR-018",
         "uu_tien": "Must",
         "nguon": [
+          "KHO-BRD-009",
           "TT-BRD-004",
           "TT-UC-002"
         ],
         "br": [
+          "CA-BR-010",
           "DON-BR-006",
+          "KHO-BR-019",
           "TT-BR-004"
         ],
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-059",
+          "TT-AC-060",
+          "TT-AC-061"
+        ],
         "tc": []
       },
       {
@@ -4674,7 +4887,12 @@
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-062",
+          "TT-AC-063",
+          "TT-AC-064",
+          "TT-AC-065"
+        ],
         "tc": []
       },
       {
@@ -4689,7 +4907,11 @@
         "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-066",
+          "TT-AC-067",
+          "TT-AC-068"
+        ],
         "tc": []
       },
       {
@@ -4706,7 +4928,16 @@
           "TT-BR-002"
         ],
         "scr": [],
-        "ac": [],
+        "ac": [
+          "TT-AC-069",
+          "TT-AC-070",
+          "TT-AC-071",
+          "TT-AC-072",
+          "TT-AC-073",
+          "TT-AC-074",
+          "TT-AC-075",
+          "TT-AC-076"
+        ],
         "tc": []
       },
       {
@@ -4765,110 +4996,283 @@
           "TT-UC-004"
         ],
         "br": [
+          "CA-BR-010",
           "DON-BR-006",
           "TT-BR-004",
           "TT-BR-006"
         ],
         "scr": [
+          "TT-SCR-002",
+          "TT-SCR-003"
+        ],
+        "ac": [
+          "TT-AC-077",
+          "TT-AC-078",
+          "TT-AC-079",
+          "TT-AC-080",
+          "TT-AC-081",
+          "TT-AC-082"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "TT-FR-026",
+        "uu_tien": "Must",
+        "nguon": [
+          "KHO-BRD-009",
+          "TT-UC-002"
+        ],
+        "br": [
+          "CA-BR-010",
+          "KHO-BR-019"
+        ],
+        "scr": [
           "TT-SCR-002"
         ],
-        "ac": [],
+        "ac": [
+          "TT-AC-083",
+          "TT-AC-084",
+          "TT-AC-085",
+          "TT-AC-086"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "TT-FR-027",
+        "uu_tien": "Must",
+        "nguon": [
+          "KHO-BRD-009",
+          "TT-UC-002"
+        ],
+        "br": [
+          "KHO-BR-015",
+          "KHO-BR-019"
+        ],
+        "scr": [
+          "TT-SCR-002"
+        ],
+        "ac": [
+          "TT-AC-087",
+          "TT-AC-088",
+          "TT-AC-089",
+          "TT-AC-090",
+          "TT-AC-091",
+          "TT-AC-092",
+          "TT-AC-093"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "TT-FR-028",
+        "uu_tien": "Must",
+        "nguon": [
+          "KHO-BRD-009",
+          "TT-UC-002"
+        ],
+        "br": [
+          "CA-BR-005",
+          "KHO-BR-002",
+          "KHO-BR-019"
+        ],
+        "scr": [
+          "TT-SCR-002"
+        ],
+        "ac": [
+          "TT-AC-094",
+          "TT-AC-095",
+          "TT-AC-096",
+          "TT-AC-097",
+          "TT-AC-098",
+          "TT-AC-099"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "TT-FR-029",
+        "uu_tien": "Must",
+        "nguon": [
+          "KHO-BRD-009",
+          "TT-UC-002"
+        ],
+        "br": [
+          "KHO-BR-019"
+        ],
+        "scr": [
+          "TT-SCR-002"
+        ],
+        "ac": [
+          "TT-AC-100",
+          "TT-AC-101",
+          "TT-AC-102",
+          "TT-AC-103"
+        ],
+        "tc": []
+      },
+      {
+        "loai": "FR",
+        "id": "TT-FR-030",
+        "uu_tien": "Must",
+        "nguon": [
+          "KHO-BRD-009",
+          "TT-UC-002"
+        ],
+        "br": [
+          "KHO-BR-019"
+        ],
+        "scr": [
+          "TT-SCR-002"
+        ],
+        "ac": [
+          "TT-AC-104",
+          "TT-AC-105",
+          "TT-AC-106",
+          "TT-AC-107",
+          "TT-AC-108"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-A01",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-004"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-A02",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-005"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-A03",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-006",
+          "AC-NFR-007"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-A04",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-008",
+          "AC-NFR-009"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-C01",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-027",
+          "AC-NFR-028"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-M01",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-021",
+          "AC-NFR-022"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-M02",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-023",
+          "AC-NFR-024"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-P01",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-001"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-P02",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-002",
+          "AC-NFR-003"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-S01",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-010",
+          "AC-NFR-011"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-S02",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-012",
+          "AC-NFR-013"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-S03",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-014",
+          "AC-NFR-015"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-SC01",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-025",
+          "AC-NFR-026"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-U01",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-016"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-U02",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-017"
+        ],
         "tc": []
       },
       {
         "loai": "NFR",
         "id": "NFR-U03",
-        "ac_nfr": [],
+        "ac_nfr": [
+          "AC-NFR-018",
+          "AC-NFR-019",
+          "AC-NFR-020"
+        ],
         "tc": []
       }
     ],

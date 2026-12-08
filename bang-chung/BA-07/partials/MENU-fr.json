@@ -1,0 +1,155 @@
+[
+  {
+    "id": "MENU-FR-001",
+    "desc": "Hệ thống phải hiện thông tin hiện tại của món được chọn: tên, nhóm món, giá tại quán, giá mang đi, ảnh, trạng thái",
+    "uc": "MENU-UC-001#2",
+    "br": "MENU-BR-001",
+    "scr": "MENU-SCR-001",
+    "phase": "1",
+    "src": "MENU-UC-001, MENU-BRD-001"
+  },
+  {
+    "id": "MENU-FR-002",
+    "desc": "Hệ thống phải từ chối lưu món khi tên trùng một món đang bán, khi một giá đã nhập không phải số nguyên không âm, hoặc khi cả hai giá đều để trống",
+    "uc": "MENU-UC-001#4, MENU-UC-001#EF-1",
+    "br": "MENU-BR-001",
+    "scr": "MENU-SCR-001",
+    "phase": "1",
+    "src": "MENU-UC-001, MENU-BRD-001"
+  },
+  {
+    "id": "MENU-FR-003",
+    "desc": "Hệ thống phải lưu món ở trạng thái Đang bán, giá mới chỉ áp cho dòng món thêm vào đơn sau thời điểm lưu",
+    "uc": "MENU-UC-001#6",
+    "br": "MENU-BR-001",
+    "scr": "MENU-SCR-001",
+    "phase": "1",
+    "src": "MENU-UC-001, MENU-BRD-001"
+  },
+  {
+    "id": "MENU-FR-004",
+    "desc": "Hệ thống phải ghi nhật ký mỗi lần đổi giá món: món, hình thức, giá cũ, giá mới, người, giờ",
+    "uc": "MENU-UC-001#6",
+    "br": "CA-BR-001",
+    "scr": "CA-SCR-004",
+    "phase": "1",
+    "src": "MENU-UC-001, MENU-BRD-001"
+  },
+  {
+    "id": "MENU-FR-005",
+    "desc": "Hệ thống phải chỉ cho chọn khi ghi đơn hình thức bán (tại quán, mang đi) mà món có giá",
+    "uc": "MENU-UC-001#AF-2",
+    "br": "MENU-BR-001",
+    "scr": "DON-SCR-001",
+    "phase": "1",
+    "src": "MENU-UC-001, MENU-BRD-001"
+  },
+  {
+    "id": "MENU-FR-006",
+    "desc": "Hệ thống phải chuyển món sang Tạm ngừng khi người có quyền chọn tạm ngừng; món Tạm ngừng không hiện để chọn khi ghi đơn",
+    "uc": "MENU-UC-001#AF-1",
+    "br": "CA-BR-003",
+    "scr": "MENU-SCR-001",
+    "phase": "1",
+    "src": "MENU-UC-001, MENU-BRD-001"
+  },
+  {
+    "id": "MENU-FR-008",
+    "desc": "Hệ thống phải hiện công thức đang dùng của món theo từng hình thức bán: nguyên liệu, lượng, bước làm, nhóm tuỳ chọn gia giảm",
+    "uc": "MENU-UC-002#2",
+    "br": "MENU-BR-002",
+    "scr": "MENU-SCR-002",
+    "phase": "1",
+    "src": "MENU-UC-002, MENU-BRD-002"
+  },
+  {
+    "id": "MENU-FR-009",
+    "desc": "Hệ thống phải từ chối lưu công thức khi có nguyên liệu không có trong danh mục, có lượng hoặc số trái không lớn hơn 0, thiếu dòng nguyên liệu cho một hình thức bán có giá, hoặc thiếu bước làm",
+    "uc": "MENU-UC-002#4, MENU-UC-002#EF-1",
+    "br": "MENU-BR-002, KHO-BR-005",
+    "scr": "MENU-SCR-002",
+    "phase": "1",
+    "src": "MENU-UC-002, MENU-BRD-002"
+  },
+  {
+    "id": "MENU-FR-010",
+    "desc": "Hệ thống phải lưu công thức cùng tuỳ chọn gia giảm thành một phiên bản mới có hiệu lực từ giờ lưu; đơn đã bán giữ phiên bản cũ",
+    "uc": "MENU-UC-002#6",
+    "br": "MENU-BR-003",
+    "scr": "MENU-SCR-002",
+    "phase": "1",
+    "src": "MENU-UC-002, MENU-BRD-002"
+  },
+  {
+    "id": "MENU-FR-011",
+    "desc": "Hệ thống phải hiện danh sách món đang bán chưa có công thức hợp lệ sau mỗi lần lưu công thức",
+    "uc": "MENU-UC-002#7",
+    "br": "MENU-BR-002",
+    "scr": "MENU-SCR-002",
+    "phase": "1",
+    "src": "MENU-UC-002, MENU-BRD-002"
+  },
+  {
+    "id": "MENU-FR-012",
+    "desc": "Hệ thống phải cho người có quyền khai báo nguyên liệu mới với tên, đơn vị gốc (g, ml hoặc cái), nhóm nguyên liệu và dấu topping (có hoặc không; DOC-06 câu 11, CR-022); không cho đổi đơn vị gốc của nguyên liệu đã có dòng kho",
+    "uc": "MENU-UC-002#AF-1",
+    "br": "KHO-BR-003, DON-BR-008",
+    "scr": "MENU-SCR-002",
+    "phase": "1",
+    "src": "MENU-UC-002, MENU-BRD-002, CR-022"
+  },
+  {
+    "id": "MENU-FR-013",
+    "desc": "Hệ thống phải cho đánh dấu món \"không cần công thức\" gắn với một mặt hàng kho (1 cái mỗi món) và không tính món đó là thiếu công thức",
+    "uc": "MENU-UC-002#AF-2",
+    "br": "MENU-BR-002",
+    "scr": "MENU-SCR-002",
+    "phase": "1",
+    "src": "MENU-UC-002, MENU-BRD-002"
+  },
+  {
+    "id": "MENU-FR-014",
+    "desc": "Hệ thống phải cho khai báo nhóm tuỳ chọn gia giảm theo món (kiểu chọn một hoặc chọn nhiều, có lựa chọn mặc định); mỗi lựa chọn có tên, thay đổi lượng nguyên liệu (cộng hoặc trừ, đơn vị gốc, 1 chữ số thập phân) và giá cộng thêm là số nguyên từ 0đ",
+    "uc": "MENU-UC-002#AF-3",
+    "br": "MENU-BR-006",
+    "scr": "MENU-SCR-002",
+    "phase": "1",
+    "src": "MENU-UC-002, MENU-BRD-005"
+  },
+  {
+    "id": "MENU-FR-015",
+    "desc": "Hệ thống phải ghi trạng thái \"hết\" cho món hoặc nguyên liệu khi bất kỳ người đang đăng nhập báo hết, không kiểm quyền, kèm người, giờ (DOC-06 câu 1, CR-013)",
+    "uc": "MENU-UC-005#3",
+    "br": "MENU-BR-007",
+    "scr": "MENU-SCR-003",
+    "phase": "1",
+    "src": "MENU-UC-005, MENU-BRD-006, CR-013"
+  },
+  {
+    "id": "MENU-FR-016",
+    "desc": "Hệ thống phải chặn thêm món đang báo hết vào đơn mới; món đã có trong đơn trước lúc báo hết giữ nguyên",
+    "uc": "MENU-UC-005#4, DON-UC-001#EF-6",
+    "br": "MENU-BR-007",
+    "scr": "DON-SCR-001",
+    "phase": "1",
+    "src": "MENU-UC-005, DON-UC-001, MENU-BRD-006"
+  },
+  {
+    "id": "MENU-FR-017",
+    "desc": "Hệ thống phải hiện cảnh báo thiếu nguyên liệu khi chọn món có nguyên liệu đang báo hết, vẫn cho thêm món vào đơn",
+    "uc": "MENU-UC-005#4, DON-UC-001#AF-7",
+    "br": "MENU-BR-007, DON-BR-008",
+    "scr": "DON-SCR-001",
+    "phase": "1",
+    "src": "MENU-UC-005, DON-UC-001, DON-BRD-005"
+  },
+  {
+    "id": "MENU-FR-018",
+    "desc": "Hệ thống phải chỉ cho quản trị hoặc nhân viên được cấp quyền mở bán lại bỏ trạng thái \"hết\" của món hoặc nguyên liệu, ghi người, giờ (CR-013)",
+    "uc": "MENU-UC-005#AF-1",
+    "br": "MENU-BR-007",
+    "scr": "MENU-SCR-003",
+    "phase": "1",
+    "src": "MENU-UC-005, MENU-BRD-006, CR-013"
+  }
+]

@@ -1,0 +1,1220 @@
+[
+  {
+    "id": "MENU-FR-001",
+    "desc": "Hệ thống phải hiện thông tin hiện tại của món được chọn: tên, nhóm món, giá tại quán, giá mang đi, ả",
+    "uc": "MENU-UC-001#2",
+    "br": "MENU-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-002",
+    "desc": "Hệ thống phải từ chối lưu món khi tên trùng một món đang bán, khi một giá đã nhập không phải số nguy",
+    "uc": "MENU-UC-001#4, MENU-UC-001#EF-1",
+    "br": "MENU-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-003",
+    "desc": "Hệ thống phải lưu món ở trạng thái Đang bán, giá mới chỉ áp cho dòng món thêm vào đơn sau thời điểm ",
+    "uc": "MENU-UC-001#6",
+    "br": "MENU-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-004",
+    "desc": "Hệ thống phải ghi nhật ký mỗi lần đổi giá món: món, hình thức, giá cũ, giá mới, người, giờ",
+    "uc": "MENU-UC-001#6",
+    "br": "CA-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-005",
+    "desc": "Hệ thống phải chỉ cho chọn khi ghi đơn hình thức bán (tại quán, mang đi) mà món có giá",
+    "uc": "MENU-UC-001#AF-2",
+    "br": "MENU-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-006",
+    "desc": "Hệ thống phải chuyển món sang Tạm ngừng khi người có quyền chọn tạm ngừng; món Tạm ngừng không hiện ",
+    "uc": "MENU-UC-001#AF-1",
+    "br": "CA-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-008",
+    "desc": "Hệ thống phải hiện công thức đang dùng của món theo từng hình thức bán: nguyên liệu, lượng, bước làm",
+    "uc": "MENU-UC-002#2",
+    "br": "MENU-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-009",
+    "desc": "Hệ thống phải từ chối lưu công thức khi có nguyên liệu không có trong danh mục, có lượng hoặc số trá",
+    "uc": "MENU-UC-002#4, MENU-UC-002#EF-1",
+    "br": "MENU-BR-002, KHO-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-010",
+    "desc": "Hệ thống phải lưu công thức cùng tuỳ chọn gia giảm thành một phiên bản mới có hiệu lực từ giờ lưu; đ",
+    "uc": "MENU-UC-002#6",
+    "br": "MENU-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-011",
+    "desc": "Hệ thống phải hiện danh sách món đang bán chưa có công thức hợp lệ sau mỗi lần lưu công thức",
+    "uc": "MENU-UC-002#7",
+    "br": "MENU-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-012",
+    "desc": "Hệ thống phải cho người có quyền khai báo nguyên liệu mới với tên, đơn vị gốc (g, ml hoặc cái), nhóm",
+    "uc": "MENU-UC-002#AF-1",
+    "br": "KHO-BR-003, DON-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-013",
+    "desc": "Hệ thống phải cho đánh dấu món \"không cần công thức\" gắn với một mặt hàng kho (1 cái mỗi món) và khô",
+    "uc": "MENU-UC-002#AF-2",
+    "br": "MENU-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-014",
+    "desc": "Hệ thống phải cho khai báo nhóm tuỳ chọn gia giảm theo món (kiểu chọn một hoặc chọn nhiều, có lựa ch",
+    "uc": "MENU-UC-002#AF-3",
+    "br": "MENU-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-015",
+    "desc": "Hệ thống phải ghi trạng thái \"hết\" cho món hoặc nguyên liệu khi bất kỳ người đang đăng nhập báo hết,",
+    "uc": "MENU-UC-005#3",
+    "br": "MENU-BR-007",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-016",
+    "desc": "Hệ thống phải chặn thêm món đang báo hết vào đơn mới; món đã có trong đơn trước lúc báo hết giữ nguy",
+    "uc": "MENU-UC-005#4, DON-UC-001#EF-6",
+    "br": "MENU-BR-007",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-017",
+    "desc": "Hệ thống phải hiện cảnh báo thiếu nguyên liệu khi chọn món có nguyên liệu đang báo hết, vẫn cho thêm",
+    "uc": "MENU-UC-005#4, DON-UC-001#AF-7",
+    "br": "MENU-BR-007, DON-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "MENU-FR-018",
+    "desc": "Hệ thống phải chỉ cho quản trị hoặc nhân viên được cấp quyền mở bán lại bỏ trạng thái \"hết\" của món ",
+    "uc": "MENU-UC-005#AF-1",
+    "br": "MENU-BR-007",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-001",
+    "desc": "Hệ thống phải bắt chọn ít nhất một số bàn (1–12) khi đơn có hình thức tại quán, cho chọn nhiều bàn k",
+    "uc": "DON-UC-001#1, DON-UC-001#AF-10",
+    "br": "DON-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-002",
+    "desc": "Hệ thống phải cho mỗi dòng món ghi món, số lượng (số nguyên từ 1), lựa chọn gia giảm, ghi chú; nhóm ",
+    "uc": "DON-UC-001#2",
+    "br": "MENU-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-003",
+    "desc": "Hệ thống phải tính thành tiền mỗi dòng bằng (giá món theo hình thức tại giờ thêm + tổng giá cộng thê",
+    "uc": "DON-UC-001#3",
+    "br": "MENU-BR-001, MENU-BR-006, TT-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-004",
+    "desc": "Hệ thống phải tính tiền thối bằng tiền khách đưa trừ phần còn phải trả bằng tiền mặt",
+    "uc": "DON-UC-001#6",
+    "br": "TT-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-005",
+    "desc": "Hệ thống phải chặn xác nhận thu khi tiền mặt khách đưa nhỏ hơn phần còn phải trả mà đơn không có phầ",
+    "uc": "DON-UC-001#6, DON-UC-001#EF-2",
+    "br": "TT-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-006",
+    "desc": "Hệ thống phải cấp mã đơn khi đơn được ghi lần đầu, gồm ngày tạo, phần phân biệt máy và số thứ tự tăn",
+    "uc": "DON-UC-001#8, DON-UC-001#AF-2",
+    "br": "DON-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-007",
+    "desc": "Hệ thống phải lưu đơn đã thu đủ ở trạng thái Đã thu – Chờ pha cùng các thông tin ở điều kiện sau của",
+    "uc": "DON-UC-001#8",
+    "br": "DON-BR-002, CA-BR-001, CA-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-008",
+    "desc": "Hệ thống phải đưa các món của đơn Đã thu – Chờ pha vào hàng chờ pha",
+    "uc": "DON-UC-001#9",
+    "br": "DON-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-009",
+    "desc": "Hệ thống phải hiện mã VietQR có sẵn số tiền còn phải trả và mã đơn trong nội dung khi nhân viên chọn",
+    "uc": "DON-UC-001#AF-1",
+    "br": "TT-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-010",
+    "desc": "Hệ thống phải giữ đơn chờ chuyển khoản ở trạng thái Chờ thanh toán, ngoài hàng chờ pha, tới khi nhân",
+    "uc": "DON-UC-001#AF-1, DON-UC-001#EF-3",
+    "br": "TT-BR-002, DON-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-011",
+    "desc": "Hệ thống phải ghi khoản chuyển khoản khi nhân viên xác nhận đã thấy tiền về: số tiền thực nhận, tài ",
+    "uc": "DON-UC-001#AF-1",
+    "br": "TT-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-012",
+    "desc": "Hệ thống phải ghi khoản trả lại tiền mặt bằng phần chuyển dư (thực nhận trừ còn phải trả) kèm ghi ch",
+    "uc": "DON-UC-001#AF-1",
+    "br": "TT-BR-002, TT-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-013",
+    "desc": "Hệ thống phải giữ đơn chưa \"đã trả\" khi tiền chuyển khoản về thiếu, hiện số còn thiếu và cho thu thê",
+    "uc": "DON-UC-001#AF-1",
+    "br": "TT-BR-002, TT-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-014",
+    "desc": "Hệ thống phải cho trả kết hợp: số tiền mặt nhận được nhỏ hơn số phải trả, phần còn lại trả chuyển kh",
+    "uc": "DON-UC-001#AF-8",
+    "br": "TT-BR-001, TT-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-015",
+    "desc": "Hệ thống phải ghi đơn, cấp mã, thu tiền và đưa món vào hàng chờ pha khi máy quầy mất internet, đánh ",
+    "uc": "DON-UC-001#AF-2",
+    "br": "CA-BR-001, DON-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-016",
+    "desc": "Hệ thống phải đồng bộ các bản ghi chờ đồng bộ khi có internet lại, không mất và không nhân đôi bản g",
+    "uc": "DON-UC-001#AF-2",
+    "br": "DON-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-017",
+    "desc": "Hệ thống phải cho nhân viên hoặc quản trị đánh dấu đơn trả sau với lý do theo danh sách loại \"trả sa",
+    "uc": "DON-UC-001#AF-4",
+    "br": "DON-BR-002, CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-018",
+    "desc": "Hệ thống phải giữ danh sách đơn chờ thu của ca và cho thu tiếp một đơn trả sau từ bước chọn cách trả",
+    "uc": "DON-UC-001#AF-4",
+    "br": "DON-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-019",
+    "desc": "Hệ thống phải ghi dòng tặng trên bill với giá niêm yết (gồm giá cộng thêm), khoản giảm bằng giá niêm",
+    "uc": "DON-UC-001#AF-6",
+    "br": "DON-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-020",
+    "desc": "Hệ thống phải tạo bill mới chỉ có dòng tặng khi khách chưa có bill; bill có số phải trả 0đ thành \"đã",
+    "uc": "DON-UC-001#AF-6",
+    "br": "DON-BR-006, TT-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-021",
+    "desc": "Hệ thống phải cho thêm dòng tặng vào bill đã thu mà không đổi trạng thái đã thu và số phải trả",
+    "uc": "DON-UC-001#AF-6",
+    "br": "DON-BR-002, DON-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-022",
+    "desc": "Hệ thống phải ghi trên dòng món khi một nguyên liệu hết hoặc thiếu (lúc ghi đơn hoặc lúc pha): nguyê",
+    "uc": "DON-UC-001#AF-7, DON-UC-002#AF-4",
+    "br": "DON-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-023",
+    "desc": "Hệ thống phải chỉ ghi nguyên liệu thay khi nhân viên tự chọn nguyên liệu thay và lượng thay, và chỉ ",
+    "uc": "DON-UC-001#AF-7, DON-UC-002#AF-4",
+    "br": "DON-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-024",
+    "desc": "Hệ thống phải cho huỷ đơn với lý do bắt buộc, ghi đơn Đã huỷ kèm lý do, người, giờ; đơn không bị xoá",
+    "uc": "DON-UC-001#EF-4, DON-UC-001#EF-3",
+    "br": "DON-BR-003, CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-025",
+    "desc": "Hệ thống phải ghi khoản hoàn tiền mặt từ quỹ ca bằng số đã thu của phần bị huỷ khi huỷ đơn hoặc huỷ ",
+    "uc": "DON-UC-002#AF-3",
+    "br": "DON-BR-003, TT-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-026",
+    "desc": "Hệ thống phải chặn thêm vào đơn món có pha chế chưa có công thức hợp lệ cho hình thức đã chọn",
+    "uc": "DON-UC-001#EF-5",
+    "br": "MENU-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-027",
+    "desc": "Hệ thống phải hiện hàng chờ pha theo thứ tự giờ vào hàng chờ, mỗi món kèm số bàn hoặc \"mang đi\", ghi",
+    "uc": "DON-UC-002#1",
+    "br": "—",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-028",
+    "desc": "Hệ thống phải chỉ cho pha món thuộc đơn đã trả, đơn trả sau, dòng tặng, ly làm lại hoặc đơn QR đã xá",
+    "uc": "DON-UC-002#3, DON-UC-002#EF-1, DON-UC-002#EF-2",
+    "br": "DON-BR-002, DON-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-029",
+    "desc": "Hệ thống phải hiện công thức thực của dòng món đang chọn (phiên bản lúc bán, cộng lựa chọn gia giảm,",
+    "uc": "DON-UC-002#4",
+    "br": "KHO-BR-006, MENU-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-030",
+    "desc": "Hệ thống phải ghi món Đã xong với giờ xong và người pha khi nhân viên đánh dấu xong",
+    "uc": "DON-UC-002#6",
+    "br": "CA-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-031",
+    "desc": "Hệ thống phải chuyển đơn sang Hoàn tất khi mọi món chưa huỷ của đơn đã xong; còn món chưa xong thì đ",
+    "uc": "DON-UC-002#7, DON-UC-002#AF-1",
+    "br": "—",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-032",
+    "desc": "Hệ thống phải mở lại đơn Hoàn tất khi được thêm dòng tặng, đưa dòng tặng vào hàng chờ pha",
+    "uc": "DON-UC-002#7",
+    "br": "DON-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-033",
+    "desc": "Hệ thống phải ghi bản ghi làm lại gắn đơn gốc và dòng món gốc (món, số lượng, lý do theo danh sách l",
+    "uc": "DON-UC-002#AF-2",
+    "br": "DON-BR-007",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-034",
+    "desc": "Hệ thống phải đưa ly làm lại vào hàng chờ pha, kể cả khi đơn gốc thuộc ca đã chốt",
+    "uc": "DON-UC-002#AF-2",
+    "br": "DON-BR-007, CA-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-035",
+    "desc": "Hệ thống phải cho huỷ một món chưa pha với lý do bắt buộc, ghi dòng huỷ, người, giờ",
+    "uc": "DON-UC-002#AF-3, DON-UC-002#AF-4",
+    "br": "DON-BR-003, CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-036",
+    "desc": "Hệ thống phải ghi lỗi tạm thời gồm trường hợp (đã thu quên làm, hoặc đã làm quên ghi đơn), đơn liên ",
+    "uc": "DON-UC-002#AF-5",
+    "br": "DON-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-037",
+    "desc": "Hệ thống phải cho đóng lỗi tạm thời kèm cách xử lý (làm bù, hoàn tiền, ghi bổ sung đơn, ghi nhầm), n",
+    "uc": "DON-UC-002#AF-5, TT-UC-002#EF-3",
+    "br": "DON-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-038",
+    "desc": "Hệ thống phải báo cho quản trị khi hàng chờ pha có món có pha chế mà không có công thức",
+    "uc": "DON-UC-002#EF-3",
+    "br": "MENU-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-039",
+    "desc": "Hệ thống phải cho nhân viên ghi công thức tạm cho riêng dòng món thiếu công thức đã lỡ vào đơn, bằng",
+    "uc": "DON-UC-002#EF-3",
+    "br": "MENU-BR-002, KHO-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-040",
+    "desc": "Hệ thống phải tạo nhóm khách mới, ghi giờ vào của nhóm và chuyển bàn sang Có khách khi một đơn tại q",
+    "uc": "DON-UC-003#1, DON-UC-001#8",
+    "br": "DON-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-041",
+    "desc": "Hệ thống phải cho đánh dấu một nhóm khách đã về và ghi giờ ra của nhóm, người, giờ thao tác",
+    "uc": "DON-UC-003#3, DON-UC-003#4",
+    "br": "DON-BR-010, CA-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-042",
+    "desc": "Hệ thống phải hiện trạng thái Trống hoặc Có khách của 12 bàn, kèm giờ vào, thời gian ngồi (tính từ g",
+    "uc": "DON-UC-003#2",
+    "br": "DON-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-051",
+    "desc": "Hệ thống phải tạo phiếu hoá đơn theo mẫu hoá đơn đang dùng cho đơn đã trả và in khi nhân viên bấm In",
+    "uc": "DON-UC-001#AF-9",
+    "br": "DON-BR-009",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-052",
+    "desc": "Hệ thống phải tạo phiếu pha theo mẫu phiếu pha đang dùng cho món ở hàng chờ pha (mã đơn, số bàn hoặc",
+    "uc": "DON-UC-002#AF-6",
+    "br": "MENU-BR-006, DON-BR-009",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-053",
+    "desc": "Hệ thống phải có sẵn khi mới cài một mẫu hoá đơn và một mẫu phiếu pha với nội dung mặc định (nội dun",
+    "uc": "DON-UC-006#2",
+    "br": "DON-BR-009",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-054",
+    "desc": "Hệ thống phải cho quản trị sửa nội dung mặc định trên từng mẫu phiếu (các dòng chữ cố định như tên q",
+    "uc": "DON-UC-006#4, DON-UC-006#6, DON-UC-006#AF-1, DON-UC-006#EF-2",
+    "br": "DON-BR-009, CA-BR-001, CA-BR-007",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-056",
+    "desc": "Hệ thống phải cho ghi đơn vào bàn đang có khách, nhân viên chọn: gọi thêm của một nhóm đang ngồi (gi",
+    "uc": "DON-UC-003#AF-1, DON-UC-001#AF-10",
+    "br": "DON-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-057",
+    "desc": "Hệ thống phải giữ riêng đơn và giờ vào, giờ ra của từng nhóm trên cùng một bàn",
+    "uc": "DON-UC-003#AF-1, DON-UC-003#4",
+    "br": "DON-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-058",
+    "desc": "Hệ thống phải cho gắn một nhóm với nhiều bàn (ghép bàn), mọi bàn đó chuyển sang Có khách, đơn và phi",
+    "uc": "DON-UC-003#AF-2, DON-UC-001#1",
+    "br": "DON-BR-010, DON-BR-009",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-059",
+    "desc": "Hệ thống phải chỉ chuyển bàn sang Trống khi không còn nhóm nào chưa về ở bàn đó; nhóm ghép bàn về th",
+    "uc": "DON-UC-003#4, DON-UC-003#AF-3",
+    "br": "DON-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-060",
+    "desc": "Hệ thống phải hiện màn Tổng quan quán chỉ để xem, gồm 12 bàn với trạng thái Trống hoặc Có khách, giờ",
+    "uc": "DON-UC-007#1, DON-UC-007#2",
+    "br": "DON-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-061",
+    "desc": "Hệ thống phải hiện trên màn Tổng quan quán số đơn còn món chờ pha và số món chờ pha",
+    "uc": "DON-UC-007#3",
+    "br": "—",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-062",
+    "desc": "Hệ thống phải hiện trên màn Tổng quan quán các đơn chưa thu của ca đang mở (Chờ thanh toán, Chưa thu",
+    "uc": "DON-UC-007#4",
+    "br": "DON-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-063",
+    "desc": "Hệ thống phải hiện trên màn Tổng quan quán ca đang mở (giờ mở, người chịu trách nhiệm) và tiền mặt d",
+    "uc": "DON-UC-007#5, DON-UC-007#AF-3",
+    "br": "TT-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-064",
+    "desc": "Hệ thống phải hiện trên màn Tổng quan quán các món và nguyên liệu đang báo hết",
+    "uc": "DON-UC-007#6",
+    "br": "MENU-BR-007",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-065",
+    "desc": "Hệ thống phải hiện trên màn Tổng quan quán các nguyên liệu sắp hết lấy từ danh sách cảnh báo của KHO",
+    "uc": "DON-UC-007#7, DON-UC-007#AF-4",
+    "br": "KHO-BR-013",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-066",
+    "desc": "Hệ thống phải tự cập nhật số liệu của màn Tổng quan quán khi có thao tác mới (ghi đơn, thu tiền, pha",
+    "uc": "DON-UC-007#8",
+    "br": "—",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-067",
+    "desc": "Hệ thống phải hiện các nhóm và đơn của bàn khi bấm một bàn trên màn Tổng quan quán, cho mở màn Bán h",
+    "uc": "DON-UC-007#AF-1, DON-UC-007#AF-2",
+    "br": "DON-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-068",
+    "desc": "Hệ thống phải tô màu ô bàn đang Có khách và ghi số phút đã ngồi ở ô chọn bàn của màn Bán hàng",
+    "uc": "DON-UC-001#1, DON-UC-003#2",
+    "br": "DON-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-069",
+    "desc": "Hệ thống phải báo \"Bàn còn đơn chưa thu tiền. Thu tiền trước khi đánh dấu trống.\" khi đánh dấu về mộ",
+    "uc": "DON-UC-003#AF-4",
+    "br": "DON-BR-002, DON-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "DON-FR-070",
+    "desc": "Hệ thống phải cho mọi nhân viên đang đăng nhập (không cần cấp quyền) mở lại một nhóm đã đánh dấu về ",
+    "uc": "DON-UC-003#EF-2",
+    "br": "DON-BR-010, CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-001",
+    "desc": "Hệ thống phải cho ghi khoản chi gồm số tiền, người nhận, mục đích theo danh sách loại \"khoản chi\", g",
+    "uc": "TT-UC-001#2",
+    "br": "CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-002",
+    "desc": "Hệ thống phải từ chối khoản chi có số tiền không phải số nguyên dương hoặc lớn hơn tiền mặt phải có ",
+    "uc": "TT-UC-001#3, TT-UC-001#EF-1",
+    "br": "TT-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-003",
+    "desc": "Hệ thống phải đòi người có quyền duyệt chi nhập tài khoản và mật khẩu khi khoản chi lớn hơn ngưỡng t",
+    "uc": "TT-UC-001#3, TT-UC-001#AF-1",
+    "br": "TT-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-004",
+    "desc": "Hệ thống phải từ chối duyệt khi người duyệt sai mật khẩu, không có quyền duyệt chi, chọn không đồng ",
+    "uc": "TT-UC-001#AF-1, TT-UC-001#EF-2",
+    "br": "TT-BR-005, CA-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-005",
+    "desc": "Hệ thống phải ghi khoản chi vào ca đang mở, chỉ ghi thêm, kèm người duyệt nếu có",
+    "uc": "TT-UC-001#5",
+    "br": "CA-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-006",
+    "desc": "Hệ thống phải sửa sai khoản chi đã lưu bằng dòng điều chỉnh kèm lý do trỏ về khoản cũ; không cho sửa",
+    "uc": "TT-UC-001#EF-3",
+    "br": "CA-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-008",
+    "desc": "Hệ thống phải cho quản trị đặt ngưỡng tự chi là số nguyên không âm, tính theo từng khoản (mặc định k",
+    "uc": "TT-UC-001#AF-3",
+    "br": "TT-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-009",
+    "desc": "Hệ thống phải từ chối chốt ca khi ca còn đơn Chờ thanh toán hoặc Chưa thu, và hiện danh sách các đơn",
+    "uc": "TT-UC-002#2, TT-UC-002#AF-2",
+    "br": "DON-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-010",
+    "desc": "Hệ thống phải từ chối chốt ca khi còn lỗi tạm thời Chưa đóng, và hiện danh sách các lỗi đó",
+    "uc": "TT-UC-002#EF-3",
+    "br": "DON-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-011",
+    "desc": "Hệ thống phải tính tiền mặt phải có bằng tiền đầu ca cộng thu tiền mặt (sau tiền thối) trừ chi tiền ",
+    "uc": "TT-UC-002#3",
+    "br": "TT-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-012",
+    "desc": "Hệ thống phải tính tổng tiền chuyển khoản đã xác nhận của ca theo từng tài khoản nhận",
+    "uc": "TT-UC-002#3",
+    "br": "TT-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-013",
+    "desc": "Hệ thống phải tính lệch quỹ bằng tiền đếm thực trừ tiền mặt phải có",
+    "uc": "TT-UC-002#5",
+    "br": "TT-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-014",
+    "desc": "Hệ thống phải bắt chọn lý do lệch khi lệch quỹ khác 0đ, không có ngưỡng bỏ qua",
+    "uc": "TT-UC-002#AF-1",
+    "br": "TT-BR-004, CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-015",
+    "desc": "Hệ thống phải cho đánh dấu một khoản chuyển khoản là \"cần kiểm\" kèm lý do và đưa khoản đó vào báo cá",
+    "uc": "TT-UC-002#AF-3",
+    "br": "TT-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-016",
+    "desc": "Hệ thống phải ghi ca Đã chốt với tiền đầu ca, thu tiền mặt, thu chuyển khoản theo tài khoản, chi, ti",
+    "uc": "TT-UC-002#7",
+    "br": "TT-BR-004, KHO-BR-019",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-017",
+    "desc": "Hệ thống phải từ chối mọi bản ghi mới vào ca đã chốt; sai sót của ca cũ được ghi ở ca đang mở kèm gh",
+    "uc": "TT-UC-002#7",
+    "br": "CA-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-018",
+    "desc": "Hệ thống phải lập báo cáo ca gồm số đơn, doanh thu theo món, theo hình thức, theo cách trả, tổng giá",
+    "uc": "TT-UC-002#8",
+    "br": "TT-BR-004, DON-BR-006, KHO-BR-019, CA-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-019",
+    "desc": "Hệ thống phải chỉ cho chốt ca khi người đăng nhập thuộc người chịu trách nhiệm ca hoặc có quyền chốt",
+    "uc": "TT-UC-002#EF-1",
+    "br": "CA-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-020",
+    "desc": "Hệ thống phải giữ ca ở trạng thái Đang mở và không lưu số đếm khi việc chốt ca bị ngắt trước lúc xác",
+    "uc": "TT-UC-002#EF-2",
+    "br": "—",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-021",
+    "desc": "Hệ thống phải cho quản trị khai báo (thêm, sửa; bỏ tài khoản: đề xuất của DOC-05) tối đa 3 tài khoản",
+    "uc": "TT-UC-005#2, TT-UC-005#4, TT-UC-005#6, TT-UC-005#AF-1, TT-UC-005#EF-2, DON-UC-001#AF-1",
+    "br": "TT-BR-002, CA-BR-007",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-025",
+    "desc": "Hệ thống phải lập báo cáo ngày cho ngày được chọn bằng cách gộp các báo cáo ca đã chốt của ngày đó (",
+    "uc": "TT-UC-004#2, TT-UC-004#3, TT-UC-004#AF-1, TT-UC-004#AF-2, TT-UC-004#AF-3",
+    "br": "TT-BR-006, TT-BR-004, DON-BR-006, CA-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-026",
+    "desc": "Hệ thống phải hiện khi chốt ca bảng số lượng của ca: số bán ra theo món (gồm dòng tặng) và, với từng",
+    "uc": "TT-UC-002#5a",
+    "br": "KHO-BR-019, CA-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-027",
+    "desc": "Hệ thống phải nhận số đếm của từng nguyên liệu (đơn vị gốc hoặc đơn vị mua, 1 chữ số thập phân, khôn",
+    "uc": "TT-UC-002#5b, TT-UC-002#5c",
+    "br": "KHO-BR-019, KHO-BR-015",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-028",
+    "desc": "Hệ thống phải bắt chọn lý do cho nguyên liệu có chênh vượt mức (không lưu số đếm của nguyên liệu đó ",
+    "uc": "TT-UC-002#5d, TT-UC-002#EF-4",
+    "br": "KHO-BR-019, KHO-BR-002, CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-029",
+    "desc": "Hệ thống phải lưu số đếm, chênh, lý do, người, giờ đếm cùng ca ở trạng thái \"chờ xác nhận\" mà không ",
+    "uc": "TT-UC-002#5e, TT-UC-002#AF-5",
+    "br": "KHO-BR-019",
+    "phase": "1"
+  },
+  {
+    "id": "TT-FR-030",
+    "desc": "Hệ thống phải không cho đếm nguyên liệu ở bảng số lượng và không cho chốt ca khi ca còn món Chờ pha;",
+    "uc": "TT-UC-002#AF-6",
+    "br": "KHO-BR-019",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-001",
+    "desc": "Hệ thống phải cho đăng nhập bằng tên tài khoản (tự viết hoa khi nhập) và mật khẩu, ô mật khẩu có nút",
+    "uc": "CA-UC-001#1, CA-UC-001#2",
+    "br": "CA-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-002",
+    "desc": "Hệ thống phải từ chối đăng nhập khi sai tên tài khoản hoặc mật khẩu, không cho biết sai phần nào",
+    "uc": "CA-UC-001#EF-1",
+    "br": "CA-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-003",
+    "desc": "Hệ thống phải khoá đăng nhập của một tài khoản trong 15 phút sau 5 lần sai mật khẩu liên tiếp, và tự",
+    "uc": "CA-UC-001#EF-1",
+    "br": "CA-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-004",
+    "desc": "Hệ thống phải từ chối đăng nhập của tài khoản Đã khoá và ghi nhật ký lần thử",
+    "uc": "CA-UC-001#EF-2",
+    "br": "CA-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-005",
+    "desc": "Hệ thống phải từ chối mở ca mới khi máy quầy còn ca Đang mở",
+    "uc": "CA-UC-001#EF-3",
+    "br": "CA-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-006",
+    "desc": "Hệ thống phải bắt chọn ít nhất một người chịu trách nhiệm ca (mặc định là người đang đăng nhập) và n",
+    "uc": "CA-UC-001#3, CA-UC-001#4, CA-UC-001#AF-2",
+    "br": "CA-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-007",
+    "desc": "Hệ thống phải so tiền đầu ca với tiền đếm thực của ca chốt trước, và bắt chọn lý do theo danh sách k",
+    "uc": "CA-UC-001#5, CA-UC-001#AF-1",
+    "br": "CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-008",
+    "desc": "Hệ thống phải ghi ca Đang mở với giờ mở, người mở, người chịu trách nhiệm, tiền đầu ca, máy, rồi mở ",
+    "uc": "CA-UC-001#6",
+    "br": "CA-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-009",
+    "desc": "Hệ thống phải cho người đã đăng nhập tự đổi mật khẩu của mình khi nhập đúng mật khẩu cũ (đề xuất của",
+    "uc": "CA-UC-001#AF-3",
+    "br": "CA-BR-009, CA-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-010",
+    "desc": "Hệ thống phải chặn ghi đơn, thu tiền, ghi khoản chi khi máy quầy không có ca Đang mở",
+    "uc": "DON-UC-001#EF-1, TT-UC-001",
+    "br": "CA-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-014",
+    "desc": "Hệ thống phải cho quản trị tạo tài khoản với tên tài khoản 4–20 ký tự chỉ gồm chữ không dấu và số, t",
+    "uc": "CA-UC-003#1, CA-UC-003#2",
+    "br": "CA-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-015",
+    "desc": "Hệ thống phải bắt mật khẩu 6–50 ký tự nhập hai lần khớp khi tạo tài khoản hoặc đặt lại mật khẩu",
+    "uc": "CA-UC-003#3, CA-UC-003#4, CA-UC-003#EF-2",
+    "br": "CA-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-016",
+    "desc": "Hệ thống phải lưu tài khoản mới ở trạng thái Hoạt động, chưa có quyền được cấp nào, ghi người tạo và",
+    "uc": "CA-UC-003#5",
+    "br": "CA-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-017",
+    "desc": "Hệ thống phải chuyển tài khoản sang Đã khoá khi quản trị khoá; quyền đã cấp hết hiệu lực, lịch sử th",
+    "uc": "CA-UC-003#AF-1",
+    "br": "CA-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-018",
+    "desc": "Hệ thống phải từ chối khoá tài khoản Quản trị Hoạt động cuối cùng",
+    "uc": "CA-UC-003#EF-3",
+    "br": "CA-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-019",
+    "desc": "Hệ thống phải cho quản trị đặt lại mật khẩu của một tài khoản",
+    "uc": "CA-UC-003#AF-2",
+    "br": "CA-BR-008, CA-BR-007",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-020",
+    "desc": "Hệ thống phải cho quản trị mở khoá sớm tài khoản đang bị khoá do sai mật khẩu 5 lần",
+    "uc": "CA-UC-003#AF-3",
+    "br": "CA-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-021",
+    "desc": "Hệ thống phải tìm bản ghi theo mã đơn, mã dòng kho hoặc ca được chọn",
+    "uc": "CA-UC-004#1, CA-UC-004#2, CA-UC-004#EF-1",
+    "br": "CA-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-022",
+    "desc": "Hệ thống phải hiện các thao tác của bản ghi theo thời gian: người đăng nhập, người chịu trách nhiệm,",
+    "uc": "CA-UC-004#3",
+    "br": "CA-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-023",
+    "desc": "Hệ thống phải lọc lịch sử thao tác theo người và khoảng ngày",
+    "uc": "CA-UC-004#AF-1",
+    "br": "CA-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-024",
+    "desc": "Hệ thống phải ghi nhật ký cho mọi thao tác làm thay đổi dữ liệu: người đăng nhập, người chịu trách n",
+    "uc": "CA-UC-004#3, CA-BRD-001",
+    "br": "CA-BR-001, CA-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-025",
+    "desc": "Hệ thống phải hiện danh sách lý do và cài đặt bắt buộc của loại thao tác được chọn trong 13 loại ở D",
+    "uc": "CA-UC-005#2",
+    "br": "CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-026",
+    "desc": "Hệ thống phải cho thêm, sửa tên, ngừng dùng lý do và bật hoặc tắt bắt buộc lý do của từng loại thao ",
+    "uc": "CA-UC-005#3, CA-UC-005#AF-1",
+    "br": "CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-027",
+    "desc": "Hệ thống phải từ chối tên lý do trống hoặc trùng tên lý do khác trong cùng loại",
+    "uc": "CA-UC-005#4, CA-UC-005#EF-2",
+    "br": "CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-028",
+    "desc": "Hệ thống phải từ chối tắt bắt buộc lý do của các loại luôn bắt buộc: lệch quỹ, huỷ đơn hoặc món, dòn",
+    "uc": "CA-UC-005#4, CA-UC-005#EF-1",
+    "br": "CA-BR-005, TT-BR-004, KHO-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-029",
+    "desc": "Hệ thống phải lưu thay đổi danh sách lý do với người, giờ, giá trị trước và sau; thay đổi chỉ áp cho",
+    "uc": "CA-UC-005#6",
+    "br": "CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-030",
+    "desc": "Hệ thống phải bắt chọn lý do từ danh sách đang dùng ở mọi thao tác thuộc loại đang bật bắt buộc; chọ",
+    "uc": "CA-BRD-004, KHO-UC-003#4, KHO-UC-003#EF-1",
+    "br": "CA-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-031",
+    "desc": "Hệ thống phải hiện cho nhân viên được chọn từng quyền cấp được (17 việc ở DOC-04 CA-BR-003; việc 4 \"",
+    "uc": "CA-UC-006#2",
+    "br": "CA-BR-003, CA-BR-007",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-032",
+    "desc": "Hệ thống phải lưu từng lần cấp hoặc thu hồi quyền (nhân viên, quyền, cấp hay thu hồi, người làm, giờ",
+    "uc": "CA-UC-006#5, CA-UC-006#AF-1",
+    "br": "CA-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-033",
+    "desc": "Hệ thống phải kiểm quyền theo người đang đăng nhập trước mỗi thao tác thuộc 17 việc của quản trị (vi",
+    "uc": "MENU-UC-001#EF-2, MENU-UC-002#EF-2, MENU-UC-005#EF-1, CA-UC-004#EF-2, CA-UC-005#EF-3, KHO-UC-008#EF-2",
+    "br": "CA-BR-003, CA-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-034",
+    "desc": "Hệ thống phải chỉ cho vai trò Quản trị làm 6 việc ở DOC-04 CA-BR-007 (cấp, thu hồi quyền; tạo, khoá ",
+    "uc": "CA-UC-006#EF-1, CA-UC-003#EF-1, TT-UC-005#EF-1, DON-UC-006#EF-1",
+    "br": "CA-BR-007",
+    "phase": "1"
+  },
+  {
+    "id": "CA-FR-036",
+    "desc": "Hệ thống phải ẩn mọi số tiền vốn (giá nhập đã lưu: đơn giá theo đơn vị gốc, giá lô, tiền phiếu nhập ",
+    "uc": "CA-UC-006#2, MENU-UC-003, KHO-UC-001#4, KHO-UC-003#4, KHO-UC-004#4",
+    "br": "CA-BR-010, CA-BR-003",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-001",
+    "desc": "Hệ thống phải cho ghi phiếu nhập gồm ngày, nơi mua và từng dòng: mặt hàng, số lượng theo đơn vị mua,",
+    "uc": "KHO-UC-001#2",
+    "br": "KHO-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-002",
+    "desc": "Hệ thống phải từ chối dòng nhập có số lượng hoặc tiền không phải số dương",
+    "uc": "KHO-UC-001#EF-1",
+    "br": "KHO-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-003",
+    "desc": "Hệ thống phải quy đổi lượng nhập về đơn vị gốc: lượng gốc bằng số lượng mua × hệ số quy đổi; với trá",
+    "uc": "KHO-UC-001#3",
+    "br": "KHO-BR-004, KHO-BR-005",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-004",
+    "desc": "Hệ thống phải từ chối dòng nhập khi đơn vị mua chưa có hệ số quy đổi với mặt hàng đó",
+    "uc": "KHO-UC-001#3",
+    "br": "KHO-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-005",
+    "desc": "Hệ thống phải cho người có quyền khai báo hệ số quy đổi mới cho một mặt hàng và một đơn vị mua",
+    "uc": "KHO-UC-001#AF-1",
+    "br": "KHO-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-006",
+    "desc": "Hệ thống phải hiện lượng quy đổi của từng dòng trước khi xác nhận phiếu nhập; đơn giá theo đơn vị gố",
+    "uc": "KHO-UC-001#4",
+    "br": "KHO-BR-004, CA-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-007",
+    "desc": "Hệ thống phải lưu phiếu nhập chỉ ghi thêm, mỗi dòng là một lô (số lượng mua, đơn vị mua, hệ số đã dù",
+    "uc": "KHO-UC-001#6",
+    "br": "KHO-BR-001, KHO-BR-004, MENU-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-008",
+    "desc": "Hệ thống phải gắn phiếu nhập với khoản chi của quỹ ca khi tiền mua lấy từ quỹ ca",
+    "uc": "KHO-UC-001#AF-2",
+    "br": "—",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-010",
+    "desc": "Hệ thống phải sửa sai dòng kho bằng dòng điều chỉnh mới (dòng gốc, lượng chênh tăng hoặc giảm theo đ",
+    "uc": "KHO-UC-001#EF-2",
+    "br": "KHO-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-011",
+    "desc": "Hệ thống phải ghi dòng dùng nguyên liệu khi một món được đánh dấu xong: mỗi nguyên liệu của công thứ",
+    "uc": "DON-UC-002#6",
+    "br": "KHO-BR-006, KHO-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-012",
+    "desc": "Hệ thống phải bỏ qua khi trừ kho theo công thức các nguyên liệu loại \"nhân viên tự kiểm soát\" và các",
+    "uc": "DON-UC-002#6",
+    "br": "KHO-BR-016, KHO-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-013",
+    "desc": "Hệ thống phải đổi dòng công thức ghi theo số trái ra g bằng khối lượng bình quân 1 trái của lô đang ",
+    "uc": "DON-UC-002#6",
+    "br": "KHO-BR-005, KHO-BR-006",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-014",
+    "desc": "Hệ thống phải cho ghi hao hụt hoặc dùng ngoài công thức: nguyên liệu (hoặc món bị bỏ trước khi xong)",
+    "uc": "KHO-UC-003#2, KHO-UC-003#3",
+    "br": "KHO-BR-007, KHO-BR-016",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-015",
+    "desc": "Hệ thống phải tính lượng nguyên liệu bị trừ (theo công thức thực khi chọn món) và giá trị (lượng × đ",
+    "uc": "KHO-UC-003#4",
+    "br": "KHO-BR-006, MENU-BR-004, CA-BR-010",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-016",
+    "desc": "Hệ thống phải ghi dòng trừ kho chỉ ghi thêm với loại, lý do, lượng, người, người chịu trách nhiệm, g",
+    "uc": "KHO-UC-003#5",
+    "br": "KHO-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-017",
+    "desc": "Hệ thống phải đưa mỗi dòng dùng ngoài công thức, dòng tặng 0đ và bản ghi làm lại vào danh sách riêng",
+    "uc": "KHO-UC-003#6",
+    "br": "KHO-BR-008",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-018",
+    "desc": "Hệ thống phải từ chối bắt đầu đối soát khi còn món Chờ pha",
+    "uc": "KHO-UC-004#EF-2",
+    "br": "KHO-BR-011",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-019",
+    "desc": "Hệ thống phải lập danh sách mặt hàng cần đếm theo mặt hàng và tần suất quản trị đã cấu hình, cho thê",
+    "uc": "KHO-UC-004#2, KHO-UC-004#AF-1",
+    "br": "KHO-BR-012, KHO-BR-016",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-020",
+    "desc": "Hệ thống phải nhận số đếm thực theo đơn vị gốc hoặc đơn vị mua (1 chữ số thập phân), quy đổi về đơn ",
+    "uc": "KHO-UC-004#3, KHO-UC-004#4",
+    "br": "KHO-BR-011, KHO-BR-004",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-021",
+    "desc": "Hệ thống phải tính mức cho phép của từng mặt hàng theo DOC-04 KHO-BR-015 và đánh dấu mặt hàng có giá",
+    "uc": "KHO-UC-004#5",
+    "br": "KHO-BR-015, KHO-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-022",
+    "desc": "Hệ thống phải chặn xác nhận đối soát khi còn mặt hàng được đánh dấu vượt mức mà chưa có lý do",
+    "uc": "KHO-UC-004#6, KHO-UC-004#EF-1",
+    "br": "KHO-BR-002",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-023",
+    "desc": "Hệ thống phải ghi dòng điều chỉnh bằng đúng chênh lệch cho mỗi mặt hàng có chênh lệch khác 0 khi đối",
+    "uc": "KHO-UC-004#8",
+    "br": "KHO-BR-011, KHO-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-024",
+    "desc": "Hệ thống phải lưu biên bản đối soát gồm khoảng thời gian (từ lần đối soát trước của mặt hàng tới giờ",
+    "uc": "KHO-UC-004#8, KHO-UC-004#AF-2",
+    "br": "KHO-BR-011, KHO-BR-012",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-027",
+    "desc": "Hệ thống phải hiện mức cho phép đang dùng của nhóm hoặc nguyên liệu được chọn; khi mới cài dùng mức ",
+    "uc": "KHO-UC-008#2",
+    "br": "KHO-BR-015",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-028",
+    "desc": "Hệ thống phải nhận mức cho phép gồm kiểu (lượng cố định, % tồn tính, % lượng đã dùng) và giá trị là ",
+    "uc": "KHO-UC-008#3, KHO-UC-008#4, KHO-UC-008#EF-1",
+    "br": "KHO-BR-015",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-029",
+    "desc": "Hệ thống phải lưu mức cho phép với người, giờ, giá trị trước và sau; mức mới áp cho lần đối soát sau",
+    "uc": "KHO-UC-008#6",
+    "br": "KHO-BR-015",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-030",
+    "desc": "Hệ thống phải cho đặt mức cho phép riêng cho một nguyên liệu, mức riêng được dùng thay mức nhóm",
+    "uc": "KHO-UC-008#AF-1",
+    "br": "KHO-BR-015",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-031",
+    "desc": "Hệ thống phải cho đặt một nguyên liệu loại \"nhân viên tự kiểm soát\" kèm đơn vị mua để báo và số còn ",
+    "uc": "KHO-UC-008#AF-2",
+    "br": "KHO-BR-016",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-032",
+    "desc": "Hệ thống phải liệt kê nguyên liệu tự kiểm soát chưa báo kể từ lần báo trước, kèm đơn vị mua, đầu kỳ ",
+    "uc": "KHO-UC-009#1",
+    "br": "KHO-BR-017",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-033",
+    "desc": "Hệ thống phải nhận cho từng nguyên liệu tự kiểm soát số còn, đã hết (có hoặc không), số đã dùng theo",
+    "uc": "KHO-UC-009#2, KHO-UC-009#3, KHO-UC-009#EF-1",
+    "br": "KHO-BR-017",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-034",
+    "desc": "Hệ thống phải tính đã dùng tính bằng đầu kỳ + nhập trong kỳ − số còn, rồi tính chênh bằng đã dùng đư",
+    "uc": "KHO-UC-009#4, KHO-UC-009#AF-1",
+    "br": "KHO-BR-018",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-035",
+    "desc": "Hệ thống phải cảnh báo kiểm lại phiếu nhập và số còn khi số còn lớn hơn đầu kỳ + nhập, vẫn cho lưu k",
+    "uc": "KHO-UC-009#EF-2",
+    "br": "KHO-BR-018",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-036",
+    "desc": "Hệ thống phải lưu lần báo cuối ngày, ghi một dòng dùng bằng số đã dùng được báo và, khi chênh khác 0",
+    "uc": "KHO-UC-009#6",
+    "br": "KHO-BR-018, KHO-BR-001",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-039",
+    "desc": "Hệ thống phải nhắc báo cuối ngày mỗi lần chốt ca khi còn nguyên liệu tự kiểm soát chưa báo kể từ lần",
+    "uc": "KHO-UC-009, KHO-BRD-008",
+    "br": "KHO-BR-017",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-054",
+    "desc": "Hệ thống phải liệt kê cho người có quyền đối soát (việc 9) số đếm khi chốt ca đang chờ xác nhận: số ",
+    "uc": "KHO-UC-004#AF-4",
+    "br": "KHO-BR-019",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-055",
+    "desc": "Hệ thống phải ghi dòng điều chỉnh bằng chênh tính theo tồn tính tại giờ đếm khi người có quyền đối s",
+    "uc": "KHO-UC-004#AF-4, KHO-UC-004#8",
+    "br": "KHO-BR-019, KHO-BR-011",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-056",
+    "desc": "Hệ thống phải hiện chênh đối soát quy ra tiền (lượng chênh × đơn giá theo đơn vị gốc của lô đang dùn",
+    "uc": "KHO-UC-004#4",
+    "br": "CA-BR-010, KHO-BR-011",
+    "phase": "1"
+  },
+  {
+    "id": "KHO-FR-057",
+    "desc": "Hệ thống phải cho người có việc 8 xem lại phiếu nhập cũ (mặt hàng, số lượng, đơn vị mua, tổng tiền đ",
+    "uc": "KHO-UC-001#AF-4, KHO-UC-001#EF-3",
+    "br": "KHO-BR-001, CA-BR-010",
+    "phase": "1"
+  }
+]

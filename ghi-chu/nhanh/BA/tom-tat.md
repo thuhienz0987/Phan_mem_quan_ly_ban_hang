@@ -1,16 +1,11 @@
 # Tóm tắt nhánh BA
-- DOC-03 1.3 (Draft); DOC-04, DOC-05 0.4. Người dùng đã tự ghi ok nhiều mục.
-- CR-002..006 đã Approved và đã áp vào DOC-03 1.2 (BA-08), chưa Implemented. CR-007, CR-008 đã áp vào DOC-03 1.3.
-- 2026-12-04: chủ quán nói "Ok tất cả": KHO-BR-001, ACT-001/002, MENU-UC-001/002/003/005, CR-007, CR-008 đã ok.
-- 2026-12-04: BA-01..04, 08, 09 đã ok. Tiếp theo: BA-05 (DOC-19 prototype).
-- 2026-12-04: DOC-19 0.1 (18 màn, prototype/index.html) xong, chờ chủ quán xem và chốt.
-- 2026-12-04: CR-009..011 Approved, đã áp. DOC-19 0.6 chờ chủ quán chốt.
-- 2026-12-04: CR-012 Approved, đã áp (DOC-19 0.7, 20 màn). sinh-doc19.py giữ nguyên mục 7–8 của DOC-19; cột Duyệt khác bị ghi trống, chép ok vào script trước khi sinh lại.
-- 2026-12-04: DOC-19 0.7 đã chốt. Không chạy lại sinh-doc19.py (sẽ ghi đè dấu ok). Việc kế: BA-06 SRS (Opus).
-- 2026-12-05: DOC-06 0.1 chờ duyệt. Câu 1–5 mục 7 trả lời xong thì mở CR (từ CR-013).
-- 2026-12-05: Chủ quán trả lời 13 câu DOC-06; DOC-06 0.2; CR-013..023 Proposed (chưa sửa DOC-03/04/05/19). Câu 1, 12, 14-17 còn mở.
-- 2026-12-05: CR-013 sửa (mở bán lại cần cấp quyền), thêm CR-024 (nhiều nhóm một bàn, ghép bàn); DOC-06 0.3 (FR 056-059), câu 18 mở. Chờ duyệt.
-- 2026-12-07: CR-013..023 đã áp DOC-03 1.6, DOC-04/05 0.7, DOC-06 0.4; DOC-19 0.8 (Draft, chờ chốt lại). Câu 1 (mở bán lại) mâu thuẫn lời nhắn, chờ chủ quán.
-- 2026-12-07: Chủ quán chốt câu 1: mở bán lại chỉ người có quyền (đúng CR-013); MENU-FR-018, CA-FR-031 ok.
-- 2026-12-07: Giao diện bản phác 0.8 thêm icon, nút gọn (v08.py), chưa đổi chức năng.
-- CR-025 Proposed (bàn có khách, tổng quan quán); nên duyệt cùng CR-024.
+- 2026-12-03/04: BA-01..04, 08, 09 ok. CR-001..012 Approved, đã áp (DOC-03 tới 1.3).
+- DOC-19 (BA-05): 0.7 chốt 2026-12-04. KHÔNG chạy lại sinh-doc19.py (ghi đè dấu ok). Sửa tay mục 5 và prototype/index.html.
+- 2026-12-05..07: DOC-06 (BA-06) 0.1 → 0.6; CR-013..025 Approved, đã áp. Mở bán lại chỉ người có quyền; mọi nhân viên mở lại nhóm về nhầm (giữ lý do).
+- 2026-12-07: CR-026 Approved, đã áp (DOC-03 1.8): tiền vốn chỉ QT + việc 14 (CA-BR-010); đối soát số lượng mỗi ca chốt, số đếm chờ xác nhận (KHO-BR-019); kho Must đợt 2 → 1. DOC-19 0.11 vẽ lại (công tắc vai ?vai=nv|v14|qt).
+- 2026-12-08: trả lời DOC-04 câu 46–48, DOC-06 câu 19–20 → DOC-04 0.10, DOC-05 0.11, DOC-06 0.8, DOC-19 0.12. Còn món Chờ pha thì CHẶN đếm và chốt ca (TT-FR-030 Must); sửa tổng tiền phiếu nhập chỉ khi lô chưa dùng.
+- 2026-12-08: chủ quán duyệt hết mục hỏi lại CR-026 và DOC-06 0.8 → BA-06 ok. Câu 18 (đổi bàn, thêm/bớt bàn ghép: "được") chưa vào FR/UC/DOC-19, chờ quyết mở CR. Bằng chứng bang-chung/BA-06/14..17-*.
+- 2026-12-08: BA-07 ok (chủ quán duyệt toàn bộ DOC-07 0.1 trong chat): 623 AC + 28 AC-NFR, 5 ý chính, 118 câu hỏi mở đều ok. Truy vết: 2 lỗi (A3 DOC-16, B4 DON-BR-004, có từ trước), 1 cảnh báo E1.
+- 2026-12-08: chủ quán quyết sửa trong chat ("quyết sửa doc 6 và 19") → DOC-06 0.9, DOC-19 0.13 khớp DOC-07 (Báo hết mọi người thấy, Mở bán lại chỉ người có quyền; chữ thông báo; "Chỉ Quản trị làm được việc này." cho việc riêng QT ngoài cấp quyền). Không CR, giữ ok. Còn chờ chủ quán: DOC-07 câu 18 (MENU-FR-001 "Món không còn"), DOC-05 TT-UC-004 AF-3, CA-AC-108/109 còn chữ cũ. Bằng chứng bang-chung/BA-06/18-*.
+- 2026-12-08: chủ quán nói "Sửa DOC-07" → DOC-07 0.2 (Draft): chữ từ chối khớp DOC-06 0.9 / DOC-19 0.13. Giữ "Chỉ Quản trị được cấp quyền." cho cấp/thu hồi (CA-AC-107); CA-AC-108, 109, 110, 111, DON-AC-140 dùng "Chỉ Quản trị làm được việc này." (giữ ok). Câu 1, 2, 4, 5, 6, 45, 52, 61, 68, 71, 77, 88, 91 ghi "đã khớp". Còn chờ chủ quán: câu 18 (MENU-FR-001 "Món không còn"), DOC-05 TT-UC-004 AF-3. Bằng chứng: bang-chung/BA-07/09-sua-doc07.md
+- 2026-12-08: chủ quán quyết 2 điểm (hộp hỏi): (1) DOC-05 0.12 TT-UC-004 AF-3 ẩn cả số đơn và tổng giá niêm yết món tặng, khớp DOC-06 TT-FR-025/DOC-19/DOC-07 TT-AC-081; (2) bỏ "Món không còn" ở MENU-FR-001 → DOC-06 0.10, DOC-07 0.3 (câu 18 trả lời, ok), DOC-19 0.14. Giữ ok, không CR. Bằng chứng bang-chung/BA-06/19-quyet-2-diem.md

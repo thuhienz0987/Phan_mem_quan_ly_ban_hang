@@ -62,3 +62,8 @@ tai-lieu/DOC-06-srs.md 0.3 -> 0.4:
   Mục 7: câu 1, 12 Duyệt ok (chủ quán 2026-12-07). Duyệt khác giữ nguyên (MENU-FR-018, CA-FR-031 vẫn "hỏi lại")
 tai-lieu/DOC-18-change-request.md 0.3 -> 0.4: CR-013..023 Approved, Chủ quán, 2026-12-07, Duyệt ok; thêm dòng "ID đã cấp khi áp" ở CR-017/018/019; CR-024 vẫn Proposed
 quy-tac/thuat-ngu-viet-tat.md: "Mức cho phép" bỏ PIN (ghi lý do theo KHO-BR-002); dòng PIN ghi dự án không dùng (CR-011)
+
+=== Áp CR-024, CR-025 (2026-12-07) — chủ quán duyệt trong chat: "duyệt cr24 và cr25" ===
+Chi tiết: 09-ap-cr024-025.md. Bản trước: truoc-ap-cr024-025/.
+DOC-03 1.6 -> 1.7; DOC-04 0.7 -> 0.8; DOC-05 0.7 -> 0.8; DOC-06 0.4 -> 0.5; DOC-18 đoạn đầu, Trạng thái CR-024/025.
+Mới: DON-BRD-007, DON-BR-010, DON-UC-007, DON-FR-060..070. ok -> hỏi lại: DON-BRD-003, DON-UC-001, DON-UC-003, DON-FR-040.

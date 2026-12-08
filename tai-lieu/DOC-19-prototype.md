@@ -2,9 +2,10 @@
 
 | Phiên bản | Ngày | Trạng thái | Việc | Chế độ |
 |---|---|---|---|---|
-| 0.8 | 2026-12-07 | Draft | BA-05 | mvp |
+| 0.14 | 2026-12-08 | Draft | BA-06 | mvp |
 
 > Nguyên tắc: `quy-tac/BA/DOC-19-prototype.md`. Mục có `▸ full` chỉ bắt buộc ở chế độ standard.
+> Bản 0.14 (2026-12-08, chủ quán quyết trong chat 2026-12-08): chỉ cập nhật dòng "Dựa trên" (DOC-05 0.12, DOC-06 0.10, DOC-07 0.3) và ghi chú dòng báo cáo ngày; không đổi màn hình, không đổi prototype/index.html. Mục `ok` giữ `ok`. Bằng chứng `bang-chung/BA-06/19-quyet-2-diem.md`.
 
 ## Duyệt ý chính
 
@@ -17,13 +18,19 @@
 
 ## 1. Phạm vi prototype
 
-- Dựa trên: DOC-05 phiên bản 0.7, DOC-04 phiên bản 0.7.
-- Use case được vẽ: mọi UC mức Must (đợt 1 và đợt 2). UC mức Should / Could chưa vẽ (câu 4).
+- Dựa trên: DOC-03 phiên bản 1.8, DOC-04 phiên bản 0.10, DOC-05 phiên bản 0.12, DOC-06 phiên bản 0.10; chữ thông báo khớp DOC-07 phiên bản 0.3 (đã duyệt; 0.2 chỉ đổi chữ từ chối chỉ-Quản-trị cho khớp DOC-06 bản trước đó).
+- Use case được vẽ: mọi UC mức Must (sau CR-026 phần kho Must ở đợt 1). UC mức Should / Could chưa vẽ (câu 4).
 - Mức chi tiết: bản phác đơn giản, bấm thử được, dữ liệu giả.
 - Yêu cầu của chủ quán (chat 2026-12-04, DOC-03 C-008): giao diện co giãn theo mọi cỡ màn hình, thử từ rộng 320 px đến 1920 px. Rộng hơn 820 px: menu bên trái; từ 820 px trở xuống (gồm mốc): nút Menu; từ 600 px trở xuống (gồm mốc): bảng xếp thành thẻ.
 - Yêu cầu của chủ quán (chat 2026-12-04): hạn chế chuyển màn, dùng hộp nổi trên cùng màn hình (đóng bằng nút Đóng, phím Esc hoặc bấm ra ngoài); giao diện gọn, nhiều thông tin; lựa chọn là ô bấm có tô nổi; mỗi dòng món chọn riêng đường, đá, topping theo cấu hình của quản trị; xem cách pha hai khung trái phải (từ 600 px trở xuống thì xếp trên dưới); ảnh món tối đa 4, mỗi ảnh lưu dưới 1 MB (MENU-BR-008).
 - Đăng nhập (chat 2026-12-04, CA-BR-008): tài khoản và mật khẩu thay mã PIN; quản trị tạo tài khoản; tên tài khoản tự viết hoa, 4–20 ký tự; mật khẩu 6–50 ký tự, sai 5 lần khoá 15 phút, có nút con mắt, tự đổi được (CA-BR-009); ngưỡng tự chi quản trị cấu hình (TT-BR-005). Người duyệt khoản chi nhập tài khoản và mật khẩu (đề xuất).
 - Bản 0.8 (chat 2026-12-07, CR-013 … CR-023): mọi người báo hết, mở bán lại cần quyền (MENU-SCR-003); in hoá đơn và phiếu pha, mẫu phiếu quản trị sửa (DON-SCR-002, 003, 005); tài khoản nhận chuyển khoản tối đa 3 (TT-SCR-004); báo cáo ngày (TT-SCR-003); công thức tạm (DON-SCR-003); dấu topping (MENU-SCR-002); nhắc báo cuối ngày khi chốt ca, không chặn (TT-SCR-002, KHO-SCR-005); lý do làm lại luôn bắt buộc (CA-SCR-005).
+- Bản 0.9 (chat 2026-12-07, CR-024, CR-025): màn Bán hàng (DON-SCR-001) chọn một hoặc nhiều bàn (ghép bàn), bàn đang có khách tô màu và ghi số phút ngồi, khi bàn đang có khách thì chọn gọi thêm cho nhóm đang ngồi hoặc nhóm mới ngồi chung, đánh dấu từng nhóm về, nút Tổng quan. Màn Tổng quan quán (DON-SCR-006) nâng Must, chỉ xem: 12 bàn (trống hay có khách, giờ vào, thời gian ngồi, tiền các đơn của bàn), đơn chờ pha, đơn chưa thu, ca đang mở và tiền mặt dự kiến, món đang hết, nguyên liệu sắp hết (để trống khi chưa có KHO-UC-005). Số màn vẫn 24. Dữ liệu bàn và nhóm là dữ liệu giả; điểm còn đề xuất giữ nguyên như DOC-05 câu 34–37, DOC-04 câu 45.
+- Bản 0.10 (chat 2026-12-07, DOC-05 câu 37): nhóm đánh dấu về nhầm thì mọi nhân viên mở lại được, không cần cấp quyền, vẫn chọn lý do (DON-SCR-006).
+- Bản 0.11 (chat 2026-12-07, CR-026: "Duyệt, áp luôn"): tiền vốn chỉ quản trị và người có việc 14 "xem tiền vốn" xem (CA-BR-010); nhân viên đối soát theo số lượng mỗi lần chốt ca (KHO-BR-019). Vẽ lại: CA-SCR-003 (việc 14 đổi tên "xem tiền vốn", mặc định không tích); KHO-SCR-001 (dòng nhập chỉ số lượng và tổng tiền, đơn giá chỉ cho việc 14, xem phiếu cũ, sửa tổng tiền bằng dòng điều chỉnh kèm lý do); KHO-SCR-002 (cột giá trị chỉ cho việc 14); KHO-SCR-003 (danh sách số đếm khi chốt ca chờ xác nhận, nút xác nhận, chênh quy ra tiền chỉ cho việc 14); TT-SCR-002 (bảng số lượng: bán ra, đã dùng, còn lại, số đếm, chênh, lý do; nhắc món Chờ pha; nhắc nguyên liệu chưa đếm, không chặn; phần số lượng trong báo cáo ca); TT-SCR-003 (nhân viên chỉ xem số lượng đã bán và doanh thu); DON-SCR-006 (bỏ trường hợp ẩn tiền mặt dự kiến: mọi người xem); CA-SCR-005 có thêm loại lý do "chênh số đếm khi chốt ca". Chữ "Giá gốc món tặng" ở báo cáo ngày đổi thành "Tổng giá niêm yết món tặng". Số màn vẫn 24.
+- Bản 0.12 (chủ quán trả lời trong chat 2026-12-07: DOC-04 câu 46–48, DOC-06 câu 19, 20): KHO-SCR-001 phiếu cũ có cột "Hàng của dòng" (đã dùng hay chưa); dòng đã dùng thì nút Sửa tổng tiền khoá và hiện "Hàng của dòng này đã được dùng, không sửa được tổng tiền."; sửa xong báo giá lô đã tính lại (dữ liệu giả: phiếu 02/12 đã dùng, phiếu 06/12 chưa dùng). TT-SCR-002: còn món Chờ pha thì khung báo chặn thay cho lời nhắc, ô số đếm khoá, bấm Chốt ca báo lỗi; bản phác có nút "Giả lập: đã pha xong hết" để thử tiếp. Số màn vẫn 24.
+- Bản 0.13 (chủ quán quyết sửa trong chat 2026-12-08: "quyết sửa doc 6 và 19", khớp DOC-07 đã duyệt, mục 7 câu 1, 2, 4, 5, 6, 52, 61, 68, 71, 77, 88, 91): DON-SCR-001 nút Báo hết mọi người đăng nhập đều thấy (CR-013, MENU-AC-058), nút Mở bán lại trong hộp chỉ người có quyền; thêm chữ thông báo MENU-SCR-002 (thiếu bước làm, nguyên liệu ngoài danh mục, tên nguyên liệu trùng, tuỳ chọn sai số), TT-SCR-001 (không đồng ý, tự duyệt), CA-SCR-006 (mật khẩu mới sai), KHO-SCR-001, 002, 003 ("Số không hợp lệ."); CA-SCR-001 trống mật khẩu hoặc người chịu trách nhiệm thì nút Mở ca mờ; việc riêng quản trị ngoài cấp quyền báo "Chỉ Quản trị làm được việc này." (CA-SCR-002, DON-SCR-005, TT-SCR-004). Số màn vẫn 24.
+- Công tắc vai (bản 0.11): menu bên trái (hoặc nút Menu ở màn hẹp) có ô chọn "Vai đang xem": Nhân viên (không có việc 14, không có việc 16) · Nhân viên có việc 14 (thấy tiền vốn, chưa có việc 16) · Quản trị (thấy tất cả). Mở thẳng một vai bằng địa chỉ `index.html?vai=nv`, `?vai=v14`, `?vai=qt` (thêm `#ID` để vào màn). Công tắc chỉ để xem thử hai chế độ; bản thật theo quyền thật ở CA-SCR-003. Bản 0.13: hai vai nhân viên chưa có việc 4 nên hộp Báo hết không hiện nút Mở bán lại; màn chỉ quản trị dùng hiện dòng từ chối khi xem ở vai nhân viên.
 - Lý do (chat 2026-12-04, theo CA-BR-005): chọn bằng ô từ danh sách quản trị cấu hình, ô Khác thì nhập. Ô lý do và nút chỉ hiện hoặc mở khi cần (lệch tiền, trả sau, tặng, thiếu nguyên liệu).
 - Nơi lưu: [tai-lieu/prototype/index.html](prototype/index.html), mở bằng trình duyệt; một file, mỗi màn hình có địa chỉ `#ID`.
 
@@ -32,28 +39,28 @@
 | ID | Tên màn hình | Mục đích | Tác nhân | Ưu tiên (MoSCoW) | File / Link bản vẽ | Trace | Duyệt |
 |---|---|---|---|---|---|---|---|
 | CA-SCR-001 | Mở ca | Đăng nhập bằng tài khoản, mật khẩu và mở ca | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#CA-SCR-001) | CA-UC-001 |  |
-| DON-SCR-001 | Bán hàng | Ghi đơn tại quán hoặc mang đi | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#DON-SCR-001) | DON-UC-001 |  |
+| DON-SCR-001 | Bán hàng | Ghi đơn tại quán (một hoặc nhiều bàn; bàn có khách thì chọn nhóm) hoặc mang đi; đánh dấu từng nhóm về | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#DON-SCR-001) | DON-UC-001, DON-UC-003 |  |
 | DON-SCR-002 | Thu tiền (hộp nổi) | Thu tiền mặt, chuyển khoản, kết hợp hoặc trả sau (hộp nổi trên DON-SCR-001) | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#DON-SCR-002) | DON-UC-001 |  |
 | DON-SCR-003 | Hàng chờ pha | Xem công thức, đánh dấu món xong, ghi làm lại, lỗi tạm thời (hộp nổi trên DON-SCR-001) | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#DON-SCR-003) | DON-UC-002 |  |
 | DON-SCR-004 | Chọn cho món | Chọn đường, đá, topping, ghi chú riêng cho từng món (hộp nổi trên DON-SCR-001) | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#DON-SCR-004) | DON-UC-001 |  |
 | DON-SCR-005 | Mẫu phiếu in | Sửa chữ cố định của hoá đơn và phiếu pha | ACT-001 | Must | [bản vẽ](prototype/index.html#DON-SCR-005) | DON-UC-006 |  |
-| DON-SCR-006 | Tổng quan quán | Xem cùng lúc: 12 bàn có khách hay trống, đơn chờ pha, đơn chưa thu, ca, quỹ, món và nguyên liệu cần chú ý | ACT-001, ACT-002 | Should (đề xuất nâng Must, CR-025) | [bản vẽ](prototype/index.html#DON-SCR-006) | DON-UC-003 |  |
+| DON-SCR-006 | Tổng quan quán | Màn chỉ xem: 12 bàn (trống hay có khách, giờ vào, thời gian ngồi, tiền), đơn chờ pha, đơn chưa thu, ca đang mở và tiền mặt dự kiến, món đang hết, nguyên liệu sắp hết | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#DON-SCR-006) | DON-UC-007, DON-UC-003 |  |
 | CA-SCR-002 | Tài khoản | Quản trị tạo, khoá tài khoản, đặt lại mật khẩu | ACT-001 | Must | [bản vẽ](prototype/index.html#CA-SCR-002) | CA-UC-003 |  |
-| CA-SCR-003 | Quyền của nhân viên | Cấp, thu hồi từng quyền (hộp nổi trên CA-SCR-002) | ACT-001 | Must | [bản vẽ](prototype/index.html#CA-SCR-003) | CA-UC-006 |  |
+| CA-SCR-003 | Quyền của nhân viên | Cấp, thu hồi từng quyền (hộp nổi trên CA-SCR-002) | Cấp, thu hồi từng quyền, gồm việc 14 "xem tiền vốn" (mặc định không tích; hộp nổi trên CA-SCR-002) | Must | [bản vẽ](prototype/index.html#CA-SCR-003) | CA-UC-006 |  |
 | CA-SCR-004 | Lịch sử thao tác | Tra ai làm gì, lúc nào | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Must | [bản vẽ](prototype/index.html#CA-SCR-004) | CA-UC-004 |  |
 | CA-SCR-005 | Danh sách lý do | Cấu hình lý do theo loại thao tác | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Must | [bản vẽ](prototype/index.html#CA-SCR-005) | CA-UC-005 |  |
 | CA-SCR-006 | Đổi mật khẩu | Người dùng tự đổi mật khẩu của mình (hộp nổi trên DON-SCR-001) | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#CA-SCR-006) | CA-UC-001 |  |
-| KHO-SCR-001 | Nhập hàng | Ghi phiếu nhập | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Must | [bản vẽ](prototype/index.html#KHO-SCR-001) | KHO-UC-001 |  |
-| KHO-SCR-002 | Hao hụt, dùng thêm | Ghi lượng mất hoặc dùng ngoài công thức (hộp nổi trên DON-SCR-001) | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#KHO-SCR-002) | KHO-UC-003 |  |
-| KHO-SCR-003 | Đối soát | Đếm thực và điều chỉnh tồn | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Must | [bản vẽ](prototype/index.html#KHO-SCR-003) | KHO-UC-004 |  |
+| KHO-SCR-001 | Nhập hàng | Ghi phiếu nhập | Ghi phiếu nhập: chỉ số lượng và tổng tiền, đơn giá chỉ hiện cho quản trị và việc 14; xem lại phiếu cũ, sửa tổng tiền bằng dòng điều chỉnh kèm lý do khi lô chưa được dùng (đã dùng thì khoá nút) | Must | [bản vẽ](prototype/index.html#KHO-SCR-001) | KHO-UC-001 |  |
+| KHO-SCR-002 | Hao hụt, dùng thêm | Ghi lượng mất hoặc dùng ngoài công thức (hộp nổi trên DON-SCR-001) | Ghi lượng mất hoặc dùng ngoài công thức; cột giá trị chỉ hiện cho quản trị và việc 14 (hộp nổi trên DON-SCR-001) | Must | [bản vẽ](prototype/index.html#KHO-SCR-002) | KHO-UC-003 |  |
+| KHO-SCR-003 | Đối soát | Đếm thực và điều chỉnh tồn | Đếm thực và điều chỉnh tồn; xác nhận số đếm khi chốt ca (việc 9); chênh quy ra tiền chỉ hiện cho quản trị và việc 14 | Must | [bản vẽ](prototype/index.html#KHO-SCR-003) | KHO-UC-004 |  |
 | KHO-SCR-004 | Mức cho phép | Đặt cách kiểm soát và mức theo nhóm hoặc nguyên liệu | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Must | [bản vẽ](prototype/index.html#KHO-SCR-004) | KHO-UC-008 |  |
 | KHO-SCR-005 | Báo cuối ngày | Báo nguyên liệu tự kiểm soát (hộp nổi trên DON-SCR-001) | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#KHO-SCR-005) | KHO-UC-009 |  |
 | MENU-SCR-001 | Món và giá | Thêm, sửa, tạm ngừng món | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Must | [bản vẽ](prototype/index.html#MENU-SCR-001) | MENU-UC-001 |  |
 | MENU-SCR-002 | Công thức món | Định lượng, các bước, tuỳ chọn gia giảm (hộp nổi trên MENU-SCR-001) | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Must | [bản vẽ](prototype/index.html#MENU-SCR-002) | MENU-UC-002 |  |
 | MENU-SCR-003 | Báo hết | Báo hết món, nguyên liệu và mở bán lại (hộp nổi trên DON-SCR-001) | Báo hết: mọi người đăng nhập; mở bán lại: quản trị hoặc người có quyền (CA-BR-006) | Must | [bản vẽ](prototype/index.html#MENU-SCR-003) | MENU-UC-005 |  |
 | TT-SCR-001 | Ghi khoản chi | Ghi tiền chi từ quỹ ca (hộp nổi trên DON-SCR-001) | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#TT-SCR-001) | TT-UC-001 |  |
-| TT-SCR-002 | Chốt ca | Đếm tiền, đối soát quỹ, đóng ca (hộp nổi trên DON-SCR-001) | ACT-001, ACT-002 | Must | [bản vẽ](prototype/index.html#TT-SCR-002) | TT-UC-002 |  |
-| TT-SCR-003 | Báo cáo ngày | Xem số liệu cả ngày, gộp các ca đã chốt | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Must | [bản vẽ](prototype/index.html#TT-SCR-003) | TT-UC-004 |  |
+| TT-SCR-002 | Chốt ca | Đếm tiền, đối soát quỹ, đóng ca (hộp nổi trên DON-SCR-001) | Đếm tiền, đối soát quỹ; đếm nguyên liệu ở bảng số lượng (không có số tiền nào; còn món Chờ pha thì không cho đếm và chốt ca); đóng ca (hộp nổi trên DON-SCR-001) | Must | [bản vẽ](prototype/index.html#TT-SCR-002) | TT-UC-002 |  |
+| TT-SCR-003 | Báo cáo ngày | Xem số liệu cả ngày, gộp các ca đã chốt | Xem số liệu cả ngày, gộp các ca đã chốt; mọi người xem số lượng đã bán và doanh thu, phần còn lại cần việc 16 | Mọi người đăng nhập (số lượng đã bán, doanh thu); ACT-001 hoặc nhân viên được cấp việc 16 (phần còn lại) | [bản vẽ](prototype/index.html#TT-SCR-003) | TT-UC-004 |  |
 | TT-SCR-004 | Tài khoản nhận chuyển khoản | Khai tối đa 3 tài khoản nhận tiền (hộp nổi trên CA-SCR-002) (hộp nổi trên CA-SCR-002) | ACT-001 | Must | [bản vẽ](prototype/index.html#TT-SCR-004) | TT-UC-005 |  |
 
 ### Bảng phủ use case
@@ -75,17 +82,25 @@
 | CA-UC-006 | 4 | CA-SCR-003 |
 | DON-UC-001 | 1 | DON-SCR-001 |
 | DON-UC-001 | 2 | DON-SCR-001 |
+| DON-UC-001 | AF-10 | DON-SCR-001 |
 | DON-UC-001 | 4 | DON-SCR-002 |
 | DON-UC-001 | 5 | DON-SCR-002 |
 | DON-UC-001 | 7 | DON-SCR-002 |
 | DON-UC-002 | 2 | DON-SCR-003 |
 | DON-UC-002 | 5 | DON-SCR-003 |
+| DON-UC-003 | 3 | DON-SCR-006 |
+| DON-UC-003 | AF-1 | DON-SCR-001 |
 | DON-UC-006 | 1 | DON-SCR-005 |
 | DON-UC-006 | 3 | DON-SCR-005 |
 | DON-UC-006 | 5 | DON-SCR-005 |
+| DON-UC-007 | 1 | DON-SCR-001 |
+| DON-UC-007 | AF-1 | DON-SCR-006 |
+| DON-UC-007 | AF-2 | DON-SCR-006 |
 | KHO-UC-001 | 1 | KHO-SCR-001 |
 | KHO-UC-001 | 2 | KHO-SCR-001 |
 | KHO-UC-001 | 5 | KHO-SCR-001 |
+| KHO-UC-001 | AF-4 | KHO-SCR-001 |
+| KHO-UC-001 | EF-3 | KHO-SCR-001 |
 | KHO-UC-003 | 1 | KHO-SCR-002 |
 | KHO-UC-003 | 2 | KHO-SCR-002 |
 | KHO-UC-003 | 3 | KHO-SCR-002 |
@@ -93,6 +108,7 @@
 | KHO-UC-004 | 3 | KHO-SCR-003 |
 | KHO-UC-004 | 6 | KHO-SCR-003 |
 | KHO-UC-004 | 7 | KHO-SCR-003 |
+| KHO-UC-004 | AF-4 | KHO-SCR-003 |
 | KHO-UC-008 | 1 | KHO-SCR-004 |
 | KHO-UC-008 | 3 | KHO-SCR-004 |
 | KHO-UC-008 | 5 | KHO-SCR-004 |
@@ -111,8 +127,17 @@
 | TT-UC-001 | 4 | TT-SCR-001 |
 | TT-UC-002 | 1 | TT-SCR-002 |
 | TT-UC-002 | 4 | TT-SCR-002 |
+| TT-UC-002 | 5a | TT-SCR-002 |
+| TT-UC-002 | 5b | TT-SCR-002 |
+| TT-UC-002 | 5c | TT-SCR-002 |
+| TT-UC-002 | 5d | TT-SCR-002 |
+| TT-UC-002 | 5e | TT-SCR-002 |
 | TT-UC-002 | 6 | TT-SCR-002 |
+| TT-UC-002 | AF-5 | TT-SCR-002 |
+| TT-UC-002 | AF-6 | TT-SCR-002 |
+| TT-UC-002 | EF-4 | TT-SCR-002 |
 | TT-UC-004 | 1 | TT-SCR-003 |
+| TT-UC-004 | AF-3 | TT-SCR-003 |
 | TT-UC-005 | 1 | TT-SCR-004 |
 | TT-UC-005 | 3 | TT-SCR-004 |
 | TT-UC-005 | 5 | TT-SCR-004 |
@@ -239,6 +264,7 @@ flowchart LR
   DONSCR004["DON-SCR-004 Chọn cho món"] -- "Xoá dòng" --> DONSCR001["DON-SCR-001 Bán hàng"]
   DONSCR006["DON-SCR-006 Tổng quan quán"] -- "Ghi đơn cho bàn" --> DONSCR001["DON-SCR-001 Bán hàng"]
   DONSCR006["DON-SCR-006 Tổng quan quán"] -- "Mở Chờ pha" --> DONSCR003["DON-SCR-003 Hàng chờ pha"]
+  DONSCR006["DON-SCR-006 Tổng quan quán"] -- "Về Bán hàng" --> DONSCR001["DON-SCR-001 Bán hàng"]
   CASCR002["CA-SCR-002 Tài khoản"] -- "Phân quyền" --> CASCR003["CA-SCR-003 Quyền của nhân viên"]
   CASCR002["CA-SCR-002 Tài khoản"] -- "Tài khoản nhận chuyển khoản" --> TTSCR004["TT-SCR-004 Tài khoản nhận chuyển khoản"]
   CASCR003["CA-SCR-003 Quyền của nhân viên"] -- "Lưu quyền" --> CASCR002["CA-SCR-002 Tài khoản"]
@@ -246,6 +272,8 @@ flowchart LR
   MENUSCR001["MENU-SCR-001 Món và giá"] -- "Công thức" --> MENUSCR002["MENU-SCR-002 Công thức món"]
   MENUSCR002["MENU-SCR-002 Công thức món"] -- "Quay lại" --> MENUSCR001["MENU-SCR-001 Món và giá"]
   TTSCR002["TT-SCR-002 Chốt ca"] -- "Chốt ca" --> CASCR001["CA-SCR-001 Mở ca"]
+  TTSCR002["TT-SCR-002 Chốt ca"] -- "Mở Chờ pha" --> DONSCR003["DON-SCR-003 Hàng chờ pha"]
+  TTSCR002["TT-SCR-002 Chốt ca"] -- "Báo ngay" --> KHOSCR005["KHO-SCR-005 Báo cuối ngày"]
   TTSCR004["TT-SCR-004 Tài khoản nhận chuyển khoản"] -- "Đóng" --> CASCR002["CA-SCR-002 Tài khoản"]
   CASCR001["CA-SCR-001 Mở ca"] -- "Menu Bán hàng" --> DONSCR006["DON-SCR-006 Tổng quan quán"]
   CASCR001["CA-SCR-001 Mở ca"] -- "Menu Bán hàng" --> DONSCR003["DON-SCR-003 Hàng chờ pha"]
@@ -274,8 +302,8 @@ flowchart LR
 | Trường (nhãn hiển thị) | Kiểu | Bắt buộc | Giới hạn / Định dạng | Quy tắc (BR) |
 |---|---|---|---|---|
 | Tên tài khoản | Chữ không dấu và số, tự viết hoa | Có | 4–20 ký tự (gồm mốc), không khoảng trắng | CA-BR-008 |
-| Mật khẩu | Ẩn ký tự, nút con mắt để xem / ẩn | Có | 6–50 ký tự (gồm mốc) | CA-BR-008 |
-| Người chịu trách nhiệm ca | Chọn nhiều | Có | Ít nhất 1 người | CA-BR-002 |
+| Mật khẩu | Ẩn ký tự, nút con mắt để xem / ẩn | Có | 6–50 ký tự (gồm mốc); trống thì nút Mở ca mờ, không hiện chữ, không tính là một lần sai | CA-BR-008, CA-FR-001 |
+| Người chịu trách nhiệm ca | Chọn nhiều | Có | Ít nhất 1 người; bỏ hết thì nút Mở ca mờ, không hiện chữ | CA-BR-002, CA-FR-006 |
 | Tiền mặt đầu ca | Số tiền (đ) | Có | Số nguyên không âm | TT-BR-004 |
 | Lý do lệch tiền đầu ca | Chọn danh sách | Khi khác ca trước | Theo cài đặt bắt buộc | CA-BR-005 |
 | Ô chọn lý do | Ô chọn theo danh sách cấu hình, thêm ô Khác; chọn Khác thì hiện ô nhập | Theo cài đặt từng loại | Khác: phải nhập; chưa đủ thì nút xác nhận mờ | CA-BR-005 |
@@ -303,13 +331,15 @@ flowchart LR
 | Trường (nhãn hiển thị) | Kiểu | Bắt buộc | Giới hạn / Định dạng | Quy tắc (BR) |
 |---|---|---|---|---|
 | Hình thức | Tại quán / Mang đi | Có | Chỉ bán hình thức có giá | MENU-BR-001 |
-| Số bàn | Chọn 1–12 | Khi tại quán |  | DON-BR-003 |
+| Số bàn | Ô chọn 1–12, chọn một hoặc nhiều bàn (nhóm đông ghép bàn) | Khi tại quán | Ít nhất 1 bàn | DON-BR-003, DON-BR-010 |
 | Món, số lượng | Bấm chọn | Có | Món phải có công thức, chưa báo hết | MENU-BR-002, MENU-BR-007 |
 | Tuỳ chọn gia giảm | Chọn theo món | Không | Không chọn thì dùng mặc định | MENU-BR-006 |
 | Tặng | Đánh dấu dòng + loại tặng | Không | Giá 0đ, bắt buộc loại tặng | DON-BR-006 |
 | Thiếu nguyên liệu | Ghi trên dòng món | Không | Khách đồng ý mới bán | DON-BR-008 |
 | Ô chọn lý do | Ô chọn theo danh sách cấu hình, thêm ô Khác; chọn Khác thì hiện ô nhập | Theo cài đặt từng loại | Khác: phải nhập; chưa đủ thì nút xác nhận mờ | CA-BR-005 |
-| Ô bàn | Ô chọn; bàn đang có khách được tô màu và ghi số phút | — | Cùng dữ liệu với DON-SCR-006 | DON-BR-003 |
+| Ô bàn | Ô chọn; bàn đang có khách được tô màu và ghi số phút ngồi | — | Cùng dữ liệu với DON-SCR-006 (DON-FR-068) | DON-BR-010 |
+| Chọn nhóm khi bàn có khách | Ô chọn một: gọi thêm cho nhóm đang ngồi (hiện bàn, giờ vào, số phút) hoặc nhóm mới ngồi chung | Khi bàn đã chọn đang có khách | Bàn chỉ có một nhóm thì chọn sẵn "gọi thêm" (đề xuất, DOC-05 câu 36); nhóm mới có giờ vào riêng | DON-BR-010 |
+| Danh sách nhóm của bàn | Chỉ xem: đơn và tiền từng nhóm, nút "Nhóm (tên) về" | — | Hiện khi bàn đã chọn đang có khách | DON-BR-010 |
 
 **Hành động**
 
@@ -318,7 +348,7 @@ flowchart LR
 | Bấm món / bấm dòng đơn | ACT-001, ACT-002 | Mở hộp chọn cho riêng món đó | DON-SCR-004 |
 | Thu tiền | ACT-001, ACT-002 | Mở hộp thu tiền | DON-SCR-002 |
 | Chờ pha | ACT-001, ACT-002 | Mở hộp hàng chờ | DON-SCR-003 |
-| Báo hết | Người có quyền | Mở hộp | MENU-SCR-003 |
+| Báo hết | ACT-001, ACT-002 (mọi người đăng nhập, không cần quyền; CR-013) | Mở hộp Báo hết; trong hộp, nút Mở bán lại chỉ hiện cho quản trị hoặc người có quyền | MENU-SCR-003 |
 | Ghi chi | ACT-001, ACT-002 | Mở hộp | TT-SCR-001 |
 | Hao hụt | ACT-001, ACT-002 | Mở hộp | KHO-SCR-002 |
 | Báo cuối ngày | ACT-001, ACT-002 | Mở hộp | KHO-SCR-005 |
@@ -326,6 +356,7 @@ flowchart LR
 | Huỷ đơn | ACT-001, ACT-002 | Chọn lý do, ghi Đã huỷ | DON-SCR-001 |
 | Đổi mật khẩu | ACT-001, ACT-002 | Mở hộp | CA-SCR-006 |
 | Tổng quan | ACT-001, ACT-002 | Mở màn Tổng quan quán | DON-SCR-006 |
+| Nhóm (tên) về | ACT-001, ACT-002 | Ghi giờ ra cho nhóm; bàn chỉ Trống khi không còn nhóm nào chưa về; còn đơn chưa thu thì chặn (đề xuất, DOC-05 câu 35) | DON-SCR-001 |
 
 **Thông báo**
 
@@ -336,6 +367,11 @@ flowchart LR
 | Món đã báo hết | Món đang báo hết. | lỗi | MENU-BR-007 |
 | Nguyên liệu đã báo hết | Thiếu nguyên liệu. Hỏi khách trước khi bán. | cảnh báo | DON-BR-008 |
 | Mất internet | Mất mạng: đơn lưu trên máy quầy, chờ đồng bộ. | cảnh báo | DON-UC-001 AF-2 |
+| Chưa chọn bàn (tại quán) | Chọn ít nhất một bàn. | cảnh báo | DON-UC-001 bước 1 |
+| Bàn có khách, chưa chọn nhóm | Bàn đang có khách. Chọn gọi thêm cho một nhóm hoặc nhóm mới ngồi chung. | cảnh báo | DON-UC-001 AF-10 (đề xuất, DOC-06 DON-FR-056) |
+| Nhóm về còn đơn chưa thu | Bàn còn đơn chưa thu tiền. Thu tiền trước khi đánh dấu trống. | cảnh báo | DON-BR-002, DON-FR-069 |
+| Nhóm về, bàn trống | Bàn (số) đã trống. Đã ghi giờ ra. | thành công | DON-UC-003 bước 4 |
+| Nhóm về, bàn còn nhóm khác | Nhóm (tên) đã về. Đã ghi giờ ra. Bàn (số) vẫn còn nhóm khác. | thành công | DON-UC-003 AF-1 (đề xuất) |
 
 ### DON-SCR-002 — Thu tiền (hộp nổi)
 
@@ -450,33 +486,46 @@ flowchart LR
 | Khi nào | Nội dung hiển thị | Loại | Quy tắc (BR) / Luồng (UC) |
 |---|---|---|---|
 | Lưu xong | Đã lưu mẫu. Áp cho phiếu in từ bây giờ. | thành công | DON-BR-009 |
+| Không phải quản trị | Chỉ Quản trị làm được việc này. | lỗi | CA-BR-007, CA-FR-034 |
 
 ### DON-SCR-006 — Tổng quan quán
+
+Màn chỉ xem (DON-FR-066): số liệu không sửa được ở đây; chỉ khung chi tiết của một bàn có nút ghi đơn và đánh dấu nhóm về (DON-FR-067).
 
 **Trường dữ liệu**
 
 | Trường (nhãn hiển thị) | Kiểu | Bắt buộc | Giới hạn / Định dạng | Quy tắc (BR) |
 |---|---|---|---|---|
-| Bàn 1–12 | Ô bấm, tô màu theo trạng thái: Trống / Có khách | — | Hiện giờ vào, thời gian ngồi, số tiền các đơn của bàn; chỉ trong phần mềm của quán | DON-BR-003 |
-| Số liệu nhanh | Chỉ xem | — | Đơn chờ pha, đơn chưa thu, ca đang mở, tiền mặt dự kiến, món đang hết, nguyên liệu sắp hết | DON-BR-002, MENU-BR-007 |
-| Cần chú ý | Danh sách | — | Món hết, nguyên liệu sắp hết, chưa báo cuối ngày, đơn trả sau chưa thu | KHO-BR-017 |
+| Bàn 1–12 | Ô bấm, tô màu: Trống / Có khách | — | Bàn có khách ghi số nhóm, giờ vào, thời gian ngồi (từ giờ vào sớm nhất của nhóm còn ngồi), tiền các đơn của bàn, tách phần chưa thu; chỉ trong phần mềm của quán (đề xuất, DOC-04 câu 45) | DON-BR-010 |
+| Chi tiết bàn | Chỉ xem, hiện khi bấm một bàn | — | Các nhóm đang ngồi (giờ vào, đơn, tiền), nhóm đã về (giờ ra) | DON-BR-010 |
+| Chờ pha | Chỉ xem | — | Số đơn và số món đang chờ pha | DON-FR-061 |
+| Chưa thu | Chỉ xem | — | Số đơn và tổng tiền còn phải thu của ca đang mở (Chờ thanh toán, trả sau) | DON-BR-002 |
+| Ca đang mở | Chỉ xem | — | Người chịu trách nhiệm, giờ mở; chưa mở ca thì ghi "Chưa mở ca" | CA-BR-004 |
+| Tiền mặt dự kiến | Chỉ xem | — | Đầu ca + thu tiền mặt − chi tiền mặt tới lúc xem; mọi người đang đăng nhập đều xem, không có trường hợp ẩn (DOC-05 câu 34; CR-026) | TT-BR-004, DON-FR-063 |
+| Món đang hết | Danh sách | — | Món và nguyên liệu đang báo hết | MENU-BR-007 |
+| Nguyên liệu sắp hết | Danh sách | — | Từ cảnh báo của KHO-UC-005; chưa có thì để trống | KHO-BR-013 |
 
 **Hành động**
 
 | Hành động | Ai được thấy | Kết quả | Đi tới |
 |---|---|---|---|
-| Bấm một bàn | ACT-001, ACT-002 | Hiện đơn của bàn | DON-SCR-006 |
-| Ghi đơn cho bàn | ACT-001, ACT-002 | Mở màn Bán hàng với bàn đã chọn | DON-SCR-001 |
-| Khách về, bàn trống | ACT-001, ACT-002 | Đánh dấu trống, ghi giờ ra | DON-SCR-006 |
-| Mở Chờ pha | ACT-001, ACT-002 | Mở hộp hàng chờ | DON-SCR-003 |
+| Bấm một bàn | ACT-001, ACT-002 | Hiện nhóm và đơn của bàn | DON-SCR-006 |
+| Ghi đơn cho bàn | ACT-001, ACT-002 | Mở màn Bán hàng với bàn đã chọn sẵn | DON-SCR-001 |
+| Nhóm (tên) về | ACT-001, ACT-002 | Ghi giờ ra cho nhóm; bàn chỉ Trống khi không còn nhóm nào chưa về | DON-SCR-006 |
+| Mở lại (nhóm về nhầm) | ACT-001, ACT-002 (mọi nhân viên, không cần cấp quyền) | Chọn lý do theo danh sách; nhóm ngồi lại, giữ giờ ra cũ trong nhật ký (DOC-05 câu 37) | DON-SCR-006 |
+| Mở Chờ pha | ACT-001, ACT-002 | Mở màn hàng chờ pha | DON-SCR-003 |
+| Về Bán hàng | ACT-001, ACT-002 | Mở màn Bán hàng | DON-SCR-001 |
 
 **Thông báo**
 
 | Khi nào | Nội dung hiển thị | Loại | Quy tắc (BR) / Luồng (UC) |
 |---|---|---|---|
 | Bàn trống | Bàn (số) trống. | thành công | DON-UC-003 |
-| Đánh dấu trống | Bàn (số) đã trống. Đã ghi giờ ra. | thành công | DON-UC-003 |
-| Bàn chưa thu | Bàn còn đơn chưa thu tiền. Thu tiền trước khi đánh dấu trống. | cảnh báo | DON-BR-002 |
+| Nhóm về, bàn trống | Bàn (số) đã trống. Đã ghi giờ ra. | thành công | DON-UC-003 bước 4 |
+| Nhóm về, bàn còn nhóm khác | Nhóm (tên) đã về. Đã ghi giờ ra. Bàn (số) vẫn còn nhóm khác. | thành công | DON-UC-003 AF-1 (đề xuất) |
+| Nhóm về còn đơn chưa thu | Bàn còn đơn chưa thu tiền. Thu tiền trước khi đánh dấu trống. | cảnh báo | DON-BR-002, DON-FR-069 |
+| Chưa mở ca | Chưa mở ca. | cảnh báo | DON-FR-063 |
+| Mở lại nhóm | Đã mở lại nhóm (tên). | cảnh báo | DON-FR-070 |
 
 ### CA-SCR-002 — Tài khoản
 
@@ -508,14 +557,14 @@ flowchart LR
 |---|---|---|---|
 | Sai quy tắc | Tên 4–20 chữ không dấu hoặc số; mật khẩu 6–50 ký tự và hai lần phải khớp. | lỗi | CA-BR-008 |
 | Khoá quản trị cuối | Phải còn ít nhất một Quản trị. | lỗi | CA-UC-003 EF-3 |
+| Không phải quản trị | Chỉ Quản trị làm được việc này. | lỗi | CA-BR-007, CA-FR-034 |
 
 ### CA-SCR-003 — Quyền của nhân viên
 
-**Trường dữ liệu**
-
 | Trường (nhãn hiển thị) | Kiểu | Bắt buộc | Giới hạn / Định dạng | Quy tắc (BR) |
 |---|---|---|---|---|
-| Từng quyền | Bật / tắt | Không | Không có các việc cấm cấp | CA-BR-006, CA-BR-007 |
+| Từng quyền | Bật / tắt | Không | Không có các việc cấm cấp; tài khoản mới chưa có quyền nào | CA-BR-006, CA-BR-007 |
+| Xem tiền vốn (việc 14) | Bật / tắt, đặt riêng trong một khung có chú thích | Không | Mặc định tắt. Chú thích: giá nhập đã lưu (đơn giá, giá lô, tiền phiếu nhập cũ), giá vốn món, lãi gộp, tiền nguyên liệu, chênh đối soát quy ra tiền, báo cáo tiền vốn; người được cấp thấy toàn bộ tiền vốn ở mọi màn | CA-BR-003, CA-BR-010, CA-FR-031, CA-FR-036 |
 
 **Hành động**
 
@@ -527,7 +576,8 @@ flowchart LR
 
 | Khi nào | Nội dung hiển thị | Loại | Quy tắc (BR) / Luồng (UC) |
 |---|---|---|---|
-| Không phải quản trị | Chỉ Quản trị được cấp quyền. | lỗi | CA-BR-007 |
+| Không phải quản trị (cấp, thu hồi quyền) | Chỉ Quản trị được cấp quyền. | lỗi | CA-BR-007, CA-FR-034 |
+| Bật việc 14 | Nhân viên (tên) sẽ thấy giá nhập, giá vốn, lãi gộp và mọi số tiền vốn ở mọi màn. | cảnh báo | CA-BR-010, CA-UC-006 bước 2 (câu chữ: đề xuất) |
 | Lưu xong | Đã lưu quyền. | thành công | CA-BR-006 |
 
 ### CA-SCR-004 — Lịch sử thao tác
@@ -581,7 +631,7 @@ flowchart LR
 | Trường (nhãn hiển thị) | Kiểu | Bắt buộc | Giới hạn / Định dạng | Quy tắc (BR) |
 |---|---|---|---|---|
 | Mật khẩu cũ | Ẩn ký tự, có nút con mắt | Có | Phải đúng (đề xuất) | CA-BR-009 |
-| Mật khẩu mới, nhập lại | Ẩn ký tự, có nút con mắt | Có | 6–50 ký tự (gồm mốc), hai lần khớp | CA-BR-008, CA-BR-009 |
+| Mật khẩu mới, nhập lại | Ẩn ký tự, có nút con mắt | Có | 6–50 ký tự (gồm mốc), hai lần khớp; được trùng mật khẩu cũ | CA-BR-008, CA-BR-009 |
 
 **Hành động**
 
@@ -594,24 +644,34 @@ flowchart LR
 | Khi nào | Nội dung hiển thị | Loại | Quy tắc (BR) / Luồng (UC) |
 |---|---|---|---|
 | Mật khẩu cũ sai | Mật khẩu cũ không đúng. | lỗi | CA-BR-009 |
+| Mật khẩu mới sai độ dài hoặc nhập lại không khớp | Mật khẩu 6–50 ký tự và hai lần phải khớp. | lỗi | CA-BR-008, CA-FR-009 |
 | Đổi xong | Đã đổi mật khẩu. | thành công | CA-BR-009 |
 
 ### KHO-SCR-001 — Nhập hàng
 
-**Trường dữ liệu**
-
 | Trường (nhãn hiển thị) | Kiểu | Bắt buộc | Giới hạn / Định dạng | Quy tắc (BR) |
 |---|---|---|---|---|
 | Ngày, nơi mua | Ngày, chữ | Có |  | CA-BR-001 |
+| Mặt hàng | Ô chọn một | Có | Mặt hàng đã khai | KHO-BR-004 |
 | Số lượng theo đơn vị mua | Số | Có | Số dương; có quy đổi | KHO-BR-004 |
 | Số trái, tổng kg (trái cây) | Số | Khi là trái cây |  | KHO-BR-005 |
-| Tổng tiền | Số tiền (đ) | Có | Số dương | MENU-BR-004 |
+| Tổng tiền đã trả | Số tiền (đ) | Có | Số dương; người có việc 8 chỉ nhập số lượng và tổng tiền | MENU-BR-004, CA-BR-010 |
+| Quy đổi | Chỉ xem | — | Lượng quy đổi về đơn vị gốc, hiện cho mọi người nhập | KHO-BR-004, KHO-FR-006 |
+| Hệ số quy đổi (khi đơn vị mua chưa có quy đổi) | Số: 1 đơn vị mua = (số) đơn vị gốc | Khi khai | Lớn hơn 0; quản trị hoặc người có việc 6 | KHO-BR-004, KHO-FR-005 |
+| Đơn giá theo đơn vị gốc | Chỉ xem, cột và dòng xem trước | — | Chỉ quản trị và người có việc 14; người khác không thấy | CA-BR-010, KHO-FR-006, CA-FR-036 |
+| Phiếu cũ | Chỉ xem, mở bằng nút Xem phiếu cũ | — | Mặt hàng, số lượng, đơn vị mua, tổng tiền đã trả từng dòng, hàng của dòng đã dùng hay chưa; đơn giá chỉ cho việc 14 | KHO-BR-001, KHO-FR-057 |
+| Tổng tiền mới | Số tiền (đ) | Có, khi sửa | Số dương; chỉ khi lô của dòng chưa được dùng; ghi bằng dòng điều chỉnh, không sửa dòng cũ; giá lô tính lại | KHO-BR-001, KHO-FR-010, KHO-FR-057 |
+| Ô chọn lý do (sửa tổng tiền) | Ô chọn theo danh sách cấu hình loại "Điều chỉnh kho", thêm ô Khác; chọn Khác thì hiện ô nhập | Có | Chưa chọn lý do hoặc Khác chưa nhập thì nút ghi mờ, không hiện chữ | CA-BR-005, KHO-FR-010 |
 
 **Hành động**
 
 | Hành động | Ai được thấy | Kết quả | Đi tới |
 |---|---|---|---|
+| Thêm dòng | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Thêm một dòng vào phiếu đang ghi | KHO-SCR-001 |
 | Xác nhận phiếu | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Ghi lô, chỉ ghi thêm | KHO-SCR-001 |
+| Xem phiếu cũ | Người có việc 8 | Hiện phiếu nhập cũ (không đơn giá nếu không có việc 14) | KHO-SCR-001 |
+| Sửa tổng tiền | Người có việc 8; nút khoá khi lô của dòng đã được dùng | Mở khung nhập tổng tiền mới và lý do | KHO-SCR-001 |
+| Ghi dòng điều chỉnh | Người có việc 8 | Ghi dòng điều chỉnh tiền kèm lý do; dòng cũ giữ nguyên; giá lô tính lại | KHO-SCR-001 |
 
 **Thông báo**
 
@@ -619,11 +679,14 @@ flowchart LR
 |---|---|---|---|
 | Số sai | Số lượng và tiền phải lớn hơn 0. | lỗi | KHO-UC-001 EF-1 |
 | Chưa có quy đổi | Chưa khai quy đổi cho đơn vị này. | cảnh báo | KHO-BR-004 |
+| Hệ số sai (0, âm) | Số không hợp lệ. | lỗi | KHO-FR-005 |
+| Thêm dòng xong | Đã thêm dòng. Bấm Xác nhận phiếu để ghi. | thành công | KHO-UC-001 bước 2 (câu chữ: đề xuất) |
 | Lưu xong | Đã ghi phiếu nhập. | thành công | KHO-BR-001 |
+| Sửa tổng tiền xong | Đã ghi dòng điều chỉnh tiền kèm lý do. Dòng cũ giữ nguyên. Giá lô đã tính lại. | thành công | KHO-UC-001 AF-4, KHO-FR-057 |
+| Lô đã dùng | Hàng của dòng này đã được dùng, không sửa được tổng tiền. | lỗi | KHO-UC-001 EF-3, KHO-FR-057 (DOC-06 câu 19) |
+| Không có quyền việc 8 | Bạn không có quyền làm việc này. | lỗi | KHO-FR-057, CA-BR-003 |
 
 ### KHO-SCR-002 — Hao hụt, dùng thêm
-
-**Trường dữ liệu**
 
 | Trường (nhãn hiển thị) | Kiểu | Bắt buộc | Giới hạn / Định dạng | Quy tắc (BR) |
 |---|---|---|---|---|
@@ -632,6 +695,7 @@ flowchart LR
 | Đơn liên quan | Chọn | Không |  | KHO-BR-007 |
 | Lý do | Chọn danh sách | Theo cài đặt |  | KHO-BR-007, CA-BR-005 |
 | Ô chọn lý do | Ô chọn theo danh sách cấu hình, thêm ô Khác; chọn Khác thì hiện ô nhập | Theo cài đặt từng loại | Khác: phải nhập; chưa đủ thì nút xác nhận mờ | CA-BR-005 |
+| Giá trị (dòng đang ghi và cột "Giá trị" của bảng "Đã ghi trong ca") | Chỉ xem | — | Lượng × giá lô đang dùng; chỉ quản trị và người có việc 14, người khác không thấy cột này, vẫn thấy lượng | CA-BR-010, KHO-FR-015, CA-FR-036 |
 
 **Hành động**
 
@@ -644,22 +708,27 @@ flowchart LR
 | Khi nào | Nội dung hiển thị | Loại | Quy tắc (BR) / Luồng (UC) |
 |---|---|---|---|
 | Thiếu lý do | Chọn lý do. | lỗi | CA-BR-005 |
+| Số lượng sai (0, âm) | Số không hợp lệ. | lỗi | KHO-FR-014 |
 | Ghi xong | Đã ghi. | thành công | KHO-BR-008 |
 
 ### KHO-SCR-003 — Đối soát
 
-**Trường dữ liệu**
-
 | Trường (nhãn hiển thị) | Kiểu | Bắt buộc | Giới hạn / Định dạng | Quy tắc (BR) |
 |---|---|---|---|---|
-| Số đếm thực | Số, 1 chữ số thập phân | Có | Đơn vị gốc hoặc đơn vị mua | KHO-BR-011, KHO-BR-012 |
-| Lý do chênh | Chọn danh sách | Khi vượt mức | Không tắt được | KHO-BR-002, KHO-BR-015 |
+| Danh sách số đếm khi chốt ca chờ xác nhận | Chỉ xem, mỗi nguyên liệu một dòng (số đếm mới nhất) | — | Nguyên liệu, ca, giờ đếm, người đếm, còn theo hệ thống, số đếm, chênh (đánh dấu vượt mức); số đếm cũ hơn của cùng nguyên liệu chỉ lưu | KHO-BR-019, KHO-FR-054 |
+| Chênh quy ra tiền | Chỉ xem, cột | — | Lượng chênh × đơn giá theo đơn vị gốc của lô đang dùng; chỉ quản trị và người có việc 14 | CA-BR-010, KHO-FR-056 |
+| Lý do của nhân viên | Ô chọn một trong danh sách loại "chênh số đếm khi chốt ca" | Có, khi xác nhận | Người có việc 9 giữ hoặc đổi lý do | KHO-BR-019, CA-BR-005 |
+| Số đếm thực (đối soát theo lịch) | Số, 1 chữ số thập phân | Có | Đơn vị gốc hoặc đơn vị mua | KHO-BR-011, KHO-BR-012 |
+| Lý do chênh (đối soát theo lịch) | Chọn danh sách | Khi vượt mức | Không tắt được | KHO-BR-002, KHO-BR-015 |
 | Ô chọn lý do | Ô chọn theo danh sách cấu hình, thêm ô Khác; chọn Khác thì hiện ô nhập | Theo cài đặt từng loại | Khác: phải nhập; chưa đủ thì nút xác nhận mờ | CA-BR-005 |
 
 **Hành động**
 
 | Hành động | Ai được thấy | Kết quả | Đi tới |
 |---|---|---|---|
+| Xác nhận (một nguyên liệu) | Người có việc 9 (CA-BR-006) | Ghi dòng điều chỉnh bằng chênh tính theo tồn tính tại giờ đếm; số đếm cũ hơn của cùng nguyên liệu đánh dấu "không dùng" | KHO-SCR-003 |
+| Xác nhận tất cả | Người có việc 9 (CA-BR-006) | Như trên cho mọi dòng chờ | KHO-SCR-003 |
+| Đếm lại | Người có việc 9 | Nhập số đếm mới ở bảng đối soát theo lịch | KHO-SCR-003 |
 | Xác nhận đối soát | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Ghi dòng điều chỉnh, lưu biên bản | KHO-SCR-003 |
 
 **Thông báo**
@@ -668,6 +737,10 @@ flowchart LR
 |---|---|---|---|
 | Còn món chờ pha | Còn món chờ pha, tồn tính chưa đủ. | lỗi | KHO-UC-004 EF-2 |
 | Thiếu lý do | Còn mặt hàng vượt mức chưa có lý do. | lỗi | KHO-BR-002 |
+| Thiếu lý do (chênh trong mức) | Chọn lý do. | lỗi | KHO-BR-019, CA-BR-005 |
+| Số đếm sai (âm, quá 1 chữ số thập phân) | Số không hợp lệ. | lỗi | KHO-FR-020 |
+| Xác nhận số đếm xong | Đã xác nhận số đếm của (nguyên liệu). Đã ghi điều chỉnh tồn. | thành công | KHO-UC-004 AF-4, KHO-FR-055 (câu chữ: đề xuất) |
+| Hết số đếm chờ | Không còn số đếm chờ xác nhận. | cảnh báo | KHO-FR-054 (câu chữ: đề xuất) |
 | Lưu xong | Đã lưu đối soát. | thành công | KHO-BR-011 |
 
 ### KHO-SCR-004 — Mức cho phép
@@ -753,6 +826,7 @@ flowchart LR
 | Nguyên liệu, lượng | Bảng theo hình thức bán | Có | Lượng lớn hơn 0 (g, ml, cái, số trái) | KHO-BR-003, MENU-BR-002 |
 | Các bước làm | Chữ nhiều dòng | Có |  | MENU-BR-002 |
 | Tuỳ chọn gia giảm | Quản trị bật / tắt từng nhóm theo món, thêm nhóm và lựa chọn | Không | Chọn một / chọn nhiều; đổi lượng + giá cộng thêm | MENU-BR-006 |
+| Tên nguyên liệu, đơn vị gốc (khai nguyên liệu) | Chữ; ô chọn một g / ml / cái | Có | Tên không trùng; chưa chọn đơn vị gốc thì ô Đơn vị gốc tô đỏ, không lưu; đã có dòng kho thì ô Đơn vị gốc khoá | KHO-BR-003, MENU-FR-012 |
 | Dấu topping | Ô tích khi khai nguyên liệu | Không | Chỉ nguyên liệu có dấu mới được thay khi thiếu | DON-BR-008, KHO-BR-003 |
 
 **Hành động**
@@ -767,6 +841,10 @@ flowchart LR
 | Khi nào | Nội dung hiển thị | Loại | Quy tắc (BR) / Luồng (UC) |
 |---|---|---|---|
 | Dòng sai | Lượng phải lớn hơn 0 và đủ cho từng hình thức bán. | lỗi | MENU-UC-002 EF-1 |
+| Thiếu bước làm | Thiếu bước làm. | lỗi | MENU-FR-009 |
+| Nguyên liệu không có trong danh mục | Nguyên liệu chưa có trong danh mục. | lỗi | MENU-FR-009 |
+| Tên nguyên liệu trùng hoặc trống | Tên đã có hoặc giá không hợp lệ. | lỗi | MENU-FR-012 |
+| Tuỳ chọn sai số (lượng hai chữ số thập phân, giá cộng thêm âm hoặc lẻ) | Số không hợp lệ. | lỗi | MENU-FR-014 |
 | Còn món thiếu công thức | Món đang bán chưa có công thức: (danh sách). | cảnh báo | MENU-BR-002 |
 
 ### MENU-SCR-003 — Báo hết
@@ -789,7 +867,7 @@ flowchart LR
 | Khi nào | Nội dung hiển thị | Loại | Quy tắc (BR) / Luồng (UC) |
 |---|---|---|---|
 | Đã báo | Đã báo hết. | thành công | MENU-BR-007 |
-| Không có quyền mở bán lại | Bạn không có quyền mở bán lại. Nhờ quản trị. | lỗi | MENU-UC-005 EF-1 |
+| Người không có quyền thử mở bán lại (vd. quyền vừa bị thu hồi khi hộp đang mở) | Bạn không có quyền mở bán lại. Nhờ quản trị. | lỗi | MENU-UC-005 EF-1, MENU-FR-018 |
 
 ### TT-SCR-001 — Ghi khoản chi
 
@@ -800,6 +878,7 @@ flowchart LR
 | Số tiền | Số tiền (đ) | Có | Lớn hơn 0, không quá tiền mặt phải có; lớn hơn ngưỡng tự chi thì cần duyệt | TT-BR-004, TT-BR-005 |
 | Người nhận | Chữ | Có |  | CA-BR-001 |
 | Mục đích | Chọn danh sách | Có | Theo cài đặt | CA-BR-005 |
+| Người duyệt (khi vượt ngưỡng): tài khoản, mật khẩu, đồng ý / không đồng ý | Chữ, ẩn ký tự, ô chọn một | Khi vượt ngưỡng | Nhân viên không tự duyệt khoản của mình; quản trị tự duyệt được | TT-BR-005, CA-BR-003, TT-FR-004 |
 | Ô chọn lý do | Ô chọn theo danh sách cấu hình, thêm ô Khác; chọn Khác thì hiện ô nhập | Theo cài đặt từng loại | Khác: phải nhập; chưa đủ thì nút xác nhận mờ | CA-BR-005 |
 
 **Hành động**
@@ -814,11 +893,11 @@ flowchart LR
 |---|---|---|---|
 | Số tiền sai | Số tiền không hợp lệ hoặc lớn hơn tiền trong quỹ. | lỗi | TT-UC-001 EF-1 |
 | Vượt ngưỡng | Cần người có quyền nhập tài khoản và mật khẩu để duyệt. | cảnh báo | TT-BR-005 |
+| Người duyệt chọn không đồng ý | Khoản chi chưa được duyệt, không lưu. | lỗi | TT-FR-004 |
+| Nhân viên tự duyệt khoản của mình | Không tự duyệt khoản chi của mình. | lỗi | TT-FR-004, CA-BR-003 |
 | Lưu xong | Đã ghi khoản chi. | thành công | CA-BR-004 |
 
 ### TT-SCR-002 — Chốt ca
-
-**Trường dữ liệu**
 
 | Trường (nhãn hiển thị) | Kiểu | Bắt buộc | Giới hạn / Định dạng | Quy tắc (BR) |
 |---|---|---|---|---|
@@ -826,13 +905,25 @@ flowchart LR
 | Tiền đếm thực | Số tiền (đ) | Có | Số không âm | TT-BR-004 |
 | Lý do lệch | Chọn danh sách | Khi lệch khác 0 | Không tắt được | TT-BR-004, CA-BR-005 |
 | Ô chọn lý do | Ô chọn theo danh sách cấu hình, thêm ô Khác; chọn Khác thì hiện ô nhập | Theo cài đặt từng loại | Khác: phải nhập; chưa đủ thì nút xác nhận mờ | CA-BR-005 |
+| Bán ra theo món | Chỉ xem | — | Số ly từng món của ca, gồm dòng tặng; không có số tiền | TT-FR-026, CA-BR-010 |
+| Đã dùng trong ca | Chỉ xem, từng nguyên liệu | — | Theo công thức, ngoài công thức, làm lại; không có số tiền | TT-FR-026, CA-BR-010 |
+| Còn lại (hệ thống) | Chỉ xem, từng nguyên liệu | — | Tồn tính tại lúc đếm; không có số tiền | TT-FR-026, KHO-BR-019 |
+| Số đếm | Số, 1 chữ số thập phân | Không (chưa đếm thì chỉ nhắc) | Khoá khi còn món Chờ pha; không âm; đơn vị gốc hoặc đơn vị mua; nguyên liệu tự kiểm soát (gồm trà ủ) báo số còn | KHO-BR-019, TT-FR-027 |
+| Chênh | Chỉ xem | — | Số đếm − còn lại; đánh dấu vượt mức cho phép | KHO-BR-019, KHO-BR-015, TT-FR-027 |
+| Lý do chênh (hộp lý do) | Ô chọn theo danh sách loại "chênh số đếm khi chốt ca", thêm ô Khác; hiện cho nguyên liệu đang chọn có chênh khác 0 | Chênh vượt mức: luôn bắt buộc; trong mức cũng bắt (theo cài đặt, mặc định bật; DOC-04 câu 46a) | Chưa có lý do thì không lưu số đếm của nguyên liệu đó (coi như chưa đếm) | KHO-BR-002, CA-BR-005, TT-FR-028 |
+| Chặn khi còn món Chờ pha | Khung báo; nút Mở Chờ pha | — | Còn món Chờ pha thì ô số đếm khoá, bấm Chốt ca báo lỗi; pha xong hoặc huỷ món mới đếm và chốt được | TT-UC-002 AF-6, TT-FR-030, KHO-BR-019 |
+| Nhắc nguyên liệu chưa đếm | Dòng nhắc; nút Đếm tiếp, Vẫn chốt ca; hiện khi bấm Chốt ca mà còn nguyên liệu chưa đếm hoặc chưa lưu | — | Chỉ nhắc, không chặn; chưa đếm thì tồn không đổi | TT-UC-002 AF-5, TT-FR-029 |
 | Nhắc báo cuối ngày, đối soát | Dòng nhắc; nút Báo ngay, Bỏ qua | — | Không chặn chốt ca, không theo mốc ngày | KHO-BR-017 |
+| Xem trước báo cáo ca | Chỉ xem, mở rộng được | — | Số đơn, doanh thu, hình thức, cách trả, khoản chi, lệch quỹ; phần số lượng: bán ra theo món, đã dùng, còn lại, số đếm, chênh, lý do; không có tiền vốn | TT-UC-002 bước 8, CA-BR-010 |
 
 **Hành động**
 
 | Hành động | Ai được thấy | Kết quả | Đi tới |
 |---|---|---|---|
-| Chốt ca | Người chịu trách nhiệm ca hoặc người có quyền | Đóng ca, lập báo cáo ca | CA-SCR-001 |
+| Chốt ca | Người chịu trách nhiệm ca hoặc người có quyền | Đóng ca, lập báo cáo ca; số đếm lưu ở trạng thái chờ xác nhận, chưa điều chỉnh tồn; còn món Chờ pha thì không chốt; còn nguyên liệu chưa đếm thì nhắc trước | CA-SCR-001 |
+| Mở Chờ pha | ACT-001, ACT-002 | Mở màn hàng chờ pha để pha xong hoặc huỷ món | DON-SCR-003 |
+| Đếm tiếp | ACT-001, ACT-002 | Đưa con trỏ tới nguyên liệu chưa đếm đầu tiên | TT-SCR-002 |
+| Vẫn chốt ca | Người chịu trách nhiệm ca hoặc người có quyền | Chốt dù còn nguyên liệu chưa đếm | CA-SCR-001 |
 
 **Thông báo**
 
@@ -842,21 +933,25 @@ flowchart LR
 | Còn lỗi tạm thời | Còn lỗi tạm thời chưa đóng. | lỗi | DON-BR-005 |
 | Lệch quỹ | Lệch (số tiền). Chọn lý do. | cảnh báo | TT-BR-004 |
 | Chưa báo cuối ngày | Còn nguyên liệu chưa báo kể từ lần báo trước. Báo ngay hoặc bỏ qua. | cảnh báo | KHO-BR-017 |
+| Còn món Chờ pha | Còn (số) món đang chờ pha. Pha xong hoặc huỷ món trước khi đếm và chốt ca. | lỗi | TT-UC-002 AF-6, TT-FR-030 (DOC-04 câu 46c) |
+| Còn nguyên liệu chưa đếm | Còn (số) nguyên liệu chưa đếm: (tên). Chưa đếm thì không có số đếm và tồn không đổi. Đếm tiếp hoặc vẫn chốt ca. | cảnh báo | TT-UC-002 AF-5, TT-FR-029 (câu chữ: đề xuất) |
+| Số đếm sai | Số không hợp lệ. | lỗi | TT-FR-027 |
+| Chênh chưa có lý do | Chọn lý do. | lỗi | TT-UC-002 EF-4, TT-FR-028 |
 
 ### TT-SCR-003 — Báo cáo ngày
-
-**Trường dữ liệu**
 
 | Trường (nhãn hiển thị) | Kiểu | Bắt buộc | Giới hạn / Định dạng | Quy tắc (BR) |
 |---|---|---|---|---|
 | Ngày | Ô chọn một | Có | Chỉ các ca đã chốt có giờ mở trong ngày | TT-BR-006 |
-| Số liệu | Chỉ xem | — | Cộng từ báo cáo các ca | TT-BR-006 |
+| Số lượng đã bán theo món | Chỉ xem | — | Mọi người đăng nhập đều xem | TT-BR-006, TT-FR-025 |
+| Doanh thu (tổng, theo món, theo hình thức, theo cách trả) | Chỉ xem | — | Mọi người đăng nhập đều xem | TT-BR-006, TT-FR-025 |
+| Số đơn, tổng giá niêm yết món tặng, khoản chi, lệch quỹ, chuyển khoản cần kiểm | Chỉ xem | — | Chỉ quản trị và người có việc 16; nhân viên không có việc 16 không thấy (DOC-04 câu 47; DOC-07 TT-AC-081); không có giá vốn, lãi | TT-BR-006, CA-BR-003, CA-BR-010, TT-FR-025 |
 
 **Hành động**
 
 | Hành động | Ai được thấy | Kết quả | Đi tới |
 |---|---|---|---|
-| Chọn ngày | ACT-001 hoặc nhân viên được cấp quyền (CA-BR-006) | Hiện báo cáo ngày | TT-SCR-003 |
+| Chọn ngày | Mọi người đăng nhập | Hiện báo cáo ngày (đủ hoặc chỉ số lượng và doanh thu, theo quyền) | TT-SCR-003 |
 
 **Thông báo**
 
@@ -864,6 +959,7 @@ flowchart LR
 |---|---|---|---|
 | Quán nghỉ | Không có ca (quán nghỉ). | cảnh báo | TT-UC-004 AF-1 |
 | Còn ca mở | Ca chưa chốt, không cộng vào báo cáo. | cảnh báo | TT-UC-004 AF-2 |
+| Không có việc 16 | Bạn chỉ xem số lượng đã bán và doanh thu. Khoản chi, lệch quỹ, chuyển khoản cần kiểm cần quyền xem báo cáo mọi ca (việc 16). | cảnh báo | TT-UC-004 AF-3 (câu chữ: đề xuất, DOC-04 câu 47; ẩn cả số đơn và tổng giá niêm yết món tặng theo DOC-05 0.12, chủ quán quyết trong chat 2026-12-08) |
 
 ### TT-SCR-004 — Tài khoản nhận chuyển khoản
 
@@ -891,6 +987,7 @@ flowchart LR
 | Trống hoặc trùng | Ô trống hoặc tài khoản đã có. | lỗi | TT-UC-005 EF-2 |
 | Đủ 3 tài khoản | Đã đủ 3 tài khoản. Hãy bỏ một tài khoản trước. | lỗi | TT-BR-002 |
 | Lưu xong | Đã lưu tài khoản nhận. | thành công | TT-BR-002 |
+| Không phải quản trị | Chỉ Quản trị làm được việc này. | lỗi | CA-BR-007, CA-FR-034 |
 
 ## 6. Trạng thái màn hình ▸ full
 
@@ -914,5 +1011,12 @@ flowchart LR
 | Người chốt (SH) | Ngày | Phiên bản bản vẽ được chốt | Ghi chú |
 |---|---|---|---|
 | Chủ quán | 2026-12-04 | 0.7 | Chốt trong chat: "Chốt DOC-19" |
+| Chủ quán | 2026-12-07 | 0.9 | Duyệt trong chat ("Đã duyệt" tất cả, chủ quán duyệt trong chat 2026-12-07); ý chính #1, #4 → `ok` |
 
 - [x] Đã chốt → mở viết SRS (DOC-06).
+- Bản 0.9 đổi DON-SCR-001, DON-SCR-006 theo CR-024, CR-025; chủ quán đã duyệt lại ngày 2026-12-07 (dòng chốt 0.9 ở trên).
+- Duyệt (chủ quán duyệt trong chat 2026-12-08, "Duyệt tất cả", ghi vào bảng không đổi số phiên bản): ý chính #4 (kể cả mục 5 và prototype đổi theo CR-026; #1–#3 giữ ok) → `ok`. Bằng chứng `bang-chung/BA-06/15-ok-tat-ca.md`.
+- Bản 0.13 (2026-12-08, BA-06): chủ quán quyết sửa trong chat 2026-12-08 ("quyết sửa doc 6 và 19") để khớp DOC-07 0.1 đã duyệt toàn bộ (mục 7 câu 1, 2, 4, 5, 6, 52, 61, 68, 71, 77, 88, 91; danh sách lệch ở `bang-chung/BA-07/08-ok-doc07.md`). Sửa DON-SCR-001 (Báo hết mọi người thấy), CA-SCR-001, CA-SCR-002, CA-SCR-003, CA-SCR-006, DON-SCR-005, KHO-SCR-001, 002, 003, MENU-SCR-002, 003, TT-SCR-001, 003, 004 ở mục 5 và prototype. Ý chính #1–#4 giữ `ok`: chữ đổi chỉ để khớp tài liệu đã duyệt (nguồn: chủ quán quyết sửa trong chat 2026-12-08); không mở CR. Sửa tay mục 5 và prototype, không chạy sinh-doc19.py (bằng chứng: `bang-chung/BA-06/18-ap.py`, bản trước `bang-chung/BA-06/18-truoc/`).
+- Bản 0.12 (2026-12-08, BA-06): theo trả lời của chủ quán (chat 2026-12-07) cho DOC-04 câu 46c và DOC-06 câu 19: KHO-SCR-001 khoá sửa tổng tiền khi lô đã dùng, TT-SCR-002 chặn đếm và chốt ca khi còn món Chờ pha. Ý chính #4 giữ `hỏi lại` (thêm lý do); #1, #2, #3 giữ `ok` (số màn, bố cục, đường đi chính không đổi). Sửa tay mục 5 và prototype, không chạy sinh-doc19.py (bằng chứng: `bang-chung/BA-06/13-ap.py`, bản trước `bang-chung/BA-06/13-truoc/`).
+- Bản 0.11 (2026-12-07, BA-05): vẽ lại CA-SCR-003, KHO-SCR-001, 002, 003, TT-SCR-002, 003, sửa chữ DON-SCR-006 theo CR-026 (chủ quán duyệt trong chat: "Duyệt, áp luôn"); thêm công tắc vai ở prototype. Ý chính #4 → `hỏi lại` (CR-026); #1, #2, #3 giữ `ok` (số màn vẫn 24, bố cục và đường đi chính không đổi). Sửa tay mục 5 và prototype, không chạy sinh-doc19.py (bằng chứng: `bang-chung/BA-05/v11.py`, `v11-doc.py`, bản trước `bang-chung/BA-05/truoc-0.11/`).
+- Bản 0.10 (2026-12-07, BA-06): DON-SCR-006 nút "Mở lại" nhóm về nhầm cho mọi nhân viên, không cần cấp quyền, vẫn chọn lý do (chủ quán chốt DOC-05 câu 37 trong chat 2026-12-07). Ý chính #4 giữ `ok`: nội dung mới đúng quyết định của chủ quán (nguồn: `bang-chung/BA-06/11-cau37-va-cr026.md`). Sửa tay mục 5 và prototype, không chạy sinh-doc19.py.

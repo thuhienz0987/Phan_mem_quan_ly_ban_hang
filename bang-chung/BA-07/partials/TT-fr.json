@@ -1,0 +1,236 @@
+[
+  {
+    "id": "TT-FR-001",
+    "desc": "Hệ thống phải cho ghi khoản chi gồm số tiền, người nhận, mục đích theo danh sách loại \"khoản chi\", ghi chú",
+    "uc": "TT-UC-001#2",
+    "br": "CA-BR-005",
+    "scr": "TT-SCR-001",
+    "phase": "1",
+    "src": "TT-UC-001, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-002",
+    "desc": "Hệ thống phải từ chối khoản chi có số tiền không phải số nguyên dương hoặc lớn hơn tiền mặt phải có của ca",
+    "uc": "TT-UC-001#3, TT-UC-001#EF-1",
+    "br": "TT-BR-004",
+    "scr": "TT-SCR-001",
+    "phase": "1",
+    "src": "TT-UC-001, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-003",
+    "desc": "Hệ thống phải đòi người có quyền duyệt chi nhập tài khoản và mật khẩu khi khoản chi lớn hơn ngưỡng tự chi; bằng hoặc nhỏ hơn ngưỡng thì không cần duyệt",
+    "uc": "TT-UC-001#3, TT-UC-001#AF-1",
+    "br": "TT-BR-005",
+    "scr": "TT-SCR-001",
+    "phase": "1",
+    "src": "TT-UC-001, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-004",
+    "desc": "Hệ thống phải từ chối duyệt khi người duyệt sai mật khẩu, không có quyền duyệt chi, chọn không đồng ý, hoặc là nhân viên tự duyệt khoản của chính mình (quản trị được tự duyệt, DOC-05 câu 28)",
+    "uc": "TT-UC-001#AF-1, TT-UC-001#EF-2",
+    "br": "TT-BR-005, CA-BR-003",
+    "scr": "TT-SCR-001",
+    "phase": "1",
+    "src": "TT-UC-001, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-005",
+    "desc": "Hệ thống phải ghi khoản chi vào ca đang mở, chỉ ghi thêm, kèm người duyệt nếu có",
+    "uc": "TT-UC-001#5",
+    "br": "CA-BR-004",
+    "scr": "TT-SCR-001",
+    "phase": "1",
+    "src": "TT-UC-001, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-006",
+    "desc": "Hệ thống phải sửa sai khoản chi đã lưu bằng dòng điều chỉnh kèm lý do trỏ về khoản cũ; không cho sửa hay xoá khoản đã lưu",
+    "uc": "TT-UC-001#EF-3",
+    "br": "CA-BR-004",
+    "scr": "TT-SCR-001",
+    "phase": "1",
+    "src": "TT-UC-001, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-008",
+    "desc": "Hệ thống phải cho quản trị đặt ngưỡng tự chi là số nguyên không âm, tính theo từng khoản (mặc định khi mới cài 10.000.000đ), ghi người, giờ, giá trị trước và sau",
+    "uc": "TT-UC-001#AF-3",
+    "br": "TT-BR-005",
+    "scr": "CA-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-001, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-009",
+    "desc": "Hệ thống phải từ chối chốt ca khi ca còn đơn Chờ thanh toán hoặc Chưa thu, và hiện danh sách các đơn đó",
+    "uc": "TT-UC-002#2, TT-UC-002#AF-2",
+    "br": "DON-BR-002",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-010",
+    "desc": "Hệ thống phải từ chối chốt ca khi còn lỗi tạm thời Chưa đóng, và hiện danh sách các lỗi đó",
+    "uc": "TT-UC-002#EF-3",
+    "br": "DON-BR-005",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-011",
+    "desc": "Hệ thống phải tính tiền mặt phải có bằng tiền đầu ca cộng thu tiền mặt (sau tiền thối) trừ chi tiền mặt (khoản chi, trả lại chuyển dư, hoàn tiền)",
+    "uc": "TT-UC-002#3",
+    "br": "TT-BR-004",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-012",
+    "desc": "Hệ thống phải tính tổng tiền chuyển khoản đã xác nhận của ca theo từng tài khoản nhận",
+    "uc": "TT-UC-002#3",
+    "br": "TT-BR-002",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, TT-BRD-002"
+  },
+  {
+    "id": "TT-FR-013",
+    "desc": "Hệ thống phải tính lệch quỹ bằng tiền đếm thực trừ tiền mặt phải có",
+    "uc": "TT-UC-002#5",
+    "br": "TT-BR-004",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-014",
+    "desc": "Hệ thống phải bắt chọn lý do lệch khi lệch quỹ khác 0đ, không có ngưỡng bỏ qua",
+    "uc": "TT-UC-002#AF-1",
+    "br": "TT-BR-004, CA-BR-005",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-015",
+    "desc": "Hệ thống phải cho đánh dấu một khoản chuyển khoản là \"cần kiểm\" kèm lý do và đưa khoản đó vào báo cáo ca",
+    "uc": "TT-UC-002#AF-3",
+    "br": "TT-BR-002",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, TT-BRD-002"
+  },
+  {
+    "id": "TT-FR-016",
+    "desc": "Hệ thống phải ghi ca Đã chốt với tiền đầu ca, thu tiền mặt, thu chuyển khoản theo tài khoản, chi, tiền phải có, tiền đếm, lệch, lý do lệch, người chốt, giờ; kèm bảng số lượng của ca (số đếm, chênh, lý do của từng nguyên liệu đã đếm, KHO-BR-019)",
+    "uc": "TT-UC-002#7",
+    "br": "TT-BR-004, KHO-BR-019",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-017",
+    "desc": "Hệ thống phải từ chối mọi bản ghi mới vào ca đã chốt; sai sót của ca cũ được ghi ở ca đang mở kèm ghi chú trỏ về ca cũ",
+    "uc": "TT-UC-002#7",
+    "br": "CA-BR-004",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-018",
+    "desc": "Hệ thống phải lập báo cáo ca gồm số đơn, doanh thu theo món, theo hình thức, theo cách trả, tổng giá niêm yết món tặng, khoản chi, lệch quỹ, khoản chuyển khoản cần kiểm; phần số lượng: bán ra theo món, đã dùng, còn lại, số đếm, chênh, lý do của từng nguyên liệu; không có giá vốn, lãi (CA-BR-010)",
+    "uc": "TT-UC-002#8",
+    "br": "TT-BR-004, DON-BR-006, KHO-BR-019, CA-BR-010",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, TT-BRD-004, KHO-BRD-009"
+  },
+  {
+    "id": "TT-FR-019",
+    "desc": "Hệ thống phải chỉ cho chốt ca khi người đăng nhập thuộc người chịu trách nhiệm ca hoặc có quyền chốt ca của người khác",
+    "uc": "TT-UC-002#EF-1",
+    "br": "CA-BR-003",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, CA-BRD-005"
+  },
+  {
+    "id": "TT-FR-020",
+    "desc": "Hệ thống phải giữ ca ở trạng thái Đang mở và không lưu số đếm khi việc chốt ca bị ngắt trước lúc xác nhận",
+    "uc": "TT-UC-002#EF-2",
+    "br": "—",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, TT-BRD-004"
+  },
+  {
+    "id": "TT-FR-021",
+    "desc": "Hệ thống phải cho quản trị khai báo (thêm, sửa; bỏ tài khoản: đề xuất của DOC-05) tối đa 3 tài khoản ngân hàng nhận chuyển khoản (ngân hàng, số tài khoản, tên chủ tài khoản) để tạo mã VietQR và để chọn khi xác nhận tiền về (DOC-06 câu 6, CR-018)",
+    "uc": "TT-UC-005#2, TT-UC-005#4, TT-UC-005#6, TT-UC-005#AF-1, TT-UC-005#EF-2, DON-UC-001#AF-1",
+    "br": "TT-BR-002, CA-BR-007",
+    "scr": "—",
+    "phase": "1",
+    "src": "TT-UC-005, DON-UC-001, TT-BRD-002, CR-018"
+  },
+  {
+    "id": "TT-FR-025",
+    "desc": "Hệ thống phải lập báo cáo ngày cho ngày được chọn bằng cách gộp các báo cáo ca đã chốt của ngày đó (ca tính vào ngày mở ca, TT-BR-006): số đơn, doanh thu theo món, theo hình thức, theo cách trả, tổng giá niêm yết món tặng, khoản chi, lệch quỹ, khoản chuyển khoản cần kiểm; ngày không có ca thì ghi \"không có ca\" (DOC-06 câu 5, CR-017); người không có việc 16 chỉ thấy số lượng đã bán theo món và doanh thu (CR-026 câu E; chủ quán, DOC-04 câu 47); không có giá vốn, lãi (CA-BR-010)",
+    "uc": "TT-UC-004#2, TT-UC-004#3, TT-UC-004#AF-1, TT-UC-004#AF-2, TT-UC-004#AF-3",
+    "br": "TT-BR-006, TT-BR-004, DON-BR-006, CA-BR-010",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-004, TT-BRD-005, CR-017"
+  },
+  {
+    "id": "TT-FR-026",
+    "desc": "Hệ thống phải hiện khi chốt ca bảng số lượng của ca: số bán ra theo món (gồm dòng tặng) và, với từng nguyên liệu, số đã dùng trong ca (theo công thức, ngoài công thức, làm lại) và số còn lại theo hệ thống tại lúc đếm; không hiện số tiền nào",
+    "uc": "TT-UC-002#5a",
+    "br": "KHO-BR-019, CA-BR-010",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, KHO-BRD-009, CR-026"
+  },
+  {
+    "id": "TT-FR-027",
+    "desc": "Hệ thống phải nhận số đếm của từng nguyên liệu (đơn vị gốc hoặc đơn vị mua, 1 chữ số thập phân, không âm), quy đổi về đơn vị gốc, tính chênh bằng số đếm trừ số còn lại theo hệ thống, hiện lượng chênh và đánh dấu chênh vượt mức cho phép theo KHO-BR-015",
+    "uc": "TT-UC-002#5b, TT-UC-002#5c",
+    "br": "KHO-BR-019, KHO-BR-015",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, KHO-BRD-009, CR-026"
+  },
+  {
+    "id": "TT-FR-028",
+    "desc": "Hệ thống phải bắt chọn lý do cho nguyên liệu có chênh vượt mức (không lưu số đếm của nguyên liệu đó khi chưa có lý do); chênh khác 0 trong mức thì bắt lý do theo cài đặt của loại \"chênh số đếm khi chốt ca\" (mặc định bật; chủ quán, DOC-04 câu 46a: chênh trong mức vẫn bắt lý do)",
+    "uc": "TT-UC-002#5d, TT-UC-002#EF-4",
+    "br": "KHO-BR-019, KHO-BR-002, CA-BR-005",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, KHO-BRD-009, CR-026"
+  },
+  {
+    "id": "TT-FR-029",
+    "desc": "Hệ thống phải lưu số đếm, chênh, lý do, người, giờ đếm cùng ca ở trạng thái \"chờ xác nhận\" mà không ghi dòng điều chỉnh kho; còn nguyên liệu chưa đếm thì nhắc số nguyên liệu chưa đếm và vẫn cho chốt ca",
+    "uc": "TT-UC-002#5e, TT-UC-002#AF-5",
+    "br": "KHO-BR-019",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, KHO-BRD-009, CR-026"
+  },
+  {
+    "id": "TT-FR-030",
+    "desc": "Hệ thống phải không cho đếm nguyên liệu ở bảng số lượng và không cho chốt ca khi ca còn món Chờ pha; báo số món đang chờ pha và cho mở hàng chờ pha để pha xong hoặc huỷ món (chủ quán, DOC-04 câu 46c)",
+    "uc": "TT-UC-002#AF-6",
+    "br": "KHO-BR-019",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "TT-UC-002, KHO-BRD-009, CR-026"
+  }
+]

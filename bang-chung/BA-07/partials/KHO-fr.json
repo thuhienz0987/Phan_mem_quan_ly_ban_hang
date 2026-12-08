@@ -1,0 +1,344 @@
+[
+  {
+    "id": "KHO-FR-001",
+    "desc": "Hệ thống phải cho ghi phiếu nhập gồm ngày, nơi mua và từng dòng: mặt hàng, số lượng theo đơn vị mua, tổng tiền; dòng trái cây có thêm số trái (được để trống khi mua theo kg không đếm) và tổng khối lượng cân",
+    "uc": "KHO-UC-001#2",
+    "br": "KHO-BR-005",
+    "scr": "KHO-SCR-001",
+    "phase": "1",
+    "src": "KHO-UC-001, KHO-BRD-001"
+  },
+  {
+    "id": "KHO-FR-002",
+    "desc": "Hệ thống phải từ chối dòng nhập có số lượng hoặc tiền không phải số dương",
+    "uc": "KHO-UC-001#EF-1",
+    "br": "KHO-BR-004",
+    "scr": "KHO-SCR-001",
+    "phase": "1",
+    "src": "KHO-UC-001, KHO-BRD-001"
+  },
+  {
+    "id": "KHO-FR-003",
+    "desc": "Hệ thống phải quy đổi lượng nhập về đơn vị gốc: lượng gốc bằng số lượng mua × hệ số quy đổi; với trái cây lượng gốc bằng tổng khối lượng cân",
+    "uc": "KHO-UC-001#3",
+    "br": "KHO-BR-004, KHO-BR-005",
+    "scr": "KHO-SCR-001",
+    "phase": "1",
+    "src": "KHO-UC-001, KHO-BRD-001"
+  },
+  {
+    "id": "KHO-FR-004",
+    "desc": "Hệ thống phải từ chối dòng nhập khi đơn vị mua chưa có hệ số quy đổi với mặt hàng đó",
+    "uc": "KHO-UC-001#3",
+    "br": "KHO-BR-004",
+    "scr": "KHO-SCR-001",
+    "phase": "1",
+    "src": "KHO-UC-001, KHO-BRD-001"
+  },
+  {
+    "id": "KHO-FR-005",
+    "desc": "Hệ thống phải cho người có quyền khai báo hệ số quy đổi mới cho một mặt hàng và một đơn vị mua",
+    "uc": "KHO-UC-001#AF-1",
+    "br": "KHO-BR-004",
+    "scr": "KHO-SCR-001",
+    "phase": "1",
+    "src": "KHO-UC-001, KHO-BRD-001"
+  },
+  {
+    "id": "KHO-FR-006",
+    "desc": "Hệ thống phải hiện lượng quy đổi của từng dòng trước khi xác nhận phiếu nhập; đơn giá theo đơn vị gốc chỉ hiện cho quản trị và người có việc 14 (người có việc 8 chỉ nhập số lượng và tổng tiền đã trả; DOC-05 KHO-UC-001; CR-026 câu A)",
+    "uc": "KHO-UC-001#4",
+    "br": "KHO-BR-004, CA-BR-010",
+    "scr": "KHO-SCR-001",
+    "phase": "1",
+    "src": "KHO-UC-001, KHO-BRD-001"
+  },
+  {
+    "id": "KHO-FR-007",
+    "desc": "Hệ thống phải lưu phiếu nhập chỉ ghi thêm, mỗi dòng là một lô (số lượng mua, đơn vị mua, hệ số đã dùng, lượng gốc, giá nhập là tổng tiền đã trả của dòng, người, giờ), tồn tính tăng đúng lượng gốc",
+    "uc": "KHO-UC-001#6",
+    "br": "KHO-BR-001, KHO-BR-004, MENU-BR-004",
+    "scr": "KHO-SCR-001",
+    "phase": "1",
+    "src": "KHO-UC-001, KHO-BRD-001"
+  },
+  {
+    "id": "KHO-FR-008",
+    "desc": "Hệ thống phải gắn phiếu nhập với khoản chi của quỹ ca khi tiền mua lấy từ quỹ ca",
+    "uc": "KHO-UC-001#AF-2",
+    "br": "—",
+    "scr": "KHO-SCR-001",
+    "phase": "1",
+    "src": "KHO-UC-001, TT-UC-001, KHO-BRD-001"
+  },
+  {
+    "id": "KHO-FR-010",
+    "desc": "Hệ thống phải sửa sai dòng kho bằng dòng điều chỉnh mới (dòng gốc, lượng chênh tăng hoặc giảm theo đơn vị gốc, hoặc tiền chênh của dòng nhập khi lô của dòng chưa được dùng (KHO-FR-057), lý do, người, giờ) và không cho ai sửa hay xoá dòng kho đã ghi",
+    "uc": "KHO-UC-001#EF-2",
+    "br": "KHO-BR-001",
+    "scr": "—",
+    "phase": "1",
+    "src": "KHO-UC-001, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-011",
+    "desc": "Hệ thống phải ghi dòng dùng nguyên liệu khi một món được đánh dấu xong: mỗi nguyên liệu của công thức thực, lượng sau gia giảm, thay, bỏ (nhỏ nhất 0) × số lượng, gắn mã đơn, người, giờ; áp cả cho dòng tặng và ly làm lại",
+    "uc": "DON-UC-002#6",
+    "br": "KHO-BR-006, KHO-BR-001",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, KHO-BRD-002"
+  },
+  {
+    "id": "KHO-FR-012",
+    "desc": "Hệ thống phải bỏ qua khi trừ kho theo công thức các nguyên liệu loại \"nhân viên tự kiểm soát\" và các nguyên liệu có lượng 0 sau gia giảm hoặc bị bỏ",
+    "uc": "DON-UC-002#6",
+    "br": "KHO-BR-016, KHO-BR-006",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, KHO-BRD-002, KHO-BRD-008"
+  },
+  {
+    "id": "KHO-FR-013",
+    "desc": "Hệ thống phải đổi dòng công thức ghi theo số trái ra g bằng khối lượng bình quân 1 trái của lô đang dùng; lô không đếm trái thì dùng bình quân của lô gần nhất có đếm trái, không có thì báo quản trị (đề xuất của DOC-04, ghi chú dưới KHO-BR-005)",
+    "uc": "DON-UC-002#6",
+    "br": "KHO-BR-005, KHO-BR-006",
+    "scr": "—",
+    "phase": "1",
+    "src": "DON-UC-002, KHO-BRD-002"
+  },
+  {
+    "id": "KHO-FR-014",
+    "desc": "Hệ thống phải cho ghi hao hụt hoặc dùng ngoài công thức: nguyên liệu (hoặc món bị bỏ trước khi xong), số lượng lớn hơn 0, đơn liên quan nếu có, lý do theo danh sách loại \"dùng ngoài công thức\"; không cho chọn nguyên liệu loại \"nhân viên tự kiểm soát\"",
+    "uc": "KHO-UC-003#2, KHO-UC-003#3",
+    "br": "KHO-BR-007, KHO-BR-016",
+    "scr": "KHO-SCR-002",
+    "phase": "1",
+    "src": "KHO-UC-003, KHO-BRD-004"
+  },
+  {
+    "id": "KHO-FR-015",
+    "desc": "Hệ thống phải tính lượng nguyên liệu bị trừ (theo công thức thực khi chọn món) và giá trị (lượng × đơn giá theo đơn vị gốc của lô đang dùng); giá trị chỉ hiện cho quản trị và người có việc 14 (CA-BR-010)",
+    "uc": "KHO-UC-003#4",
+    "br": "KHO-BR-006, MENU-BR-004, CA-BR-010",
+    "scr": "KHO-SCR-002",
+    "phase": "1",
+    "src": "KHO-UC-003, KHO-BRD-004"
+  },
+  {
+    "id": "KHO-FR-016",
+    "desc": "Hệ thống phải ghi dòng trừ kho chỉ ghi thêm với loại, lý do, lượng, người, người chịu trách nhiệm, giờ, mã đơn liên quan",
+    "uc": "KHO-UC-003#5",
+    "br": "KHO-BR-001",
+    "scr": "KHO-SCR-002",
+    "phase": "1",
+    "src": "KHO-UC-003, KHO-BRD-004"
+  },
+  {
+    "id": "KHO-FR-017",
+    "desc": "Hệ thống phải đưa mỗi dòng dùng ngoài công thức, dòng tặng 0đ và bản ghi làm lại vào danh sách riêng cho quản trị, không chặn việc ghi",
+    "uc": "KHO-UC-003#6",
+    "br": "KHO-BR-008",
+    "scr": "KHO-SCR-002",
+    "phase": "1",
+    "src": "KHO-UC-003, KHO-BRD-004"
+  },
+  {
+    "id": "KHO-FR-018",
+    "desc": "Hệ thống phải từ chối bắt đầu đối soát khi còn món Chờ pha",
+    "uc": "KHO-UC-004#EF-2",
+    "br": "KHO-BR-011",
+    "scr": "KHO-SCR-003",
+    "phase": "1",
+    "src": "KHO-UC-004, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-019",
+    "desc": "Hệ thống phải lập danh sách mặt hàng cần đếm theo mặt hàng và tần suất quản trị đã cấu hình, cho thêm mặt hàng ngoài danh sách hoặc chọn đếm toàn bộ; không gồm nguyên liệu tự kiểm soát",
+    "uc": "KHO-UC-004#2, KHO-UC-004#AF-1",
+    "br": "KHO-BR-012, KHO-BR-016",
+    "scr": "KHO-SCR-003",
+    "phase": "1",
+    "src": "KHO-UC-004, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-020",
+    "desc": "Hệ thống phải nhận số đếm thực theo đơn vị gốc hoặc đơn vị mua (1 chữ số thập phân), quy đổi về đơn vị gốc và tính chênh lệch bằng tồn đếm trừ tồn tính tại giờ đếm",
+    "uc": "KHO-UC-004#3, KHO-UC-004#4",
+    "br": "KHO-BR-011, KHO-BR-004",
+    "scr": "KHO-SCR-003",
+    "phase": "1",
+    "src": "KHO-UC-004, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-021",
+    "desc": "Hệ thống phải tính mức cho phép của từng mặt hàng theo DOC-04 KHO-BR-015 và đánh dấu mặt hàng có giá trị tuyệt đối của chênh lệch lớn hơn mức đó",
+    "uc": "KHO-UC-004#5",
+    "br": "KHO-BR-015, KHO-BR-002",
+    "scr": "KHO-SCR-003",
+    "phase": "1",
+    "src": "KHO-UC-004, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-022",
+    "desc": "Hệ thống phải chặn xác nhận đối soát khi còn mặt hàng được đánh dấu vượt mức mà chưa có lý do",
+    "uc": "KHO-UC-004#6, KHO-UC-004#EF-1",
+    "br": "KHO-BR-002",
+    "scr": "KHO-SCR-003",
+    "phase": "1",
+    "src": "KHO-UC-004, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-023",
+    "desc": "Hệ thống phải ghi dòng điều chỉnh bằng đúng chênh lệch cho mỗi mặt hàng có chênh lệch khác 0 khi đối soát được xác nhận, không sửa dòng cũ",
+    "uc": "KHO-UC-004#8",
+    "br": "KHO-BR-011, KHO-BR-001",
+    "scr": "KHO-SCR-003",
+    "phase": "1",
+    "src": "KHO-UC-004, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-024",
+    "desc": "Hệ thống phải lưu biên bản đối soát gồm khoảng thời gian (từ lần đối soát trước của mặt hàng tới giờ đếm), từng mặt hàng với tồn tính, tồn đếm, chênh lệch, kiểu và giá trị mức đã dùng, lý do, người, giờ; không mặt hàng nào lệch thì lưu biên bản không lệch",
+    "uc": "KHO-UC-004#8, KHO-UC-004#AF-2",
+    "br": "KHO-BR-011, KHO-BR-012",
+    "scr": "KHO-SCR-003",
+    "phase": "1",
+    "src": "KHO-UC-004, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-027",
+    "desc": "Hệ thống phải hiện mức cho phép đang dùng của nhóm hoặc nguyên liệu được chọn; khi mới cài dùng mức khởi điểm ở bảng dưới DOC-04 KHO-BR-015",
+    "uc": "KHO-UC-008#2",
+    "br": "KHO-BR-015",
+    "scr": "KHO-SCR-004",
+    "phase": "1",
+    "src": "KHO-UC-008, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-028",
+    "desc": "Hệ thống phải nhận mức cho phép gồm kiểu (lượng cố định, % tồn tính, % lượng đã dùng) và giá trị là số không âm có 1 chữ số thập phân, từ chối giá trị âm hoặc không phải số",
+    "uc": "KHO-UC-008#3, KHO-UC-008#4, KHO-UC-008#EF-1",
+    "br": "KHO-BR-015",
+    "scr": "KHO-SCR-004",
+    "phase": "1",
+    "src": "KHO-UC-008, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-029",
+    "desc": "Hệ thống phải lưu mức cho phép với người, giờ, giá trị trước và sau; mức mới áp cho lần đối soát sau, lần đối soát cũ giữ mức đã dùng",
+    "uc": "KHO-UC-008#6",
+    "br": "KHO-BR-015",
+    "scr": "KHO-SCR-004",
+    "phase": "1",
+    "src": "KHO-UC-008, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-030",
+    "desc": "Hệ thống phải cho đặt mức cho phép riêng cho một nguyên liệu, mức riêng được dùng thay mức nhóm",
+    "uc": "KHO-UC-008#AF-1",
+    "br": "KHO-BR-015",
+    "scr": "KHO-SCR-004",
+    "phase": "1",
+    "src": "KHO-UC-008, KHO-BRD-005"
+  },
+  {
+    "id": "KHO-FR-031",
+    "desc": "Hệ thống phải cho đặt một nguyên liệu loại \"nhân viên tự kiểm soát\" kèm đơn vị mua để báo và số còn thực tế lúc đặt làm đầu kỳ; loại này không có mức cho phép, đổi cách kiểm soát chỉ áp từ lúc lưu",
+    "uc": "KHO-UC-008#AF-2",
+    "br": "KHO-BR-016",
+    "scr": "KHO-SCR-004",
+    "phase": "1",
+    "src": "KHO-UC-008, KHO-BRD-008"
+  },
+  {
+    "id": "KHO-FR-032",
+    "desc": "Hệ thống phải liệt kê nguyên liệu tự kiểm soát chưa báo kể từ lần báo trước, kèm đơn vị mua, đầu kỳ và lượng nhập trong kỳ",
+    "uc": "KHO-UC-009#1",
+    "br": "KHO-BR-017",
+    "scr": "KHO-SCR-005",
+    "phase": "1",
+    "src": "KHO-UC-009, KHO-BRD-008"
+  },
+  {
+    "id": "KHO-FR-033",
+    "desc": "Hệ thống phải nhận cho từng nguyên liệu tự kiểm soát số còn, đã hết (có hoặc không), số đã dùng theo đơn vị mua với 1 chữ số thập phân; từ chối số âm, \"đã hết\" mà số còn khác 0, hoặc số còn bằng 0 mà không đánh dấu đã hết",
+    "uc": "KHO-UC-009#2, KHO-UC-009#3, KHO-UC-009#EF-1",
+    "br": "KHO-BR-017",
+    "scr": "KHO-SCR-005",
+    "phase": "1",
+    "src": "KHO-UC-009, KHO-BRD-008"
+  },
+  {
+    "id": "KHO-FR-034",
+    "desc": "Hệ thống phải tính đã dùng tính bằng đầu kỳ + nhập trong kỳ − số còn, rồi tính chênh bằng đã dùng được báo − đã dùng tính và hiện chênh khác 0 để nhân viên xem lại, vẫn cho lưu",
+    "uc": "KHO-UC-009#4, KHO-UC-009#AF-1",
+    "br": "KHO-BR-018",
+    "scr": "KHO-SCR-005",
+    "phase": "1",
+    "src": "KHO-UC-009, KHO-BRD-008"
+  },
+  {
+    "id": "KHO-FR-035",
+    "desc": "Hệ thống phải cảnh báo kiểm lại phiếu nhập và số còn khi số còn lớn hơn đầu kỳ + nhập, vẫn cho lưu kèm ghi chú",
+    "uc": "KHO-UC-009#EF-2",
+    "br": "KHO-BR-018",
+    "scr": "KHO-SCR-005",
+    "phase": "1",
+    "src": "KHO-UC-009, KHO-BRD-008"
+  },
+  {
+    "id": "KHO-FR-036",
+    "desc": "Hệ thống phải lưu lần báo cuối ngày, ghi một dòng dùng bằng số đã dùng được báo và, khi chênh khác 0, một dòng điều chỉnh bằng chênh với lý do tự điền \"chênh số báo cuối ngày\", để tồn sau lần báo bằng số còn",
+    "uc": "KHO-UC-009#6",
+    "br": "KHO-BR-018, KHO-BR-001",
+    "scr": "KHO-SCR-005",
+    "phase": "1",
+    "src": "KHO-UC-009, KHO-BRD-008"
+  },
+  {
+    "id": "KHO-FR-039",
+    "desc": "Hệ thống phải nhắc báo cuối ngày mỗi lần chốt ca khi còn nguyên liệu tự kiểm soát chưa báo kể từ lần báo trước; chỉ nhắc, không chặn chốt ca với mọi vai trò; không dùng mốc giờ cố định, ngày quán nghỉ không tính là thiếu, lần báo sau tính từ lần báo trước (DOC-06 câu 2, CR-014)",
+    "uc": "KHO-UC-009, KHO-BRD-008",
+    "br": "KHO-BR-017",
+    "scr": "TT-SCR-002",
+    "phase": "1",
+    "src": "KHO-UC-009, TT-UC-002, KHO-BRD-008, CR-014"
+  },
+  {
+    "id": "KHO-FR-054",
+    "desc": "Hệ thống phải liệt kê cho người có quyền đối soát (việc 9) số đếm khi chốt ca đang chờ xác nhận: số đếm mới nhất của từng nguyên liệu kèm ca, giờ đếm, người đếm, chênh, lý do",
+    "uc": "KHO-UC-004#AF-4",
+    "br": "KHO-BR-019",
+    "scr": "KHO-SCR-003",
+    "phase": "1",
+    "src": "KHO-UC-004, KHO-BRD-009, CR-026"
+  },
+  {
+    "id": "KHO-FR-055",
+    "desc": "Hệ thống phải ghi dòng điều chỉnh bằng chênh tính theo tồn tính tại giờ đếm khi người có quyền đối soát xác nhận số đếm của ca, và đánh dấu số đếm cũ hơn của cùng nguyên liệu là \"không dùng\" (chủ quán, DOC-04 câu 46b); chưa xác nhận thì không đổi tồn",
+    "uc": "KHO-UC-004#AF-4, KHO-UC-004#8",
+    "br": "KHO-BR-019, KHO-BR-011",
+    "scr": "KHO-SCR-003",
+    "phase": "1",
+    "src": "KHO-UC-004, KHO-BRD-009, CR-026"
+  },
+  {
+    "id": "KHO-FR-056",
+    "desc": "Hệ thống phải hiện chênh đối soát quy ra tiền (lượng chênh × đơn giá theo đơn vị gốc của lô đang dùng tại giờ đếm; chủ quán, câu 20) chỉ cho quản trị và người có việc 14 (CR-026 câu F)",
+    "uc": "KHO-UC-004#4",
+    "br": "CA-BR-010, KHO-BR-011",
+    "scr": "KHO-SCR-003",
+    "phase": "1",
+    "src": "KHO-UC-004, KHO-BRD-005, CR-026"
+  },
+  {
+    "id": "KHO-FR-057",
+    "desc": "Hệ thống phải cho người có việc 8 xem lại phiếu nhập cũ (mặt hàng, số lượng, đơn vị mua, tổng tiền đã trả từng dòng, hàng của dòng đã được dùng hay chưa) và sửa tổng tiền đã trả của dòng nhập bằng dòng điều chỉnh tiền kèm lý do chỉ khi lô của dòng chưa được dùng (chưa có dòng dùng, hao hụt, huỷ hay điều chỉnh nào trừ vào lô), rồi tính lại giá lô = tổng tiền mới ÷ lượng gốc của lô; lô đã dùng thì khoá sửa tổng tiền và báo lý do (chủ quán, câu 19); không hiện đơn giá theo đơn vị gốc, giá vốn, lãi với người không có việc 14 (CR-026 câu B, H)",
+    "uc": "KHO-UC-001#AF-4, KHO-UC-001#EF-3",
+    "br": "KHO-BR-001, CA-BR-010",
+    "scr": "KHO-SCR-001",
+    "phase": "1",
+    "src": "KHO-UC-001, KHO-BRD-001, CR-026"
+  }
+]

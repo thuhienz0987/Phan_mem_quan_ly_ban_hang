@@ -1,0 +1,290 @@
+[
+  {
+    "id": "CA-FR-001",
+    "desc": "Hệ thống phải cho đăng nhập bằng tên tài khoản (tự viết hoa khi nhập) và mật khẩu, ô mật khẩu có nút xem hoặc ẩn ký tự",
+    "uc": "CA-UC-001#1, CA-UC-001#2",
+    "br": "CA-BR-008",
+    "scr": "CA-SCR-001",
+    "phase": "1",
+    "src": "CA-UC-001, CA-BRD-001"
+  },
+  {
+    "id": "CA-FR-002",
+    "desc": "Hệ thống phải từ chối đăng nhập khi sai tên tài khoản hoặc mật khẩu, không cho biết sai phần nào",
+    "uc": "CA-UC-001#EF-1",
+    "br": "CA-BR-008",
+    "scr": "CA-SCR-001",
+    "phase": "1",
+    "src": "CA-UC-001, CA-BRD-001"
+  },
+  {
+    "id": "CA-FR-003",
+    "desc": "Hệ thống phải khoá đăng nhập của một tài khoản trong 15 phút sau 5 lần sai mật khẩu liên tiếp, và tự mở khi hết 15 phút",
+    "uc": "CA-UC-001#EF-1",
+    "br": "CA-BR-008",
+    "scr": "CA-SCR-001",
+    "phase": "1",
+    "src": "CA-UC-001, CA-BRD-001"
+  },
+  {
+    "id": "CA-FR-004",
+    "desc": "Hệ thống phải từ chối đăng nhập của tài khoản Đã khoá và ghi nhật ký lần thử",
+    "uc": "CA-UC-001#EF-2",
+    "br": "CA-BR-001",
+    "scr": "CA-SCR-001",
+    "phase": "1",
+    "src": "CA-UC-001, CA-BRD-001"
+  },
+  {
+    "id": "CA-FR-005",
+    "desc": "Hệ thống phải từ chối mở ca mới khi máy quầy còn ca Đang mở",
+    "uc": "CA-UC-001#EF-3",
+    "br": "CA-BR-004",
+    "scr": "CA-SCR-001",
+    "phase": "1",
+    "src": "CA-UC-001, TT-BRD-004"
+  },
+  {
+    "id": "CA-FR-006",
+    "desc": "Hệ thống phải bắt chọn ít nhất một người chịu trách nhiệm ca (mặc định là người đang đăng nhập) và nhập tiền mặt đầu ca là số nguyên không âm",
+    "uc": "CA-UC-001#3, CA-UC-001#4, CA-UC-001#AF-2",
+    "br": "CA-BR-002",
+    "scr": "CA-SCR-001",
+    "phase": "1",
+    "src": "CA-UC-001, CA-BRD-002"
+  },
+  {
+    "id": "CA-FR-007",
+    "desc": "Hệ thống phải so tiền đầu ca với tiền đếm thực của ca chốt trước, và bắt chọn lý do theo danh sách khi hai số khác nhau",
+    "uc": "CA-UC-001#5, CA-UC-001#AF-1",
+    "br": "CA-BR-005",
+    "scr": "CA-SCR-001",
+    "phase": "1",
+    "src": "CA-UC-001, TT-BRD-004"
+  },
+  {
+    "id": "CA-FR-008",
+    "desc": "Hệ thống phải ghi ca Đang mở với giờ mở, người mở, người chịu trách nhiệm, tiền đầu ca, máy, rồi mở màn hình bán hàng",
+    "uc": "CA-UC-001#6",
+    "br": "CA-BR-001",
+    "scr": "CA-SCR-001, DON-SCR-001",
+    "phase": "1",
+    "src": "CA-UC-001, CA-BRD-001"
+  },
+  {
+    "id": "CA-FR-009",
+    "desc": "Hệ thống phải cho người đã đăng nhập tự đổi mật khẩu của mình khi nhập đúng mật khẩu cũ (đề xuất của DOC-04) và mật khẩu mới 6–50 ký tự nhập hai lần khớp; không bắt đổi ở lần đăng nhập đầu",
+    "uc": "CA-UC-001#AF-3",
+    "br": "CA-BR-009, CA-BR-008",
+    "scr": "CA-SCR-006",
+    "phase": "1",
+    "src": "CA-UC-001, CA-BRD-001"
+  },
+  {
+    "id": "CA-FR-010",
+    "desc": "Hệ thống phải chặn ghi đơn, thu tiền, ghi khoản chi khi máy quầy không có ca Đang mở",
+    "uc": "DON-UC-001#EF-1, TT-UC-001",
+    "br": "CA-BR-004",
+    "scr": "DON-SCR-001",
+    "phase": "1",
+    "src": "DON-UC-001, TT-UC-001, TT-BRD-004"
+  },
+  {
+    "id": "CA-FR-014",
+    "desc": "Hệ thống phải cho quản trị tạo tài khoản với tên tài khoản 4–20 ký tự chỉ gồm chữ không dấu và số, tự viết hoa, không trùng; kèm tên hiển thị và vai trò Quản trị hoặc Nhân viên",
+    "uc": "CA-UC-003#1, CA-UC-003#2",
+    "br": "CA-BR-008",
+    "scr": "CA-SCR-002",
+    "phase": "1",
+    "src": "CA-UC-003, CA-BRD-003"
+  },
+  {
+    "id": "CA-FR-015",
+    "desc": "Hệ thống phải bắt mật khẩu 6–50 ký tự nhập hai lần khớp khi tạo tài khoản hoặc đặt lại mật khẩu",
+    "uc": "CA-UC-003#3, CA-UC-003#4, CA-UC-003#EF-2",
+    "br": "CA-BR-008",
+    "scr": "CA-SCR-002",
+    "phase": "1",
+    "src": "CA-UC-003, CA-BRD-001"
+  },
+  {
+    "id": "CA-FR-016",
+    "desc": "Hệ thống phải lưu tài khoản mới ở trạng thái Hoạt động, chưa có quyền được cấp nào, ghi người tạo và giờ",
+    "uc": "CA-UC-003#5",
+    "br": "CA-BR-006",
+    "scr": "CA-SCR-002",
+    "phase": "1",
+    "src": "CA-UC-003, CA-BRD-003"
+  },
+  {
+    "id": "CA-FR-017",
+    "desc": "Hệ thống phải chuyển tài khoản sang Đã khoá khi quản trị khoá; quyền đã cấp hết hiệu lực, lịch sử thao tác giữ nguyên",
+    "uc": "CA-UC-003#AF-1",
+    "br": "CA-BR-006",
+    "scr": "CA-SCR-002",
+    "phase": "1",
+    "src": "CA-UC-003, CA-BRD-003"
+  },
+  {
+    "id": "CA-FR-018",
+    "desc": "Hệ thống phải từ chối khoá tài khoản Quản trị Hoạt động cuối cùng",
+    "uc": "CA-UC-003#EF-3",
+    "br": "CA-BR-003",
+    "scr": "CA-SCR-002",
+    "phase": "1",
+    "src": "CA-UC-003, CA-BRD-003"
+  },
+  {
+    "id": "CA-FR-019",
+    "desc": "Hệ thống phải cho quản trị đặt lại mật khẩu của một tài khoản",
+    "uc": "CA-UC-003#AF-2",
+    "br": "CA-BR-008, CA-BR-007",
+    "scr": "CA-SCR-002",
+    "phase": "1",
+    "src": "CA-UC-003, CA-BRD-003"
+  },
+  {
+    "id": "CA-FR-020",
+    "desc": "Hệ thống phải cho quản trị mở khoá sớm tài khoản đang bị khoá do sai mật khẩu 5 lần",
+    "uc": "CA-UC-003#AF-3",
+    "br": "CA-BR-008",
+    "scr": "CA-SCR-002",
+    "phase": "1",
+    "src": "CA-UC-003, CA-BRD-003"
+  },
+  {
+    "id": "CA-FR-021",
+    "desc": "Hệ thống phải tìm bản ghi theo mã đơn, mã dòng kho hoặc ca được chọn",
+    "uc": "CA-UC-004#1, CA-UC-004#2, CA-UC-004#EF-1",
+    "br": "CA-BR-001",
+    "scr": "CA-SCR-004",
+    "phase": "1",
+    "src": "CA-UC-004, CA-BRD-001"
+  },
+  {
+    "id": "CA-FR-022",
+    "desc": "Hệ thống phải hiện các thao tác của bản ghi theo thời gian: người đăng nhập, người chịu trách nhiệm, giờ, máy, quyền đã dùng, giá trị trước và sau",
+    "uc": "CA-UC-004#3",
+    "br": "CA-BR-001",
+    "scr": "CA-SCR-004",
+    "phase": "1",
+    "src": "CA-UC-004, CA-BRD-001"
+  },
+  {
+    "id": "CA-FR-023",
+    "desc": "Hệ thống phải lọc lịch sử thao tác theo người và khoảng ngày",
+    "uc": "CA-UC-004#AF-1",
+    "br": "CA-BR-001",
+    "scr": "CA-SCR-004",
+    "phase": "1",
+    "src": "CA-UC-004, CA-BRD-001"
+  },
+  {
+    "id": "CA-FR-024",
+    "desc": "Hệ thống phải ghi nhật ký cho mọi thao tác làm thay đổi dữ liệu: người đăng nhập, người chịu trách nhiệm, thời điểm tới giây lấy từ đồng hồ máy, máy, quyền đã dùng, giá trị trước và sau",
+    "uc": "CA-UC-004#3, CA-BRD-001",
+    "br": "CA-BR-001, CA-BR-006",
+    "scr": "CA-SCR-004",
+    "phase": "1",
+    "src": "CA-UC-004, CA-BRD-001"
+  },
+  {
+    "id": "CA-FR-025",
+    "desc": "Hệ thống phải hiện danh sách lý do và cài đặt bắt buộc của loại thao tác được chọn trong 13 loại ở DOC-04 CA-BR-005; mặc định khi mới cài là bật bắt buộc cho mọi loại",
+    "uc": "CA-UC-005#2",
+    "br": "CA-BR-005",
+    "scr": "CA-SCR-005",
+    "phase": "1",
+    "src": "CA-UC-005, CA-BRD-004"
+  },
+  {
+    "id": "CA-FR-026",
+    "desc": "Hệ thống phải cho thêm, sửa tên, ngừng dùng lý do và bật hoặc tắt bắt buộc lý do của từng loại thao tác",
+    "uc": "CA-UC-005#3, CA-UC-005#AF-1",
+    "br": "CA-BR-005",
+    "scr": "CA-SCR-005",
+    "phase": "1",
+    "src": "CA-UC-005, CA-BRD-004"
+  },
+  {
+    "id": "CA-FR-027",
+    "desc": "Hệ thống phải từ chối tên lý do trống hoặc trùng tên lý do khác trong cùng loại",
+    "uc": "CA-UC-005#4, CA-UC-005#EF-2",
+    "br": "CA-BR-005",
+    "scr": "CA-SCR-005",
+    "phase": "1",
+    "src": "CA-UC-005, CA-BRD-004"
+  },
+  {
+    "id": "CA-FR-028",
+    "desc": "Hệ thống phải từ chối tắt bắt buộc lý do của các loại luôn bắt buộc: lệch quỹ, huỷ đơn hoặc món, dòng điều chỉnh kho, chênh lệch đối soát vượt mức, và làm lại (DOC-06 câu 3, CR-015)",
+    "uc": "CA-UC-005#4, CA-UC-005#EF-1",
+    "br": "CA-BR-005, TT-BR-004, KHO-BR-002",
+    "scr": "CA-SCR-005",
+    "phase": "1",
+    "src": "CA-UC-005, CA-BRD-004, CR-015"
+  },
+  {
+    "id": "CA-FR-029",
+    "desc": "Hệ thống phải lưu thay đổi danh sách lý do với người, giờ, giá trị trước và sau; thay đổi chỉ áp cho thao tác sau thời điểm lưu, dòng đã ghi giữ tên lý do cũ",
+    "uc": "CA-UC-005#6",
+    "br": "CA-BR-005",
+    "scr": "CA-SCR-005",
+    "phase": "1",
+    "src": "CA-UC-005, CA-BRD-004"
+  },
+  {
+    "id": "CA-FR-030",
+    "desc": "Hệ thống phải bắt chọn lý do từ danh sách đang dùng ở mọi thao tác thuộc loại đang bật bắt buộc; chọn \"Khác\" thì bắt nhập ghi chú",
+    "uc": "CA-BRD-004, KHO-UC-003#4, KHO-UC-003#EF-1",
+    "br": "CA-BR-005",
+    "scr": "DON-SCR-001, DON-SCR-002, DON-SCR-003, KHO-SCR-002",
+    "phase": "1",
+    "src": "KHO-UC-003, CA-UC-005, CA-BRD-004"
+  },
+  {
+    "id": "CA-FR-031",
+    "desc": "Hệ thống phải hiện cho nhân viên được chọn từng quyền cấp được (17 việc ở DOC-04 CA-BR-003; việc 4 \"mở bán lại\", báo hết thì ai cũng làm được; việc 14 \"xem tiền vốn\", tài khoản mới chưa có, CR-026) và trạng thái đang cấp hay không; không có các việc ở CA-BR-007",
+    "uc": "CA-UC-006#2",
+    "br": "CA-BR-003, CA-BR-007",
+    "scr": "CA-SCR-003",
+    "phase": "1",
+    "src": "CA-UC-006, CA-BRD-005"
+  },
+  {
+    "id": "CA-FR-032",
+    "desc": "Hệ thống phải lưu từng lần cấp hoặc thu hồi quyền (nhân viên, quyền, cấp hay thu hồi, người làm, giờ); quyền có hoặc mất hiệu lực từ thao tác sau thời điểm lưu và không tự hết hạn",
+    "uc": "CA-UC-006#5, CA-UC-006#AF-1",
+    "br": "CA-BR-006",
+    "scr": "CA-SCR-003",
+    "phase": "1",
+    "src": "CA-UC-006, CA-BRD-005"
+  },
+  {
+    "id": "CA-FR-033",
+    "desc": "Hệ thống phải kiểm quyền theo người đang đăng nhập trước mỗi thao tác thuộc 17 việc của quản trị (việc 14 là \"xem tiền vốn\", CR-026), từ chối người không có vai trò Quản trị và không có quyền tương ứng, ghi nhật ký lần thử",
+    "uc": "MENU-UC-001#EF-2, MENU-UC-002#EF-2, MENU-UC-005#EF-1, CA-UC-004#EF-2, CA-UC-005#EF-3, KHO-UC-008#EF-2",
+    "br": "CA-BR-003, CA-BR-006",
+    "scr": "MENU-SCR-001",
+    "phase": "1",
+    "src": "CA-UC-006, CA-BRD-003, CA-BRD-005"
+  },
+  {
+    "id": "CA-FR-034",
+    "desc": "Hệ thống phải chỉ cho vai trò Quản trị làm 6 việc ở DOC-04 CA-BR-007 (cấp, thu hồi quyền; tạo, khoá tài khoản, đặt lại mật khẩu, đổi vai trò; xoá dữ liệu khách; đánh dấu \"đã xem\"; khai tài khoản nhận chuyển khoản; sửa mẫu phiếu in), người khác bị từ chối và ghi nhật ký",
+    "uc": "CA-UC-006#EF-1, CA-UC-003#EF-1, TT-UC-005#EF-1, DON-UC-006#EF-1",
+    "br": "CA-BR-007",
+    "scr": "CA-SCR-002, CA-SCR-003",
+    "phase": "1",
+    "src": "CA-UC-006, CA-UC-003, CA-BRD-003, TT-UC-005, DON-UC-006"
+  },
+  {
+    "id": "CA-FR-036",
+    "desc": "Hệ thống phải ẩn mọi số tiền vốn (giá nhập đã lưu: đơn giá theo đơn vị gốc, giá lô, tiền phiếu nhập cũ; giá vốn món; lãi gộp; tiền nguyên liệu của ly tặng, ly làm lại, hao hụt, dùng ngoài công thức; chênh đối soát quy ra tiền; tiền nguyên liệu tự kiểm soát; báo cáo tiền vốn) trên mọi màn hình, báo cáo, danh sách với người không có vai trò Quản trị và không có việc 14 \"xem tiền vốn\"; vẫn hiện lượng và số ly; tổng tiền đã trả của dòng nhập vẫn hiện cho người có việc 8 (KHO-FR-057)",
+    "uc": "CA-UC-006#2, MENU-UC-003, KHO-UC-001#4, KHO-UC-003#4, KHO-UC-004#4",
+    "br": "CA-BR-010, CA-BR-003",
+    "scr": "KHO-SCR-001, KHO-SCR-002, KHO-SCR-003, TT-SCR-002",
+    "phase": "1",
+    "src": "CA-UC-006, CA-BRD-003, CR-026"
+  }
+]

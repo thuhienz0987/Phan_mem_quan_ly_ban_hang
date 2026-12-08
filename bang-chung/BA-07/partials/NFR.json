@@ -1,0 +1,98 @@
+[
+  {
+    "id": "NFR-P01",
+    "loai": "Hiệu năng",
+    "yeu_cau": "Từ lúc bấm \"Xác nhận đã thu\" tới lúc hiện mã đơn ≤ 2 giây trên máy quầy, khi dữ liệu có 1 năm đơn (khoảng 11.000 đơn theo A-001)",
+    "lien_quan": "DON-FR-006, DON-FR-007"
+  },
+  {
+    "id": "NFR-P02",
+    "loai": "Hiệu năng",
+    "yeu_cau": "Tìm lịch sử thao tác và lập báo cáo ca ≤ 5 giây với 1 năm dữ liệu",
+    "lien_quan": "CA-FR-021, TT-FR-018"
+  },
+  {
+    "id": "NFR-A01",
+    "loai": "Sẵn sàng",
+    "yeu_cau": "Mọi FR của đợt 1 và đợt 2 làm được khi máy quầy không có internet, trừ đồng bộ (C-002)",
+    "lien_quan": "DON, TT, CA, KHO, MENU"
+  },
+  {
+    "id": "NFR-A02",
+    "loai": "Sẵn sàng (RTO)",
+    "yeu_cau": "Máy quầy hỏng thì bán lại được trên máy khác trong ≤ 4 giờ",
+    "lien_quan": "Mọi module"
+  },
+  {
+    "id": "NFR-A03",
+    "loai": "Sẵn sàng (RPO)",
+    "yeu_cau": "Mất tối đa dữ liệu của 1 ngày; tự sao lưu mỗi ngày 1 lần ra nơi khác máy quầy",
+    "lien_quan": "Mọi module"
+  },
+  {
+    "id": "NFR-A04",
+    "loai": "Toàn vẹn",
+    "yeu_cau": "Mất điện hoặc tắt máy giữa một thao tác lưu thì thao tác đó hoặc lưu đủ, hoặc không lưu gì; 0 bản ghi lưu dở",
+    "lien_quan": "Mọi FR có lưu dữ liệu"
+  },
+  {
+    "id": "NFR-S01",
+    "loai": "Bảo mật",
+    "yeu_cau": "Mật khẩu không lưu ở dạng đọc được; luật tên và mật khẩu theo CA-BR-008",
+    "lien_quan": "CA-FR-001, CA-FR-015"
+  },
+  {
+    "id": "NFR-S02",
+    "loai": "Bảo mật",
+    "yeu_cau": "100% thao tác thuộc 17 việc của quản trị và 6 việc riêng quản trị được hệ thống kiểm quyền trước khi làm",
+    "lien_quan": "CA-FR-033, CA-FR-034"
+  },
+  {
+    "id": "NFR-S03",
+    "loai": "Bảo mật",
+    "yeu_cau": "Đơn, dòng kho, khoản chi, ca đã chốt và nhật ký không sửa, không xoá được kể cả qua công cụ của phần mềm; chỉ ghi thêm dòng điều chỉnh (phạm vi: câu 14 mục 7)",
+    "lien_quan": "DON, TT, KHO, CA-FR-024"
+  },
+  {
+    "id": "NFR-U01",
+    "loai": "Khả dụng",
+    "yeu_cau": "Mọi màn hình dùng được ở bề rộng 320 px đến 1920 px, không phải cuộn ngang; mốc đổi bố cục 820 px và 600 px theo DOC-19 (C-008)",
+    "lien_quan": "Mọi màn hình"
+  },
+  {
+    "id": "NFR-U02",
+    "loai": "Khả dụng",
+    "yeu_cau": "Đơn 1 món mang đi trả tiền mặt xong trong ≤ 6 lần chạm từ màn hình bán hàng (C-003)",
+    "lien_quan": "DON-FR-001 … DON-FR-008"
+  },
+  {
+    "id": "NFR-U03",
+    "loai": "Khả dụng",
+    "yeu_cau": "Toàn bộ chữ trên màn hình bằng tiếng Việt; tiền là số nguyên đồng; lượng và % lấy 1 chữ số thập phân",
+    "lien_quan": "Mọi module"
+  },
+  {
+    "id": "NFR-M01",
+    "loai": "Bảo trì",
+    "yeu_cau": "Đổi danh sách lý do, quyền, ngưỡng, mức cho phép, cấu hình điểm không cần sửa mã nguồn",
+    "lien_quan": "CA, TT, KHO, KH"
+  },
+  {
+    "id": "NFR-M02",
+    "loai": "Bảo trì",
+    "yeu_cau": "Một người (chủ quán) tự cài, cập nhật, sao lưu và khôi phục theo hướng dẫn viết sẵn (C-006)",
+    "lien_quan": "Mọi module"
+  },
+  {
+    "id": "NFR-SC01",
+    "loai": "Mở rộng",
+    "yeu_cau": "Đợt 1 chạy trên 1 máy quầy. Thêm máy quầy thứ 2 trở đi chỉ cần cài và khai báo máy, không sửa mã nguồn, không đổi dữ liệu đã có (mã đơn có phần phân biệt máy, DON-BR-003); phần mềm không đặt giới hạn số đơn mỗi ngày (DOC-06 câu 8)",
+    "lien_quan": "DON, TT, CA"
+  },
+  {
+    "id": "NFR-C01",
+    "loai": "Tuân thủ",
+    "yeu_cau": "Dữ liệu khách theo KH-BR-001, KH-BR-004 và luật bảo vệ dữ liệu cá nhân (C-004)",
+    "lien_quan": "KH"
+  }
+]

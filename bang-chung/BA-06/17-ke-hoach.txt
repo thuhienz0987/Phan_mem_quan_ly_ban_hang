@@ -1,0 +1,25 @@
+ĐANG LÀM (0)
+  không có
+
+ĐỢT 1 — LÀM ĐƯỢC NGAY (2)
+  BA-07    [BA]     mô hình: Opus         DOC-07 tiêu chí chấp nhận
+  DEV-01   [DEV]    mô hình: Opus         Chọn kiến trúc, công nghệ (offline, nhiều máy)
+
+SẴN SÀNG NHƯNG ĐANG ĐỂ CHỜ (0) — cần người dùng cho làm
+  không có
+
+CHỜ NGƯỜI DÙNG DUYỆT (0)
+  không có
+
+DỰ KIẾN CÁC ĐỢT SAU (giả định mọi việc ở đợt trước xong và được duyệt)
+  Đợt 2:
+    TEST-01 [TEST] — đợi BA-07
+  Đợt 3:
+    DEV-02 [DEV] — đợi DEV-01, TEST-01
+  Đợt 4:
+    DEV-03 [DEV] — đợi DEV-02
+  Đợt 5:
+    DEV-04 (chờ) [DEV] — đợi DEV-03
+
+CẢNH BÁO CHẠY TUẦN TỰ (0)
+  không có

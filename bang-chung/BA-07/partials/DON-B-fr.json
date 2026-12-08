@@ -1,0 +1,200 @@
+[
+  {
+    "id": "DON-FR-040",
+    "desc": "Hệ thống phải tạo nhóm khách mới, ghi giờ vào của nhóm và chuyển bàn sang Có khách khi một đơn tại quán được ghi cho bàn đang trống (với nhóm ghép bàn: mọi bàn đã chọn)",
+    "uc": "DON-UC-003#1, DON-UC-001#8",
+    "br": "DON-BR-010",
+    "scr": "DON-SCR-001, DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-003, DON-BRD-003, CR-025"
+  },
+  {
+    "id": "DON-FR-041",
+    "desc": "Hệ thống phải cho đánh dấu một nhóm khách đã về và ghi giờ ra của nhóm, người, giờ thao tác",
+    "uc": "DON-UC-003#3, DON-UC-003#4",
+    "br": "DON-BR-010, CA-BR-001",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-003, DON-BRD-003, CR-024"
+  },
+  {
+    "id": "DON-FR-042",
+    "desc": "Hệ thống phải hiện trạng thái Trống hoặc Có khách của 12 bàn, kèm giờ vào, thời gian ngồi (tính từ giờ vào sớm nhất của nhóm còn ngồi) và số nhóm, chỉ trong phần mềm của quán, không hiện cho khách",
+    "uc": "DON-UC-003#2",
+    "br": "DON-BR-010",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-003, DON-BRD-003, CR-024"
+  },
+  {
+    "id": "DON-FR-051",
+    "desc": "Hệ thống phải tạo phiếu hoá đơn theo mẫu hoá đơn đang dùng cho đơn đã trả và in khi nhân viên bấm In, kể cả khi mất internet (DOC-06 câu 7, CR-019)",
+    "uc": "DON-UC-001#AF-9",
+    "br": "DON-BR-009",
+    "scr": "DON-SCR-002",
+    "phase": "1",
+    "src": "DON-UC-001, DON-BRD-006, CR-019"
+  },
+  {
+    "id": "DON-FR-052",
+    "desc": "Hệ thống phải tạo phiếu pha theo mẫu phiếu pha đang dùng cho món ở hàng chờ pha (mã đơn, số bàn hoặc \"mang đi\", món, lựa chọn gia giảm, ghi chú) và in khi nhân viên bấm In (DOC-06 câu 7, CR-019)",
+    "uc": "DON-UC-002#AF-6",
+    "br": "MENU-BR-006, DON-BR-009",
+    "scr": "DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-002, DON-BRD-006, CR-019"
+  },
+  {
+    "id": "DON-FR-053",
+    "desc": "Hệ thống phải có sẵn khi mới cài một mẫu hoá đơn và một mẫu phiếu pha với nội dung mặc định (nội dung: câu 15 mục 7; CR-019)",
+    "uc": "DON-UC-006#2",
+    "br": "DON-BR-009",
+    "scr": "—",
+    "phase": "1",
+    "src": "DON-UC-006, DON-BRD-006, CR-019"
+  },
+  {
+    "id": "DON-FR-054",
+    "desc": "Hệ thống phải cho quản trị sửa nội dung mặc định trên từng mẫu phiếu (các dòng chữ cố định như tên quán, địa chỉ, số điện thoại, lời cảm ơn) và xem trước phiếu; lưu với người, giờ, giá trị trước và sau; mẫu mới áp cho phiếu in sau giờ lưu (DOC-06 câu 7, CR-019)",
+    "uc": "DON-UC-006#4, DON-UC-006#6, DON-UC-006#AF-1, DON-UC-006#EF-2",
+    "br": "DON-BR-009, CA-BR-001, CA-BR-007",
+    "scr": "—",
+    "phase": "1",
+    "src": "DON-UC-006, DON-BRD-006, CR-019"
+  },
+  {
+    "id": "DON-FR-056",
+    "desc": "Hệ thống phải cho ghi đơn vào bàn đang có khách, nhân viên chọn: gọi thêm của một nhóm đang ngồi (giờ vào không đổi), hoặc nhóm mới ngồi chung (giờ vào riêng)",
+    "uc": "DON-UC-003#AF-1, DON-UC-001#AF-10",
+    "br": "DON-BR-010",
+    "scr": "DON-SCR-001",
+    "phase": "1",
+    "src": "DON-UC-003, DON-UC-001, DON-BRD-003, CR-024"
+  },
+  {
+    "id": "DON-FR-057",
+    "desc": "Hệ thống phải giữ riêng đơn và giờ vào, giờ ra của từng nhóm trên cùng một bàn",
+    "uc": "DON-UC-003#AF-1, DON-UC-003#4",
+    "br": "DON-BR-010",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-003, DON-BRD-003, CR-024"
+  },
+  {
+    "id": "DON-FR-058",
+    "desc": "Hệ thống phải cho gắn một nhóm với nhiều bàn (ghép bàn), mọi bàn đó chuyển sang Có khách, đơn và phiếu pha ghi đủ các số bàn",
+    "uc": "DON-UC-003#AF-2, DON-UC-001#1",
+    "br": "DON-BR-010, DON-BR-009",
+    "scr": "DON-SCR-001, DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-003, DON-UC-001, DON-BRD-003, CR-024"
+  },
+  {
+    "id": "DON-FR-059",
+    "desc": "Hệ thống phải chỉ chuyển bàn sang Trống khi không còn nhóm nào chưa về ở bàn đó; nhóm ghép bàn về thì áp cho mọi bàn của nhóm",
+    "uc": "DON-UC-003#4, DON-UC-003#AF-3",
+    "br": "DON-BR-010",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-003, DON-BRD-003, CR-024"
+  },
+  {
+    "id": "DON-FR-060",
+    "desc": "Hệ thống phải hiện màn Tổng quan quán chỉ để xem, gồm 12 bàn với trạng thái Trống hoặc Có khách, giờ vào, thời gian ngồi và tổng tiền các đơn chưa huỷ của các nhóm còn ngồi ở bàn (ghi riêng phần chưa thu; cách tính: câu 45 DOC-04)",
+    "uc": "DON-UC-007#1, DON-UC-007#2",
+    "br": "DON-BR-010",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-007, DON-BRD-007, DON-BRD-003, CR-025"
+  },
+  {
+    "id": "DON-FR-061",
+    "desc": "Hệ thống phải hiện trên màn Tổng quan quán số đơn còn món chờ pha và số món chờ pha",
+    "uc": "DON-UC-007#3",
+    "br": "—",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-007, DON-BRD-007, CR-025"
+  },
+  {
+    "id": "DON-FR-062",
+    "desc": "Hệ thống phải hiện trên màn Tổng quan quán các đơn chưa thu của ca đang mở (Chờ thanh toán, Chưa thu – trả sau): số đơn và tổng tiền còn phải thu",
+    "uc": "DON-UC-007#4",
+    "br": "DON-BR-002",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-007, DON-BRD-007, CR-025"
+  },
+  {
+    "id": "DON-FR-063",
+    "desc": "Hệ thống phải hiện trên màn Tổng quan quán ca đang mở (giờ mở, người chịu trách nhiệm) và tiền mặt dự kiến tính như TT-FR-011 tới lúc xem; chưa có ca Đang mở thì ghi \"Chưa mở ca\", không hiện đơn chưa thu và tiền mặt dự kiến; mọi người đang đăng nhập đều xem được tiền mặt dự kiến (DOC-05 câu 34)",
+    "uc": "DON-UC-007#5, DON-UC-007#AF-3",
+    "br": "TT-BR-004",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-007, DON-BRD-007, TT-BRD-004, CR-025"
+  },
+  {
+    "id": "DON-FR-064",
+    "desc": "Hệ thống phải hiện trên màn Tổng quan quán các món và nguyên liệu đang báo hết",
+    "uc": "DON-UC-007#6",
+    "br": "MENU-BR-007",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-007, DON-BRD-007, MENU-BRD-006, CR-025"
+  },
+  {
+    "id": "DON-FR-065",
+    "desc": "Hệ thống phải hiện trên màn Tổng quan quán các nguyên liệu sắp hết lấy từ danh sách cảnh báo của KHO-UC-005 (KHO-FR-045); chưa có cảnh báo (KHO-UC-005 làm ở đợt 2) hoặc không mặt hàng nào sắp hết thì ô để trống",
+    "uc": "DON-UC-007#7, DON-UC-007#AF-4",
+    "br": "KHO-BR-013",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-007, DON-BRD-007, KHO-BRD-006, CR-025"
+  },
+  {
+    "id": "DON-FR-066",
+    "desc": "Hệ thống phải tự cập nhật số liệu của màn Tổng quan quán khi có thao tác mới (ghi đơn, thu tiền, pha xong, báo hết, đánh dấu nhóm về) mà người xem không phải mở lại màn; không cho sửa dữ liệu trên màn này",
+    "uc": "DON-UC-007#8",
+    "br": "—",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-007, DON-BRD-007, CR-025"
+  },
+  {
+    "id": "DON-FR-067",
+    "desc": "Hệ thống phải hiện các nhóm và đơn của bàn khi bấm một bàn trên màn Tổng quan quán, cho mở màn Bán hàng với bàn đó chọn sẵn hoặc đánh dấu nhóm về; nút Mở Chờ pha mở hàng chờ pha",
+    "uc": "DON-UC-007#AF-1, DON-UC-007#AF-2",
+    "br": "DON-BR-010",
+    "scr": "DON-SCR-006, DON-SCR-001, DON-SCR-003",
+    "phase": "1",
+    "src": "DON-UC-007, DON-BRD-007, CR-025"
+  },
+  {
+    "id": "DON-FR-068",
+    "desc": "Hệ thống phải tô màu ô bàn đang Có khách và ghi số phút đã ngồi ở ô chọn bàn của màn Bán hàng",
+    "uc": "DON-UC-001#1, DON-UC-003#2",
+    "br": "DON-BR-010",
+    "scr": "DON-SCR-001",
+    "phase": "1",
+    "src": "DON-UC-001, DON-UC-003, DON-BRD-003, CR-025"
+  },
+  {
+    "id": "DON-FR-069",
+    "desc": "Hệ thống phải báo \"Bàn còn đơn chưa thu tiền. Thu tiền trước khi đánh dấu trống.\" khi đánh dấu về một nhóm còn đơn Chờ thanh toán hoặc Chưa thu, và không ghi giờ ra tới khi các đơn đó đã thu (chặn: đề xuất, câu 35 DOC-05)",
+    "uc": "DON-UC-003#AF-4",
+    "br": "DON-BR-002, DON-BR-010",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-003, DON-BRD-003, CR-024"
+  },
+  {
+    "id": "DON-FR-070",
+    "desc": "Hệ thống phải cho mọi nhân viên đang đăng nhập (không cần cấp quyền) mở lại một nhóm đã đánh dấu về nhầm, kèm lý do theo danh sách; giữ giờ ra cũ trong nhật ký, ghi người, giờ và chuyển các bàn của nhóm về Có khách (DOC-05 câu 37)",
+    "uc": "DON-UC-003#EF-2",
+    "br": "DON-BR-010, CA-BR-005",
+    "scr": "DON-SCR-006",
+    "phase": "1",
+    "src": "DON-UC-003, DON-BRD-003, CR-024"
+  }
+]

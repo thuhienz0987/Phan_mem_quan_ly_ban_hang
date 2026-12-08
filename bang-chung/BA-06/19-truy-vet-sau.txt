@@ -1,0 +1,10 @@
+TRUY VẾT (tai-lieu/): 7 tài liệu, chế độ: mvp
+  ID theo loại: A=2, C=8, BO=4, BRD=35, BR=56, ACT=4, UC=36, SCR=24, FR=225, NFR=16, AC=623, AC-NFR=28, CR=26, BL=1
+  CR theo trạng thái: Proposed=0, Approved=26, Rejected=0, Deferred=0, Implemented=0
+  LỖI: 2
+    ✗ [A3]: chế độ mvp thiếu DOC-16
+    ✗ [B4] DON-BR-004 (tai-lieu/DOC-04-business-rules.md): BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)
+  CẢNH BÁO: 1
+    ⚠ [E1] DON-FR-001 (tai-lieu/DOC-06-srs.md): từ mơ hồ: một số (dòng 142; bản nháp)
+  Chưa kiểm bằng script (cần đọc): C8, D1, D2, D3, D5, D6, E3, E6, F2, F3, F4
+Đã ghi tai-lieu/ma-tran-truy-vet.md

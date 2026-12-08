@@ -1,0 +1,13 @@
+# Tóm tắt nhánh BA
+- 2026-12-03/04: BA-01..04, 08, 09 ok. CR-001..012 Approved, đã áp (DOC-03 tới 1.3). Chủ quán "Ok tất cả" các mục BR/UC đầu.
+- DOC-19 (BA-05): 0.7 chốt 2026-12-04. KHÔNG chạy lại sinh-doc19.py (ghi đè dấu ok; script chỉ giữ mục 7–8). Sửa tay mục 5 và prototype/index.html.
+- 2026-12-05: DOC-06 (BA-06, Opus) 0.1 → 0.3; chủ quán trả lời 13 câu; lập CR-013..024.
+- 2026-12-07: CR-013..023 Approved, đã áp (DOC-03 1.6, DOC-04/05 0.7, DOC-06 0.4). Câu 1: mở bán lại chỉ người có quyền.
+- 2026-12-07: CR-024, CR-025 Approved, đã áp (DOC-03 1.7, DOC-04/05 0.8, DOC-06 0.5, DOC-19 0.9). Bằng chứng bang-chung/BA-06/09-*.
+- 2026-12-07: Chủ quán "Đã duyệt" tất cả (DOC-19 0.9, mục hỏi lại CR-024/025, DON-*-mới, DOC-04 câu 45, DOC-05 câu 34–37) → ok. Bằng chứng 10-*.
+- Còn mở: DOC-06 câu 18 (trả lời "được" nằm nhầm cột Duyệt); DOC-06 bảng ý chính chưa duyệt.
+- 2026-12-07: DOC-05 câu 37 chủ quán chốt "mọi nhân viên" mở lại nhóm về nhầm, không cần quyền, giữ lý do. Đã sửa DOC-05 0.9 (DON-UC-003 EF-2), DOC-06 0.6 (DON-FR-070), DOC-19 0.10 (DON-SCR-006, prototype); giữ ok, ghi nguồn. Bằng chứng 11-*.
+- 2026-12-07: CR-026 Approved (chủ quán "Duyệt, áp luôn"), đã áp: DOC-03 1.8, DOC-04 0.9, DOC-05 0.10, DOC-06 0.7. Tiền vốn chỉ QT + việc 14 "xem tiền vốn" (CA-BR-010); đối soát số lượng mỗi ca chốt, số đếm chờ việc 9 xác nhận (KHO-BR-019, KHO-BRD-009); kho Must đợt 2 → 1. FR Must đợt 1 130 → 173 (tổng FR 225). Bằng chứng 12-*.
+- 2026-12-07: DOC-19 0.11 vẽ lại theo CR-026 (v11.py, v11-doc.py; bản trước bang-chung/BA-05/truoc-0.11/): CA-SCR-003, KHO-SCR-001/002/003, TT-SCR-002/003, DON-SCR-006; prototype có công tắc vai (?vai=nv|v14|qt). Ý chính #4 hỏi lại (CR-026); #1–3 giữ ok; mục 2 Duyệt vẫn trống.
+- Còn mở sau CR-026: chủ quán xem DOC-19 0.11 và duyệt lại #4; câu hỏi DOC-04 46–48, DOC-06 19–20; nhiều mục hỏi lại (CR-026) chờ chủ quán ok.
+- Truy vết sau DOC-19 0.11: 3 lỗi cũ (A3 DOC-07, DOC-16; B4 DON-BR-004), 174 cảnh báo (hết 2 F1 DOC-19).

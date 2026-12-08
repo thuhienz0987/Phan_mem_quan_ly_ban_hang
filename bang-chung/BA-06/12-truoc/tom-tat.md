@@ -1,0 +1,13 @@
+# Tóm tắt nhánh BA
+- 2026-12-03/04: BA-01..04, 08, 09 ok. CR-001..012 Approved, đã áp (DOC-03 tới 1.3). Chủ quán "Ok tất cả" các mục BR/UC đầu.
+- DOC-19 (BA-05): 0.7 chốt 2026-12-04. KHÔNG chạy lại sinh-doc19.py (ghi đè dấu ok; script chỉ giữ mục 7–8). Sửa tay mục 5 và prototype/index.html.
+- 2026-12-05: DOC-06 (BA-06, Opus) 0.1 → 0.3; chủ quán trả lời 13 câu; lập CR-013..024.
+- 2026-12-07: CR-013..023 Approved, đã áp (DOC-03 1.6, DOC-04/05 0.7, DOC-06 0.4). Câu 1: mở bán lại chỉ người có quyền.
+- 2026-12-07: CR-024, CR-025 Approved, đã áp (DOC-03 1.7, DOC-04/05 0.8, DOC-06 0.5, DOC-19 0.9). Bằng chứng bang-chung/BA-06/09-*.
+- 2026-12-07: Chủ quán "Đã duyệt" tất cả (DOC-19 0.9, mục hỏi lại CR-024/025, DON-*-mới, DOC-04 câu 45, DOC-05 câu 34–37) → ok. Bằng chứng 10-*.
+- Còn mở: DOC-06 câu 18 (trả lời "được" nằm nhầm cột Duyệt); DOC-06 bảng ý chính chưa duyệt.
+- 2026-12-07: DOC-05 câu 37 chủ quán chốt "mọi nhân viên" mở lại nhóm về nhầm, không cần quyền, giữ lý do. Đã sửa DOC-05 0.9 (DON-UC-003 EF-2), DOC-06 0.6 (DON-FR-070), DOC-19 0.10 (DON-SCR-006, prototype); giữ ok, ghi nguồn. Bằng chứng 11-*.
+- 2026-12-07: CR-026 (tiền vốn; đối soát số lượng) vẫn Proposed, chưa áp; đã ghi trả lời 9 câu. Việc 14 giữ, đổi tên "xem tiền vốn", mặc định không ai có; CA-BR-007 không đổi.
+- CR-026 câu 7: trừ kho, nhập hàng, hao hụt, đối soát, báo cuối ngày (KHO-UC-001/003/004/008/009, 34 FR Must + KHO-FR-026) chuyển đợt 2 → 1; FR Must đợt 1 130 → 164. Rủi ro tiến độ (1 người lập trình), dữ liệu khởi tạo.
+- Truy vết sau 11: 3 lỗi cũ (A3 DOC-07, DOC-16; B4 DON-BR-004), 165 cảnh báo.
+- CR-026 đã có trả lời A–G (chat 2026-12-07): nhập hàng chỉ số lượng + tổng tiền; xem lại/sửa tiền phiếu cũ; trà ủ vào đợt 1 (tự kiểm soát); đếm mọi nguyên liệu, chưa đếm chỉ nhắc, chênh ghi lý do; nhân viên xem báo cáo ngày số lượng + doanh thu, không lãi; cân điện tử bổ sung sau; chấp nhận lùi ngày. Còn mở: D1 đếm mỗi ca hay cuối ngày, D2 số đếm tự điều chỉnh tồn hay chờ việc 9, H sửa tiền phiếu cũ là ngoại lệ hẹp?

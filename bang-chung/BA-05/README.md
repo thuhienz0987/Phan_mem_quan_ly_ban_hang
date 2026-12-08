@@ -59,3 +59,18 @@ Phiên chính (Sonnet) tự làm, không giao subagent Opus.
 ## Màn Tổng quan quán (2026-12-07)
 - v09.py, them-cr025.py. DON-SCR-006: 12 bàn trống / có khách, số phút, tiền; số liệu nhanh; cần chú ý; bấm bàn để ghi thêm đơn hoặc đánh dấu trống. Màn Bán hàng tô màu bàn có khách. Ưu tiên đang Should, đề xuất Must (CR-025).
 - Thử: đánh dấu trống giảm số bàn; thu tiền ở bàn trống thì bàn thành có khách; 24 màn không tràn ở 390 px; không lỗi console. Dữ liệu bàn là dữ liệu giả.
+
+## Bản 0.9, CR-024, CR-025 (2026-12-07)
+- v10.py (index.html) và v10-doc.py (DOC-19) sửa trực tiếp, không chạy sinh-doc19.py; bản trước: truoc-0.9/ (DOC-19, index.html, DOC-18). Số màn vẫn 24.
+- DON-SCR-001: chọn nhiều bàn (ghép bàn), bàn có khách tô màu + số phút, khung chọn nhóm khi bàn có khách (gọi thêm / nhóm mới ngồi chung), nút "Nhóm X về", nút Tổng quan. DON-SCR-006: Must, màn chỉ xem (12 bàn, chờ pha, chưa thu, ca và tiền mặt dự kiến, món hết, nguyên liệu sắp hết để trống), bấm bàn xem nhóm, ghi đơn, nhóm về, mở lại (mẫu).
+- Đổi `hỏi lại` (DOC-19): Duyệt ý chính #1 (mục 2) và #4 (mục 5). Giữ ok: #2, #3, câu hỏi 1–8.
+- Thử trong trình duyệt: chưa chọn nhóm khi bàn có khách thì chặn sang thu tiền; chọn nhóm mới thì bàn 4, 5 ghép một nhóm; nhóm còn đơn chưa thu bấm về thì báo chặn; nhóm về, bàn thành trống, bàn còn nhóm khác vẫn Có khách; 390 px không tràn ngang cả 2 màn; không lỗi trang (lỗi console chỉ do xem thử từ file, không phải lỗi của trang). Chưa thử máy thật, 320 px.
+- truy-vet: 3 lỗi (không đổi), cảnh báo 168 → 165 (hết C10 DON-UC-007, hết 2 F1 của DOC-19; sửa thêm DOC-06 mục 1 "Dựa trên DOC-19 0.9"). Kết quả: 09-truy-vet-truoc/sau.txt, 09-thong-ke-truoc/sau.txt.
+
+## Bản 0.11, CR-026 (2026-12-07)
+- v11.py (index.html) và v11-doc.py (DOC-19, tham chiếu ở DOC-06, trạng thái CR-026 ở DOC-18) sửa trực tiếp, không chạy sinh-doc19.py; bản trước: truoc-0.11/ (DOC-19, index.html, DOC-06, DOC-18, tom-tat.md, README.md). Số màn vẫn 24.
+- Prototype: công tắc vai (Nhân viên / Nhân viên có việc 14 / Quản trị) ở đầu menu; mở thẳng bằng `index.html?vai=nv|v14|qt#ID`. Vai Nhân viên không thấy đơn giá nhập, cột giá trị, chênh quy ra tiền (lớp `.tien`); báo cáo ngày chỉ đủ khi vai Quản trị.
+- Màn đổi: CA-SCR-003 (việc 14 "xem tiền vốn", mặc định không tích), KHO-SCR-001 (thêm dòng nhập, xem phiếu cũ, sửa tổng tiền bằng dòng điều chỉnh + lý do), KHO-SCR-002 (bảng đã ghi, cột giá trị), KHO-SCR-003 (danh sách số đếm chờ xác nhận), TT-SCR-002 (bảng số lượng, nhắc chưa đếm, nhắc Chờ pha, xem trước báo cáo ca), TT-SCR-003 (theo vai), DON-SCR-006 (chữ mục 5). Thêm loại lý do "Chênh số đếm khi chốt ca" (CA-SCR-005).
+- Đổi `hỏi lại` (DOC-19): ý chính #4. Giữ ok: #1, #2, #3, câu hỏi 1–8.
+- Thử trong trình duyệt (máy chủ cục bộ, 1024 px và 390 px): 3 vai × 7 màn không tràn ngang; vai Nhân viên không có phần tử tiền vốn nào hiển thị; thêm dòng nhập, xem phiếu cũ, sửa tổng tiền (nút ghi mờ tới khi chọn lý do), xác nhận số đếm (thiếu lý do thì báo lỗi), nhắc chưa đếm khi Chốt ca (không chặn), báo cáo ngày theo vai; không lỗi console. Chưa thử: 320 px, máy thật.
+- truy-vet: 3 lỗi (không đổi), cảnh báo 176 → 174 (hết 2 F1 của DOC-19). Kết quả: 11-truy-vet-truoc/sau.txt, 11-thong-ke-truoc/sau.txt.

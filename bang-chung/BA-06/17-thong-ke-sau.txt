@@ -1,0 +1,20 @@
+NHÁNH       chưa làm / đang làm / chờ / xong-chờ-duyệt / ok / trả lại / bị chặn
+  chung     0 / 0 / 0 / 0 / 0 / 0 / 0
+  BA        1 / 0 / 0 / 0 / 8 / 0 / 0
+  DEV       3 / 0 / 1 / 0 / 0 / 0 / 3
+  PM        0 / 0 / 0 / 0 / 0 / 0 / 0
+  TEST      1 / 0 / 0 / 0 / 0 / 0 / 1
+BIẾN
+  so_ghi_chu = 5
+  so_dong_nhat_ky = 33
+  so_loai_tai_lieu_tham_khao = 0  ⚠ không có file nào khớp "ghi-chu/chung/tham-khao-minipower.md"
+  so_thuat_ngu = 235
+  so_muc_review_ba = 34
+  so_muc_review_ba_script = 25
+  so_nguyen_tac_tai_lieu = 15
+CẢNH BÁO: 0
+TRUY VẾT: 3 lỗi, 175 cảnh báo (chi tiết: node thong-ke/truy-vet.js)
+  ✗ [A3]: chế độ mvp thiếu DOC-07
+  ✗ [A3]: chế độ mvp thiếu DOC-16
+  ✗ [B4] DON-BR-004: BR ở DOC-04 chưa được đăng ký ở DOC-03 (mục 7)
+Đã ghi thong-ke/ket-qua.json và cập nhật dang-lam.md

@@ -1,0 +1,18 @@
+# Tóm tắt nhánh BA
+- DOC-03 1.3 (Draft); DOC-04, DOC-05 0.4. Người dùng đã tự ghi ok nhiều mục.
+- CR-002..006 đã Approved và đã áp vào DOC-03 1.2 (BA-08), chưa Implemented. CR-007, CR-008 đã áp vào DOC-03 1.3.
+- 2026-12-04: chủ quán nói "Ok tất cả": KHO-BR-001, ACT-001/002, MENU-UC-001/002/003/005, CR-007, CR-008 đã ok.
+- 2026-12-04: BA-01..04, 08, 09 đã ok. Tiếp theo: BA-05 (DOC-19 prototype).
+- 2026-12-04: DOC-19 0.1 (18 màn, prototype/index.html) xong, chờ chủ quán xem và chốt.
+- 2026-12-04: CR-009..011 Approved, đã áp. DOC-19 0.6 chờ chủ quán chốt.
+- 2026-12-04: CR-012 Approved, đã áp (DOC-19 0.7, 20 màn). sinh-doc19.py giữ nguyên mục 7–8 của DOC-19; cột Duyệt khác bị ghi trống, chép ok vào script trước khi sinh lại.
+- 2026-12-04: DOC-19 0.7 đã chốt. Không chạy lại sinh-doc19.py (sẽ ghi đè dấu ok). Việc kế: BA-06 SRS (Opus).
+- 2026-12-05: DOC-06 0.1 chờ duyệt. Câu 1–5 mục 7 trả lời xong thì mở CR (từ CR-013).
+- 2026-12-05: Chủ quán trả lời 13 câu DOC-06; DOC-06 0.2; CR-013..023 Proposed (chưa sửa DOC-03/04/05/19). Câu 1, 12, 14-17 còn mở.
+- 2026-12-05: CR-013 sửa (mở bán lại cần cấp quyền), thêm CR-024 (nhiều nhóm một bàn, ghép bàn); DOC-06 0.3 (FR 056-059), câu 18 mở. Chờ duyệt.
+- 2026-12-07: CR-013..023 đã áp DOC-03 1.6, DOC-04/05 0.7, DOC-06 0.4; DOC-19 0.8 (Draft, chờ chốt lại). Câu 1 (mở bán lại) mâu thuẫn lời nhắn, chờ chủ quán.
+- 2026-12-07: Chủ quán chốt câu 1: mở bán lại chỉ người có quyền (đúng CR-013); MENU-FR-018, CA-FR-031 ok.
+- 2026-12-07: Giao diện bản phác 0.8 thêm icon, nút gọn (v08.py), chưa đổi chức năng.
+- 2026-12-07: Chủ quán duyệt CR-024 và CR-025 (Approved). Đã áp DOC-03 1.7, DOC-04/05 0.8, DOC-06 0.5 (DON-BRD-007, DON-BR-010, DON-UC-007, DON-FR-060..070); bằng chứng bang-chung/BA-06/09-*. DOC-19 đang vẽ lại (0.9).
+- Chờ chủ quán trả lời: DOC-05 câu 34–37, DOC-04 câu 45, DOC-06 câu 18. `hỏi lại`: DON-BRD-003, DON-UC-001, DON-UC-003, DON-FR-040/001/041/042.
+- 2026-12-07: DOC-19 0.9 (Draft) đã vẽ CR-024, CR-025: DON-SCR-001, DON-SCR-006 (Must). Ý chính #1, #4 hỏi lại; chờ chủ quán xem và chốt lại. Bằng chứng bang-chung/BA-05/README.md.
